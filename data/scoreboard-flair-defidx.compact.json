@@ -1,0 +1,3735 @@
+{
+  "name": "cs2-scoreboard-flair-defidx-compact",
+  "description": "Compact Counter-Strike 2 scoreboard flair defidx name map.",
+  "snapshot_date": "2026-07-04",
+  "count": 621,
+  "note": "Keys are item definition indices. Value 0 is reserved as a clear/no-flair sentinel and is not included.",
+  "items": {
+    "874": {
+      "name": "5 Year Veteran Coin",
+      "en": "5 Year Veteran Coin",
+      "zh_hans": "5 年老兵硬币",
+      "zh_hant": "5 年老兵硬幣"
+    },
+    "875": {
+      "name": "Champion at DreamHack 2013",
+      "en": "Champion at DreamHack 2013",
+      "zh_hans": "2013年 DreamHack 锦标赛冠军",
+      "zh_hant": "DreamHack 2013 的冠軍"
+    },
+    "876": {
+      "name": "Finalist at DreamHack 2013",
+      "en": "Finalist at DreamHack 2013",
+      "zh_hans": "2013年 DreamHack 锦标赛决赛选手",
+      "zh_hant": "DreamHack 2013 的決賽選手"
+    },
+    "877": {
+      "name": "Semifinalist at DreamHack 2013",
+      "en": "Semifinalist at DreamHack 2013",
+      "zh_hans": "2013年 DreamHack 锦标赛半决赛选手",
+      "zh_hant": "DreamHack 2013 的準決賽選手"
+    },
+    "878": {
+      "name": "Quarterfinalist at DreamHack 2013",
+      "en": "Quarterfinalist at DreamHack 2013",
+      "zh_hans": "2013年 DreamHack 锦标赛四分之一决赛选手",
+      "zh_hant": "DreamHack 2013 前八強"
+    },
+    "879": {
+      "name": "Champion at EMS One Katowice 2014",
+      "en": "Champion at EMS One Katowice 2014",
+      "zh_hans": "2014年 EMS One 卡托维兹锦标赛冠军",
+      "zh_hant": "EMS One Katowice 2014 的冠軍"
+    },
+    "880": {
+      "name": "Finalist at EMS One Katowice 2014",
+      "en": "Finalist at EMS One Katowice 2014",
+      "zh_hans": "2014年 EMS One 卡托维兹锦标赛决赛选手",
+      "zh_hant": "EMS One Katowice 2014 的決賽選手"
+    },
+    "881": {
+      "name": "Semifinalist at EMS One Katowice 2014",
+      "en": "Semifinalist at EMS One Katowice 2014",
+      "zh_hans": "2014年 EMS One 卡托维兹锦标赛半决赛选手",
+      "zh_hant": "EMS One Katowice 2014 的準決賽選手"
+    },
+    "882": {
+      "name": "Quarterfinalist at EMS One Katowice 2014",
+      "en": "Quarterfinalist at EMS One Katowice 2014",
+      "zh_hans": "2014年 EMS One 卡托维兹锦标赛四分之一决赛选手",
+      "zh_hant": "EMS One Katowice 2014 前八強"
+    },
+    "883": {
+      "name": "Champion at ESL One Cologne 2014",
+      "en": "Champion at ESL One Cologne 2014",
+      "zh_hans": "2014年 ESL One 科隆锦标赛冠军",
+      "zh_hant": "ESL One Cologne 2014 的冠軍"
+    },
+    "884": {
+      "name": "Finalist at ESL One Cologne 2014",
+      "en": "Finalist at ESL One Cologne 2014",
+      "zh_hans": "2014年 ESL One 科隆锦标赛决赛选手",
+      "zh_hant": "ESL One Cologne 2014  的決賽選手"
+    },
+    "885": {
+      "name": "Semifinalist at ESL One Cologne 2014",
+      "en": "Semifinalist at ESL One Cologne 2014",
+      "zh_hans": "2014年 ESL One 科隆锦标赛半决赛选手",
+      "zh_hant": "ESL One Cologne 2014 的準決賽選手"
+    },
+    "886": {
+      "name": "Quarterfinalist at ESL One Cologne 2014",
+      "en": "Quarterfinalist at ESL One Cologne 2014",
+      "zh_hans": "2014年 ESL One 科隆锦标赛四分之一决赛选手",
+      "zh_hant": "ESL One Cologne 2014 前八強"
+    },
+    "887": {
+      "name": "Bronze Cologne 2014 Pick'Em Trophy",
+      "en": "Bronze Cologne 2014 Pick'Em Trophy",
+      "zh_hans": "2014年科隆锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Cologne 2014 投注挑戰盃"
+    },
+    "888": {
+      "name": "Silver Cologne 2014 Pick'Em Trophy",
+      "en": "Silver Cologne 2014 Pick'Em Trophy",
+      "zh_hans": "2014年科隆锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Cologne 2014 投注挑戰盃"
+    },
+    "889": {
+      "name": "Gold Cologne 2014 Pick'Em Trophy",
+      "en": "Gold Cologne 2014 Pick'Em Trophy",
+      "zh_hans": "2014年科隆锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Cologne 2014 投注挑戰盃"
+    },
+    "890": {
+      "name": "Champion at DreamHack Winter 2014",
+      "en": "Champion at DreamHack Winter 2014",
+      "zh_hans": "2014年 DreamHack 冬季锦标赛冠军",
+      "zh_hant": "DreamHack Winter 2014 冠軍"
+    },
+    "891": {
+      "name": "Finalist at DreamHack Winter 2014",
+      "en": "Finalist at DreamHack Winter 2014",
+      "zh_hans": "2014年 DreamHack 冬季锦标赛决赛选手",
+      "zh_hant": "DreamHack Winter 2014 的決賽選手"
+    },
+    "892": {
+      "name": "Semifinalist at DreamHack Winter 2014",
+      "en": "Semifinalist at DreamHack Winter 2014",
+      "zh_hans": "2014年 DreamHack 冬季锦标赛半决赛选手",
+      "zh_hant": "DreamHack Winter 2014 的準決賽選手"
+    },
+    "893": {
+      "name": "Quarterfinalist at DreamHack Winter 2014",
+      "en": "Quarterfinalist at DreamHack Winter 2014",
+      "zh_hans": "2014年 DreamHack 冬季锦标赛四分之一决赛选手",
+      "zh_hant": "DreamHack Winter 2014 前八強"
+    },
+    "894": {
+      "name": "Bronze DreamHack 2014 Pick'Em Trophy",
+      "en": "Bronze DreamHack 2014 Pick'Em Trophy",
+      "zh_hans": "2014年 DreamHack 锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 DreamHack 2014 投注挑戰盃"
+    },
+    "895": {
+      "name": "Silver DreamHack 2014 Pick'Em Trophy",
+      "en": "Silver DreamHack 2014 Pick'Em Trophy",
+      "zh_hans": "2014年 DreamHack 锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 DreamHack 2014 投注挑戰盃"
+    },
+    "896": {
+      "name": "Gold DreamHack 2014 Pick'Em Trophy",
+      "en": "Gold DreamHack 2014 Pick'Em Trophy",
+      "zh_hans": "2014年 DreamHack 冬季竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 DreamHack 2014 投注挑戰盃"
+    },
+    "897": {
+      "name": "Champion at ESL One Katowice 2015",
+      "en": "Champion at ESL One Katowice 2015",
+      "zh_hans": "2015年 ESL One 卡托维兹锦标赛冠军",
+      "zh_hant": "ESL One Katowice 2015 的冠軍"
+    },
+    "898": {
+      "name": "Finalist at ESL One Katowice 2015",
+      "en": "Finalist at ESL One Katowice 2015",
+      "zh_hans": "2015年 ESL One 卡托维兹锦标赛决赛选手",
+      "zh_hant": "ESL One Katowice 2015 決賽選手"
+    },
+    "899": {
+      "name": "Semifinalist at ESL One Katowice 2015",
+      "en": "Semifinalist at ESL One Katowice 2015",
+      "zh_hans": "2015年 ESL One 卡托维兹锦标赛半决赛选手",
+      "zh_hant": "ESL One Katowice 2015 半決賽選手"
+    },
+    "900": {
+      "name": "Quarterfinalist at ESL One Katowice 2015",
+      "en": "Quarterfinalist at ESL One Katowice 2015",
+      "zh_hans": "2015年 ESL One 卡托维兹锦标赛四分之一决赛选手",
+      "zh_hant": "ESL One Katowice 2015 前八強決賽選手"
+    },
+    "901": {
+      "name": "Bronze Katowice 2015 Pick'Em Trophy",
+      "en": "Bronze Katowice 2015 Pick'Em Trophy",
+      "zh_hans": "2015年卡托维兹锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Katowice 2015 投注挑戰盃"
+    },
+    "902": {
+      "name": "Silver Katowice 2015 Pick'Em Trophy",
+      "en": "Silver Katowice 2015 Pick'Em Trophy",
+      "zh_hans": "2015年卡托维兹锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Katowice 2015 投注挑戰盃"
+    },
+    "903": {
+      "name": "Gold Katowice 2015 Pick'Em Trophy",
+      "en": "Gold Katowice 2015 Pick'Em Trophy",
+      "zh_hans": "2015年卡托维兹锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Katowice 2015 投注挑戰盃"
+    },
+    "904": {
+      "name": "Champion at ESL One Cologne 2015",
+      "en": "Champion at ESL One Cologne 2015",
+      "zh_hans": "2015年 ESL One 科隆锦标赛冠军",
+      "zh_hant": "ESL One Cologne 2015 的冠軍"
+    },
+    "905": {
+      "name": "Finalist at ESL One Cologne 2015",
+      "en": "Finalist at ESL One Cologne 2015",
+      "zh_hans": "2015年 ESL One 科隆锦标赛决赛选手",
+      "zh_hant": "ESL One Cologne 2015 的決賽選手"
+    },
+    "906": {
+      "name": "Semifinalist at ESL One Cologne 2015",
+      "en": "Semifinalist at ESL One Cologne 2015",
+      "zh_hans": "2015年 ESL One 科隆锦标赛半决赛选手",
+      "zh_hant": "ESL One Cologne 2015 的準決賽選手"
+    },
+    "907": {
+      "name": "Quarterfinalist at ESL One Cologne 2015",
+      "en": "Quarterfinalist at ESL One Cologne 2015",
+      "zh_hans": "2015年 ESL One 科隆锦标赛四分之一决赛选手",
+      "zh_hant": "ESL One Cologne 2015 前八強決賽選手"
+    },
+    "908": {
+      "name": "Bronze Cologne 2015 Pick'Em Trophy",
+      "en": "Bronze Cologne 2015 Pick'Em Trophy",
+      "zh_hans": "2015年科隆锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Cologne 2015 投注挑戰盃"
+    },
+    "909": {
+      "name": "Silver Cologne 2015 Pick'Em Trophy",
+      "en": "Silver Cologne 2015 Pick'Em Trophy",
+      "zh_hans": "2015年科隆锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Cologne 2015 投注挑戰盃"
+    },
+    "910": {
+      "name": "Gold Cologne 2015 Pick'Em Trophy",
+      "en": "Gold Cologne 2015 Pick'Em Trophy",
+      "zh_hans": "2015年科隆锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Cologne 2015 投注挑戰盃"
+    },
+    "911": {
+      "name": "Bronze Cluj-Napoca 2015 Pick'Em Trophy",
+      "en": "Bronze Cluj-Napoca 2015 Pick'Em Trophy",
+      "zh_hans": "2015年克卢日-纳波卡锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Cluj-Napoca 2015 投注挑戰盃"
+    },
+    "912": {
+      "name": "Silver Cluj-Napoca 2015 Pick'Em Trophy",
+      "en": "Silver Cluj-Napoca 2015 Pick'Em Trophy",
+      "zh_hans": "2015年克卢日-纳波卡锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Cluj-Napoca 2015 投注挑戰盃"
+    },
+    "913": {
+      "name": "Gold Cluj-Napoca 2015 Pick'Em Trophy",
+      "en": "Gold Cluj-Napoca 2015 Pick'Em Trophy",
+      "zh_hans": "2015年克卢日-纳波卡锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Cluj-Napoca 2015 投注挑戰盃"
+    },
+    "914": {
+      "name": "Bronze Cluj-Napoca 2015 Fantasy Trophy",
+      "en": "Bronze Cluj-Napoca 2015 Fantasy Trophy",
+      "zh_hans": "2015年克卢日-纳波卡锦标赛青铜级梦幻纪念奖牌",
+      "zh_hant": "銅牌 Cluj-Napoca 2015 夢幻隊伍挑戰盃"
+    },
+    "915": {
+      "name": "Silver Cluj-Napoca 2015 Fantasy Trophy",
+      "en": "Silver Cluj-Napoca 2015 Fantasy Trophy",
+      "zh_hans": "2015年克卢日-纳波卡锦标赛梦幻白银级纪念奖牌",
+      "zh_hant": "銀牌 Cluj-Napoca 2015 夢幻隊伍挑戰盃"
+    },
+    "916": {
+      "name": "Gold Cluj-Napoca 2015 Fantasy Trophy",
+      "en": "Gold Cluj-Napoca 2015 Fantasy Trophy",
+      "zh_hans": "2015年克卢日-纳波卡锦标赛梦幻黄金级纪念奖牌",
+      "zh_hant": "金牌 Cluj-Napoca 2015 夢幻隊伍挑戰盃"
+    },
+    "917": {
+      "name": "Champion at DreamHack Cluj-Napoca 2015",
+      "en": "Champion at DreamHack Cluj-Napoca 2015",
+      "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛冠军",
+      "zh_hant": "DreamHack Cluj-Napoca 2015 冠軍"
+    },
+    "918": {
+      "name": "Finalist at DreamHack Cluj-Napoca 2015",
+      "en": "Finalist at DreamHack Cluj-Napoca 2015",
+      "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛决赛选手",
+      "zh_hant": "DreamHack Cluj-Napoca 2015 的決賽選手"
+    },
+    "919": {
+      "name": "Semifinalist at DreamHack Cluj-Napoca 2015",
+      "en": "Semifinalist at DreamHack Cluj-Napoca 2015",
+      "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛半决赛选手",
+      "zh_hant": "DreamHack Cluj-Napoca 2015 的準決賽選手"
+    },
+    "920": {
+      "name": "Quarterfinalist at DreamHack Cluj-Napoca 2015",
+      "en": "Quarterfinalist at DreamHack Cluj-Napoca 2015",
+      "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛四分之一决赛选手",
+      "zh_hant": "DreamHack Cluj-Napoca 2015 前八強決賽選手"
+    },
+    "921": {
+      "name": "Bronze Columbus 2016 Pick'Em Trophy",
+      "en": "Bronze Columbus 2016 Pick'Em Trophy",
+      "zh_hans": "2016年哥伦布锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Columbus 2016 投注挑戰盃"
+    },
+    "922": {
+      "name": "Silver Columbus 2016 Pick'Em Trophy",
+      "en": "Silver Columbus 2016 Pick'Em Trophy",
+      "zh_hans": "2016年哥伦布锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Columbus 2016 投注挑戰盃"
+    },
+    "923": {
+      "name": "Gold Columbus 2016 Pick'Em Trophy",
+      "en": "Gold Columbus 2016 Pick'Em Trophy",
+      "zh_hans": "2016年哥伦布锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Columbus 2016 投注挑戰盃"
+    },
+    "924": {
+      "name": "Bronze Columbus 2016 Fantasy Trophy",
+      "en": "Bronze Columbus 2016 Fantasy Trophy",
+      "zh_hans": "2016年哥伦布锦标赛梦幻青铜级纪念奖牌",
+      "zh_hant": "銅牌 Columbus 2016 夢幻隊伍挑戰盃"
+    },
+    "925": {
+      "name": "Silver Columbus 2016 Fantasy Trophy",
+      "en": "Silver Columbus 2016 Fantasy Trophy",
+      "zh_hans": "2016年哥伦布锦标赛梦幻白银级纪念奖牌",
+      "zh_hant": "銀牌 Columbus 2016 夢幻隊伍挑戰盃"
+    },
+    "926": {
+      "name": "Gold Columbus 2016 Fantasy Trophy",
+      "en": "Gold Columbus 2016 Fantasy Trophy",
+      "zh_hans": "2016年哥伦布锦标赛梦幻黄金级纪念奖牌",
+      "zh_hant": "金牌 Columbus 2016 夢幻隊伍挑戰盃"
+    },
+    "927": {
+      "name": "Champion at MLG Columbus 2016",
+      "en": "Champion at MLG Columbus 2016",
+      "zh_hans": "2016年 MLG 哥伦布锦标赛冠军",
+      "zh_hant": "MLG Columbus 2016 錦標賽冠軍"
+    },
+    "928": {
+      "name": "Finalist at MLG Columbus 2016",
+      "en": "Finalist at MLG Columbus 2016",
+      "zh_hans": "2016年 MLG 哥伦布锦标赛决赛选手",
+      "zh_hant": "MLG Columbus 2016 決賽選手"
+    },
+    "929": {
+      "name": "Semifinalist at MLG Columbus 2016",
+      "en": "Semifinalist at MLG Columbus 2016",
+      "zh_hans": "2016年 MLG 哥伦布锦标赛半决赛选手",
+      "zh_hant": "MLG Columbus 2016 的準決賽選手"
+    },
+    "930": {
+      "name": "Quarterfinalist at MLG Columbus 2016",
+      "en": "Quarterfinalist at MLG Columbus 2016",
+      "zh_hans": "2016年 MLG 哥伦布锦标赛四分之一决赛选手",
+      "zh_hant": "MLG Columbus 2016 前八強選手"
+    },
+    "931": {
+      "name": "Champion at ESL One Cologne 2016",
+      "en": "Champion at ESL One Cologne 2016",
+      "zh_hans": "2016年 ESL One 科隆锦标赛冠军",
+      "zh_hant": "ESL One Cologne 2016 冠軍"
+    },
+    "932": {
+      "name": "Finalist at ESL One Cologne 2016",
+      "en": "Finalist at ESL One Cologne 2016",
+      "zh_hans": "2016年 ESL One 科隆锦标赛决赛选手",
+      "zh_hant": "ESL One Cologne 2016 決賽選手"
+    },
+    "933": {
+      "name": "Semifinalist at ESL One Cologne 2016",
+      "en": "Semifinalist at ESL One Cologne 2016",
+      "zh_hans": "2016年 ESL One 科隆锦标赛半决赛选手",
+      "zh_hant": "ESL One Cologne 2016 準決賽選手"
+    },
+    "934": {
+      "name": "Quarterfinalist at ESL One Cologne 2016",
+      "en": "Quarterfinalist at ESL One Cologne 2016",
+      "zh_hans": "2016年 ESL One 科隆锦标赛四分之一决赛选手",
+      "zh_hant": "2016 年 ESL One 科隆錦標賽八強隊伍"
+    },
+    "935": {
+      "name": "Bronze Cologne 2016 Pick'Em Trophy",
+      "en": "Bronze Cologne 2016 Pick'Em Trophy",
+      "zh_hans": "2016年科隆锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Cologne 2016 投注挑戰盃"
+    },
+    "936": {
+      "name": "Silver Cologne 2016 Pick'Em Trophy",
+      "en": "Silver Cologne 2016 Pick'Em Trophy",
+      "zh_hans": "2016年科隆锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Cologne 2016 投注挑戰盃"
+    },
+    "937": {
+      "name": "Gold Cologne 2016 Pick'Em Trophy",
+      "en": "Gold Cologne 2016 Pick'Em Trophy",
+      "zh_hans": "2016年科隆锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Cologne 2016 投注挑戰盃"
+    },
+    "938": {
+      "name": "Bronze Cologne 2016 Fantasy Trophy",
+      "en": "Bronze Cologne 2016 Fantasy Trophy",
+      "zh_hans": "2016年科隆锦标赛梦幻青铜级纪念奖牌",
+      "zh_hant": "銅牌 Cologne 2016 夢幻隊伍挑戰盃"
+    },
+    "939": {
+      "name": "Silver Cologne 2016 Fantasy Trophy",
+      "en": "Silver Cologne 2016 Fantasy Trophy",
+      "zh_hans": "2016年科隆锦标赛梦幻白银级纪念奖牌",
+      "zh_hant": "銀牌 Cologne 2016 夢幻隊伍挑戰盃"
+    },
+    "940": {
+      "name": "Gold Cologne 2016 Fantasy Trophy",
+      "en": "Gold Cologne 2016 Fantasy Trophy",
+      "zh_hans": "2016年科隆锦标赛梦幻黄金级纪念奖牌",
+      "zh_hant": "金牌 Cologne 2016 夢幻隊伍挑戰盃"
+    },
+    "941": {
+      "name": "Champion at ELEAGUE Atlanta 2017",
+      "en": "Champion at ELEAGUE Atlanta 2017",
+      "zh_hans": "2017年 ELEAGUE 亚特兰大锦标赛冠军",
+      "zh_hant": "2017 ELEAGUE 亞特蘭大錦標賽冠軍"
+    },
+    "942": {
+      "name": "Finalist at ELEAGUE Atlanta 2017",
+      "en": "Finalist at ELEAGUE Atlanta 2017",
+      "zh_hans": "2017年 ELEAGUE 亚特兰大锦标赛决赛选手",
+      "zh_hant": "2017 ELEAGUE 亞特蘭大錦標賽決賽選手"
+    },
+    "943": {
+      "name": "Semifinalist at ELEAGUE Atlanta 2017",
+      "en": "Semifinalist at ELEAGUE Atlanta 2017",
+      "zh_hans": "2017年 ELEAGUE 亚特兰大锦标赛半决赛选手",
+      "zh_hant": "2017 ELEAGUE 亞特蘭大錦標賽準決賽選手"
+    },
+    "944": {
+      "name": "Quarterfinalist at ELEAGUE Atlanta 2017",
+      "en": "Quarterfinalist at ELEAGUE Atlanta 2017",
+      "zh_hans": "2017年 ELEAGUE 亚特兰大锦标赛四分之一决赛选手",
+      "zh_hant": "2017 ELEAGUE 亞特蘭大錦標賽半準決賽選手"
+    },
+    "945": {
+      "name": "Bronze Atlanta 2017 Pick'Em Trophy",
+      "en": "Bronze Atlanta 2017 Pick'Em Trophy",
+      "zh_hans": "2017年亚特兰大锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Atlanta 2017 投注挑戰盃"
+    },
+    "946": {
+      "name": "Silver Atlanta 2017 Pick'Em Trophy",
+      "en": "Silver Atlanta 2017 Pick'Em Trophy",
+      "zh_hans": "2017年亚特兰大锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Atlanta 2017 投注挑戰盃"
+    },
+    "947": {
+      "name": "Gold Atlanta 2017 Pick'Em Trophy",
+      "en": "Gold Atlanta 2017 Pick'Em Trophy",
+      "zh_hans": "2017年亚特兰大锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Atlanta 2017 投注挑戰盃"
+    },
+    "948": {
+      "name": "Champion at PGL Krakow 2017",
+      "en": "Champion at PGL Krakow 2017",
+      "zh_hans": "2017年 PGL 克拉科夫锦标赛冠军",
+      "zh_hant": "PGL Krakow 2017 冠軍"
+    },
+    "949": {
+      "name": "Finalist at PGL Krakow 2017",
+      "en": "Finalist at PGL Krakow 2017",
+      "zh_hans": "2017年 PGL 克拉科夫锦标赛决赛选手",
+      "zh_hant": "PGL Krakow 2017 決賽選手"
+    },
+    "950": {
+      "name": "Semifinalist at PGL Krakow 2017",
+      "en": "Semifinalist at PGL Krakow 2017",
+      "zh_hans": "2017年 PGL 克拉科夫锦标赛半决赛选手",
+      "zh_hant": "PGL Krakow 2017 準決賽選手"
+    },
+    "951": {
+      "name": "Quarterfinalist at PGL Krakow 2017",
+      "en": "Quarterfinalist at PGL Krakow 2017",
+      "zh_hans": "2017年 PGL 克拉科夫锦标赛四分之一决赛选手",
+      "zh_hant": "PGL Krakow 2017 前八強選手"
+    },
+    "952": {
+      "name": "Bronze Krakow 2017 Pick'Em Trophy",
+      "en": "Bronze Krakow 2017 Pick'Em Trophy",
+      "zh_hans": "2017年克拉科夫锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Krakow 2017 投注挑戰盃"
+    },
+    "953": {
+      "name": "Silver Krakow 2017 Pick'Em Trophy",
+      "en": "Silver Krakow 2017 Pick'Em Trophy",
+      "zh_hans": "2017年克拉科夫锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Krakow 2017 投注挑戰盃"
+    },
+    "954": {
+      "name": "Gold Krakow 2017 Pick'Em Trophy",
+      "en": "Gold Krakow 2017 Pick'Em Trophy",
+      "zh_hans": "2017年克拉科夫锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Krakow 2017 投注挑戰盃"
+    },
+    "955": {
+      "name": "Champion at ELEAGUE Boston 2018",
+      "en": "Champion at ELEAGUE Boston 2018",
+      "zh_hans": "2018年 ELEAGUE 波士顿锦标赛冠军",
+      "zh_hant": "ELEAGUE Boston 2018 冠軍"
+    },
+    "956": {
+      "name": "Finalist at ELEAGUE Boston 2018",
+      "en": "Finalist at ELEAGUE Boston 2018",
+      "zh_hans": "2018年 ELEAGUE 波士顿锦标赛决赛选手",
+      "zh_hant": "ELEAGUE Boston 2018 決賽選手"
+    },
+    "957": {
+      "name": "Semifinalist at ELEAGUE Boston 2018",
+      "en": "Semifinalist at ELEAGUE Boston 2018",
+      "zh_hans": "2018年 ELEAGUE 波士顿锦标赛半决赛选手",
+      "zh_hant": "ELEAGUE Boston 2018 準決賽選手"
+    },
+    "958": {
+      "name": "Quarterfinalist at ELEAGUE Boston 2018",
+      "en": "Quarterfinalist at ELEAGUE Boston 2018",
+      "zh_hans": "2018年 ELEAGUE 波士顿锦标赛四分之一决赛选手",
+      "zh_hant": "ELEAGUE Boston 2018 前八強選手"
+    },
+    "959": {
+      "name": "Bronze Boston 2018 Pick'Em Trophy",
+      "en": "Bronze Boston 2018 Pick'Em Trophy",
+      "zh_hans": "2018年波士顿锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 Boston 2018 投注挑戰盃"
+    },
+    "960": {
+      "name": "Silver Boston 2018 Pick'Em Trophy",
+      "en": "Silver Boston 2018 Pick'Em Trophy",
+      "zh_hans": "2018年波士顿锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 Boston 2018 投注挑戰盃"
+    },
+    "961": {
+      "name": "Gold Boston 2018 Pick'Em Trophy",
+      "en": "Gold Boston 2018 Pick'Em Trophy",
+      "zh_hans": "2018年波士顿锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 Boston 2018 投注挑戰盃"
+    },
+    "962": {
+      "name": "Champion at FACEIT London 2018",
+      "en": "Champion at FACEIT London 2018",
+      "zh_hans": "2018年 FACEIT 伦敦锦标赛冠军",
+      "zh_hant": "FACEIT London 2018 冠軍"
+    },
+    "963": {
+      "name": "Finalist at FACEIT London 2018",
+      "en": "Finalist at FACEIT London 2018",
+      "zh_hans": "2018年 FACEIT 伦敦锦标赛决赛选手",
+      "zh_hant": "FACEIT London 2018 決賽選手"
+    },
+    "964": {
+      "name": "Semifinalist at FACEIT London 2018",
+      "en": "Semifinalist at FACEIT London 2018",
+      "zh_hans": "2018年 FACEIT 伦敦锦标赛半决赛选手",
+      "zh_hant": "FACEIT London 2018 準決賽選手"
+    },
+    "965": {
+      "name": "Quarterfinalist at FACEIT London 2018",
+      "en": "Quarterfinalist at FACEIT London 2018",
+      "zh_hans": "2018年 FACEIT 伦敦锦标赛四分之一决赛选手",
+      "zh_hant": "FACEIT London 2018 前八強選手"
+    },
+    "966": {
+      "name": "Bronze London 2018 Pick'Em Trophy",
+      "en": "Bronze London 2018 Pick'Em Trophy",
+      "zh_hans": "2018年伦敦锦标赛竞猜青铜级纪念奖牌",
+      "zh_hant": "銅牌 London 2018 投注挑戰盃"
+    },
+    "967": {
+      "name": "Silver London 2018 Pick'Em Trophy",
+      "en": "Silver London 2018 Pick'Em Trophy",
+      "zh_hans": "2018年伦敦锦标赛竞猜白银级纪念奖牌",
+      "zh_hant": "銀牌 London 2018 投注挑戰盃"
+    },
+    "968": {
+      "name": "Gold London 2018 Pick'Em Trophy",
+      "en": "Gold London 2018 Pick'Em Trophy",
+      "zh_hans": "2018年伦敦锦标赛竞猜黄金级纪念奖牌",
+      "zh_hant": "金牌 London 2018 投注挑戰盃"
+    },
+    "969": {
+      "name": "10 Year Veteran Coin",
+      "en": "10 Year Veteran Coin",
+      "zh_hans": "10 年老兵硬币",
+      "zh_hant": "10 年老兵硬幣"
+    },
+    "970": {
+      "name": "Loyalty Badge",
+      "en": "Loyalty Badge",
+      "zh_hans": "忠诚徽章",
+      "zh_hant": "忠誠勳章"
+    },
+    "971": {
+      "name": "Champion at IEM Katowice 2019",
+      "en": "Champion at IEM Katowice 2019",
+      "zh_hans": "IEM 卡托维兹 2019 冠军",
+      "zh_hant": "IEM Katowice 2019 冠軍"
+    },
+    "972": {
+      "name": "Finalist at IEM Katowice 2019",
+      "en": "Finalist at IEM Katowice 2019",
+      "zh_hans": "IEM 卡托维兹 2019 决赛选手",
+      "zh_hant": "IEM Katowice 2019 決賽選手"
+    },
+    "973": {
+      "name": "Semifinalist at IEM Katowice 2019",
+      "en": "Semifinalist at IEM Katowice 2019",
+      "zh_hans": "IEM 卡托维兹 2019 半决赛选手",
+      "zh_hant": "IEM Katowice 2019 準決賽選手"
+    },
+    "974": {
+      "name": "Quarterfinalist at IEM Katowice 2019",
+      "en": "Quarterfinalist at IEM Katowice 2019",
+      "zh_hans": "IEM 卡托维兹 2019 四分之一决赛选手",
+      "zh_hant": "IEM Katowice 2019 前八強選手"
+    },
+    "975": {
+      "name": "Champion at StarLadder Berlin 2019",
+      "en": "Champion at StarLadder Berlin 2019",
+      "zh_hans": "2019年 StarLadder 柏林锦标赛冠军",
+      "zh_hant": "StarLadder Berlin 2019 冠軍"
+    },
+    "976": {
+      "name": "Finalist at StarLadder Berlin 2019",
+      "en": "Finalist at StarLadder Berlin 2019",
+      "zh_hans": "2019年 StarLadder 柏林锦标赛决赛选手",
+      "zh_hant": "StarLadder Berlin 2019 決賽選手"
+    },
+    "977": {
+      "name": "Semifinalist at StarLadder Berlin 2019",
+      "en": "Semifinalist at StarLadder Berlin 2019",
+      "zh_hans": "2019年 StarLadder 柏林锦标赛半决赛选手",
+      "zh_hant": "StarLadder Berlin 2019 準決賽選手"
+    },
+    "978": {
+      "name": "Quarterfinalist at StarLadder Berlin 2019",
+      "en": "Quarterfinalist at StarLadder Berlin 2019",
+      "zh_hans": "2019年 StarLadder 柏林锦标赛四分之一决赛选手",
+      "zh_hant": "StarLadder Berlin 2019  前八強選手"
+    },
+    "979": {
+      "name": "Champion at PGL Stockholm 2021",
+      "en": "Champion at PGL Stockholm 2021",
+      "zh_hans": "2021年 PGL 斯德哥尔摩锦标赛冠军",
+      "zh_hant": "PGL Stockholm 2021 冠軍"
+    },
+    "980": {
+      "name": "Finalist at PGL Stockholm 2021",
+      "en": "Finalist at PGL Stockholm 2021",
+      "zh_hans": "2021年 PGL 斯德哥尔摩锦标赛决赛选手",
+      "zh_hant": "PGL Stockholm 2021 決賽選手"
+    },
+    "981": {
+      "name": "Semifinalist at PGL Stockholm 2021",
+      "en": "Semifinalist at PGL Stockholm 2021",
+      "zh_hans": "2021年 PGL 斯德哥尔摩锦标赛半决赛选手",
+      "zh_hant": "PGL Stockholm 2021 準決賽選手"
+    },
+    "982": {
+      "name": "Quarterfinalist at PGL Stockholm 2021",
+      "en": "Quarterfinalist at PGL Stockholm 2021",
+      "zh_hans": "2021年 PGL 斯德哥尔摩锦标赛四分之一决赛选手",
+      "zh_hant": "PGL Stockholm 2021 前八強選手"
+    },
+    "983": {
+      "name": "Champion at PGL Antwerp 2022",
+      "en": "Champion at PGL Antwerp 2022",
+      "zh_hans": "2022年 PGL 安特卫普锦标赛冠军",
+      "zh_hant": "PGL Antwerp 2022 冠軍"
+    },
+    "984": {
+      "name": "Finalist at PGL Antwerp 2022",
+      "en": "Finalist at PGL Antwerp 2022",
+      "zh_hans": "2022年 PGL 安特卫普锦标赛决赛选手",
+      "zh_hant": "PGL Antwerp 2022 亞軍"
+    },
+    "985": {
+      "name": "Semifinalist at PGL Antwerp 2022",
+      "en": "Semifinalist at PGL Antwerp 2022",
+      "zh_hans": "2022年 PGL 安特卫普锦标赛半决赛选手",
+      "zh_hant": "PGL Antwerp 2022 四強選手"
+    },
+    "986": {
+      "name": "Quarterfinalist at PGL Antwerp 2022",
+      "en": "Quarterfinalist at PGL Antwerp 2022",
+      "zh_hans": "2022年 PGL 安特卫普锦标赛四分之一决赛选手",
+      "zh_hant": "PGL Antwerp 2022 八強選手"
+    },
+    "987": {
+      "name": "10 Year Birthday Coin",
+      "en": "10 Year Birthday Coin",
+      "zh_hans": "CS:GO 10周年生日硬币",
+      "zh_hant": "10 歲生日硬幣"
+    },
+    "988": {
+      "name": "Champion at IEM Rio 2022",
+      "en": "Champion at IEM Rio 2022",
+      "zh_hans": "2022年 IEM 里约热内卢锦标赛冠军",
+      "zh_hant": "IEM Rio 2022 冠軍"
+    },
+    "989": {
+      "name": "Finalist at IEM Rio 2022",
+      "en": "Finalist at IEM Rio 2022",
+      "zh_hans": "2022年 IEM 里约热内卢锦标赛决赛选手",
+      "zh_hant": "IEM Rio 2022 亞軍"
+    },
+    "990": {
+      "name": "Semifinalist at IEM Rio 2022",
+      "en": "Semifinalist at IEM Rio 2022",
+      "zh_hans": "2022年 IEM 里约热内卢锦标赛半决赛选手",
+      "zh_hant": "IEM Rio 2022 四強選手"
+    },
+    "991": {
+      "name": "Quarterfinalist at IEM Rio 2022",
+      "en": "Quarterfinalist at IEM Rio 2022",
+      "zh_hans": "2022年 IEM 里约热内卢锦标赛四分之一决赛选手",
+      "zh_hant": "IEM Rio 2022 八強選手"
+    },
+    "992": {
+      "name": "Champion at BLAST.tv Paris 2023",
+      "en": "Champion at BLAST.tv Paris 2023",
+      "zh_hans": "2023年 BLAST.tv 巴黎锦标赛冠军",
+      "zh_hant": "BLAST.tv Paris 2023 的冠軍"
+    },
+    "993": {
+      "name": "Finalist at BLAST.tv Paris 2023",
+      "en": "Finalist at BLAST.tv Paris 2023",
+      "zh_hans": "2023年 BLAST.tv 巴黎锦标赛决赛选手",
+      "zh_hant": "BLAST.tv Paris 2023 的亞軍"
+    },
+    "994": {
+      "name": "Semifinalist at BLAST.tv Paris 2023",
+      "en": "Semifinalist at BLAST.tv Paris 2023",
+      "zh_hans": "2023年 BLAST.tv 巴黎锦标赛半决赛选手",
+      "zh_hant": "BLAST.tv Paris 2023 的前四強選手"
+    },
+    "995": {
+      "name": "Quarterfinalist at BLAST.tv Paris 2023",
+      "en": "Quarterfinalist at BLAST.tv Paris 2023",
+      "zh_hans": "2023年 BLAST.tv 巴黎锦标赛四分之一决赛选手",
+      "zh_hant": "BLAST.tv Paris 2023 的前八強選手"
+    },
+    "996": {
+      "name": "Global Offensive Badge",
+      "en": "Global Offensive Badge",
+      "zh_hans": "全球攻势徽章",
+      "zh_hant": "全球攻勢勳章"
+    },
+    "1001": {
+      "name": "Operation Payback Challenge Coin",
+      "en": "Operation Payback Challenge Coin",
+      "zh_hans": "“回赠大行动”挑战币",
+      "zh_hant": "《回饋行動》挑戰幣"
+    },
+    "1002": {
+      "name": "Silver Operation Payback Coin",
+      "en": "Silver Operation Payback Coin",
+      "zh_hans": "“回赠大行动”银币",
+      "zh_hant": "《回饋行動》銀幣"
+    },
+    "1003": {
+      "name": "Gold Operation Payback Coin",
+      "en": "Gold Operation Payback Coin",
+      "zh_hans": "“回赠大行动”金币",
+      "zh_hant": "《回饋行動》金幣"
+    },
+    "1004": {
+      "name": "Museum Map Coin",
+      "en": "Museum Map Coin",
+      "zh_hans": "突击博物馆地图币",
+      "zh_hant": "Museum 地圖硬幣"
+    },
+    "1005": {
+      "name": "Downtown Map Coin",
+      "en": "Downtown Map Coin",
+      "zh_hans": "商业中心地图币",
+      "zh_hant": "Downtown 地圖硬幣"
+    },
+    "1006": {
+      "name": "Thunder Map Coin",
+      "en": "Thunder Map Coin",
+      "zh_hans": "霹雳行动地图币",
+      "zh_hant": "Thunder 地圖硬幣"
+    },
+    "1007": {
+      "name": "Favela Map Coin",
+      "en": "Favela Map Coin",
+      "zh_hans": "决战贫民窟地图币",
+      "zh_hant": "Favela 地圖硬幣"
+    },
+    "1008": {
+      "name": "Motel Map Coin",
+      "en": "Motel Map Coin",
+      "zh_hans": "汽车旅馆地图币",
+      "zh_hant": "Motel 地圖硬幣"
+    },
+    "1009": {
+      "name": "Seaside Map Coin",
+      "en": "Seaside Map Coin",
+      "zh_hans": "海滨危机地图币",
+      "zh_hant": "Seaside 地圖硬幣"
+    },
+    "1010": {
+      "name": "Library Map Coin",
+      "en": "Library Map Coin",
+      "zh_hans": "火拼图书馆地图币",
+      "zh_hant": "Library 地圖硬幣"
+    },
+    "1013": {
+      "name": "Operation Bravo Challenge Coin",
+      "en": "Operation Bravo Challenge Coin",
+      "zh_hans": "“英勇大行动”挑战币",
+      "zh_hant": "《Bravo 行動》挑戰幣"
+    },
+    "1014": {
+      "name": "Silver Operation Bravo Coin",
+      "en": "Silver Operation Bravo Coin",
+      "zh_hans": "“英勇大行动”银币",
+      "zh_hant": "《Bravo 行動》銀幣"
+    },
+    "1015": {
+      "name": "Gold Operation Bravo Coin",
+      "en": "Gold Operation Bravo Coin",
+      "zh_hans": "“英勇大行动”金币",
+      "zh_hant": "《Bravo 行動》金幣"
+    },
+    "1016": {
+      "name": "Agency Map Coin",
+      "en": "Agency Map Coin",
+      "zh_hans": "办公大楼地图币",
+      "zh_hant": "Agency 地圖硬幣"
+    },
+    "1017": {
+      "name": "Ali Map Coin",
+      "en": "Ali Map Coin",
+      "zh_hans": "阿里镇地图币",
+      "zh_hant": "Ali 地圖硬幣"
+    },
+    "1018": {
+      "name": "Cache Map Coin",
+      "en": "Cache Map Coin",
+      "zh_hans": "死城之谜地图币",
+      "zh_hant": "Cache 地圖硬幣"
+    },
+    "1019": {
+      "name": "Chinatown Map Coin",
+      "en": "Chinatown Map Coin",
+      "zh_hans": "火拼华埠地图币",
+      "zh_hant": "Chinatown 地圖硬幣"
+    },
+    "1020": {
+      "name": "Gwalior Map Coin",
+      "en": "Gwalior Map Coin",
+      "zh_hans": "瓜廖尔堡地图币",
+      "zh_hant": "Gwalior 地圖硬幣"
+    },
+    "1021": {
+      "name": "Ruins Map Coin",
+      "en": "Ruins Map Coin",
+      "zh_hans": "玛雅遗址地图币",
+      "zh_hant": "Ruins 地圖硬幣"
+    },
+    "1022": {
+      "name": "Siege Map Coin",
+      "en": "Siege Map Coin",
+      "zh_hans": "围攻之势地图币",
+      "zh_hant": "Siege 地圖硬幣"
+    },
+    "1024": {
+      "name": "Operation Phoenix Challenge Coin",
+      "en": "Operation Phoenix Challenge Coin",
+      "zh_hans": "“凤凰大行动”挑战币",
+      "zh_hant": "《鳳凰行動》挑戰幣"
+    },
+    "1025": {
+      "name": "Silver Operation Phoenix Coin",
+      "en": "Silver Operation Phoenix Coin",
+      "zh_hans": "“凤凰大行动”银币",
+      "zh_hant": "《鳳凰行動》銀幣"
+    },
+    "1026": {
+      "name": "Gold Operation Phoenix Coin",
+      "en": "Gold Operation Phoenix Coin",
+      "zh_hans": "“凤凰大行动”金币",
+      "zh_hant": "《鳳凰行動》金幣"
+    },
+    "1028": {
+      "name": "Operation Breakout Challenge Coin",
+      "en": "Operation Breakout Challenge Coin",
+      "zh_hans": "“突围大行动”挑战币",
+      "zh_hant": "《突圍行動》挑戰幣"
+    },
+    "1029": {
+      "name": "Silver Operation Breakout Coin",
+      "en": "Silver Operation Breakout Coin",
+      "zh_hans": "“突围大行动”银币",
+      "zh_hant": "《突圍行動》銀幣"
+    },
+    "1030": {
+      "name": "Gold Operation Breakout Coin",
+      "en": "Gold Operation Breakout Coin",
+      "zh_hans": "“突围大行动”金币",
+      "zh_hant": "《突圍行動》金幣"
+    },
+    "1031": {
+      "name": "Castle Map Coin",
+      "en": "Castle Map Coin",
+      "zh_hans": "绝壁城堡地图币",
+      "zh_hant": "Castle 地圖硬幣"
+    },
+    "1032": {
+      "name": "Black Gold Map Coin",
+      "en": "Black Gold Map Coin",
+      "zh_hans": "黑金钻井地图币",
+      "zh_hant": "Black Gold 地圖硬幣"
+    },
+    "1033": {
+      "name": "Rush Map Coin",
+      "en": "Rush Map Coin",
+      "zh_hans": "丛林突袭地图币",
+      "zh_hant": "Rush 地圖硬幣"
+    },
+    "1034": {
+      "name": "Mist Map Coin",
+      "en": "Mist Map Coin",
+      "zh_hans": "雾隐雷达站地图币",
+      "zh_hant": "Mist 地圖硬幣"
+    },
+    "1035": {
+      "name": "Insertion Map Coin",
+      "en": "Insertion Map Coin",
+      "zh_hans": "突入点地图币",
+      "zh_hant": "Insertion 地圖硬幣"
+    },
+    "1036": {
+      "name": "Overgrown Map Coin",
+      "en": "Overgrown Map Coin",
+      "zh_hans": "荒废船坞地图币",
+      "zh_hant": "Overgrown 地圖硬幣"
+    },
+    "1037": {
+      "name": "Marquis Map Coin",
+      "en": "Marquis Map Coin",
+      "zh_hans": "马奎斯城地图币",
+      "zh_hant": "Marquis 地圖硬幣"
+    },
+    "1038": {
+      "name": "Workout Map Coin",
+      "en": "Workout Map Coin",
+      "zh_hans": "健身中心地图币",
+      "zh_hant": "Workout 地圖硬幣"
+    },
+    "1039": {
+      "name": "Backalley Map Coin",
+      "en": "Backalley Map Coin",
+      "zh_hans": "后巷地图币",
+      "zh_hant": "Backalley 地圖硬幣"
+    },
+    "1040": {
+      "name": "Season Map Coin",
+      "en": "Season Map Coin",
+      "zh_hans": "四季公司地图币",
+      "zh_hant": "Season 地圖硬幣"
+    },
+    "1041": {
+      "name": "Bazaar Map Coin",
+      "en": "Bazaar Map Coin",
+      "zh_hans": "中东集市地图币",
+      "zh_hant": "Bazaar 地圖硬幣"
+    },
+    "1042": {
+      "name": "Facade Map Coin",
+      "en": "Facade Map Coin",
+      "zh_hans": "正面突击地图币",
+      "zh_hant": "Facade 地圖硬幣"
+    },
+    "1043": {
+      "name": "Log Map Coin",
+      "en": "Log Map Coin",
+      "zh_hans": "伐木工厂地图币",
+      "zh_hant": "Log 地圖硬幣"
+    },
+    "1044": {
+      "name": "Rails Map Coin",
+      "en": "Rails Map Coin",
+      "zh_hans": "铁路站场地图币",
+      "zh_hant": "Rails 地圖硬幣"
+    },
+    "1045": {
+      "name": "Resort Map Coin",
+      "en": "Resort Map Coin",
+      "zh_hans": "度假村地图币",
+      "zh_hant": "Resort 地圖硬幣"
+    },
+    "1046": {
+      "name": "Zoo Map Coin",
+      "en": "Zoo Map Coin",
+      "zh_hans": "动物园地图币",
+      "zh_hant": "Zoo 地圖硬幣"
+    },
+    "1047": {
+      "name": "Santorini Map Coin",
+      "en": "Santorini Map Coin",
+      "zh_hans": "圣托里尼地图币",
+      "zh_hant": "Santorini 地圖硬幣"
+    },
+    "1048": {
+      "name": "Coast Map Coin",
+      "en": "Coast Map Coin",
+      "zh_hans": "海滨古镇地图币",
+      "zh_hant": "Coast 地圖硬幣"
+    },
+    "1049": {
+      "name": "Mikla Map Coin",
+      "en": "Mikla Map Coin",
+      "zh_hans": "米卡拉巷地图币",
+      "zh_hant": "Mikla 地圖硬幣"
+    },
+    "1050": {
+      "name": "Royal Map Coin",
+      "en": "Royal Map Coin",
+      "zh_hans": "皇家古堡地图币",
+      "zh_hant": "Royal 地圖硬幣"
+    },
+    "1051": {
+      "name": "Empire Map Coin",
+      "en": "Empire Map Coin",
+      "zh_hans": "帝国州公司地图币",
+      "zh_hant": "Empire 地圖硬幣"
+    },
+    "1052": {
+      "name": "Tulip Map Coin",
+      "en": "Tulip Map Coin",
+      "zh_hans": "郁金香城地图币",
+      "zh_hant": "Tulip 地圖硬幣"
+    },
+    "1053": {
+      "name": "Cruise Map Coin",
+      "en": "Cruise Map Coin",
+      "zh_hans": "凶厄游轮地图币",
+      "zh_hant": "Cruise 地圖硬幣"
+    },
+    "1054": {
+      "name": "Subzero Map Coin",
+      "en": "Subzero Map Coin",
+      "zh_hans": "极寒之境地图币",
+      "zh_hant": "Subzero 地圖硬幣"
+    },
+    "1055": {
+      "name": "Biome Map Coin",
+      "en": "Biome Map Coin",
+      "zh_hans": "热带村落地图币",
+      "zh_hant": "Biome 地圖硬幣"
+    },
+    "1056": {
+      "name": "Abbey Map Coin",
+      "en": "Abbey Map Coin",
+      "zh_hans": "修道院地图硬币",
+      "zh_hant": "Abbey 地圖硬幣"
+    },
+    "1057": {
+      "name": "Ruby Map Coin",
+      "en": "Ruby Map Coin",
+      "zh_hans": "红宝石酒镇地图硬币",
+      "zh_hant": "Ruby 地圖硬幣"
+    },
+    "1058": {
+      "name": "Breach Map Coin",
+      "en": "Breach Map Coin",
+      "zh_hans": "坦根特公司地图币",
+      "zh_hant": "Breach 地圖硬幣"
+    },
+    "1059": {
+      "name": "Studio Map Coin",
+      "en": "Studio Map Coin",
+      "zh_hans": "工作室地图币",
+      "zh_hant": "Studio 地圖硬幣"
+    },
+    "1060": {
+      "name": "Jungle Map Coin",
+      "en": "Jungle Map Coin",
+      "zh_hans": "丛林地图币",
+      "zh_hant": "Jungle 地圖硬幣"
+    },
+    "1061": {
+      "name": "Anubis Map Coin",
+      "en": "Anubis Map Coin",
+      "zh_hans": "阿努比斯地图币",
+      "zh_hant": "Anubis 地圖硬幣"
+    },
+    "1062": {
+      "name": "Chlorine Map Coin",
+      "en": "Chlorine Map Coin",
+      "zh_hans": "科洛林地图币",
+      "zh_hant": "Chlorine 地圖硬幣"
+    },
+    "1063": {
+      "name": "Mutiny Map Coin",
+      "en": "Mutiny Map Coin",
+      "zh_hans": "红帆要塞地图币",
+      "zh_hant": "Mutiny 地圖硬幣"
+    },
+    "1064": {
+      "name": "Swamp Map Coin",
+      "en": "Swamp Map Coin",
+      "zh_hans": "失落沼泽地图币",
+      "zh_hant": "Swamp 地圖硬幣"
+    },
+    "1065": {
+      "name": "Frostbite Map Coin",
+      "en": "Frostbite Map Coin",
+      "zh_hans": "寒伤之地地图币",
+      "zh_hant": "Frostbite 地圖硬幣"
+    },
+    "1066": {
+      "name": "Engage Map Coin",
+      "en": "Engage Map Coin",
+      "zh_hans": "车展大厅地图币",
+      "zh_hant": "Engage 地圖硬幣"
+    },
+    "1067": {
+      "name": "Apollo Map Coin",
+      "en": "Apollo Map Coin",
+      "zh_hans": "阿波罗地图币",
+      "zh_hant": "Apollo 地圖硬幣"
+    },
+    "1068": {
+      "name": "Guard Map Coin",
+      "en": "Guard Map Coin",
+      "zh_hans": "守卫所地图币",
+      "zh_hant": "Guard 地圖硬幣"
+    },
+    "1069": {
+      "name": "Elysion Map Coin",
+      "en": "Elysion Map Coin",
+      "zh_hans": "极乐净土地图币",
+      "zh_hant": "Elysion 地圖硬幣"
+    },
+    "1070": {
+      "name": "Grind Map Coin",
+      "en": "Grind Map Coin",
+      "zh_hans": "铀矿基地地图币",
+      "zh_hant": "Grind 地圖硬幣"
+    },
+    "1071": {
+      "name": "Mocha Map Coin",
+      "en": "Mocha Map Coin",
+      "zh_hans": "摩卡小镇地图币",
+      "zh_hant": "Mocha 地圖硬幣"
+    },
+    "1072": {
+      "name": "Calavera Map Coin",
+      "en": "Calavera Map Coin",
+      "zh_hans": "亡灵乐土地图币",
+      "zh_hant": "Calavera 地圖硬幣"
+    },
+    "1073": {
+      "name": "Pitstop Map Coin",
+      "en": "Pitstop Map Coin",
+      "zh_hans": "赛车维修站地图币",
+      "zh_hant": "Pitstop 地圖硬幣"
+    },
+    "1074": {
+      "name": "Basalt Map Coin",
+      "en": "Basalt Map Coin",
+      "zh_hans": "冰火岛地图币",
+      "zh_hant": "Basalt 地圖硬幣"
+    },
+    "1075": {
+      "name": "Insertion II Map Coin",
+      "en": "Insertion II Map Coin",
+      "zh_hans": "突入点 II 地图币",
+      "zh_hant": "Insertion II 地圖硬幣"
+    },
+    "1076": {
+      "name": "Ravine Map Coin",
+      "en": "Ravine Map Coin",
+      "zh_hans": "霜夜城堡地图币",
+      "zh_hant": "Ravine 地圖硬幣"
+    },
+    "1077": {
+      "name": "Extraction Map Coin",
+      "en": "Extraction Map Coin",
+      "zh_hans": "湖心别墅地图币",
+      "zh_hant": "Extraction 地圖硬幣"
+    },
+    "1078": {
+      "name": "County Map Coin",
+      "en": "County Map Coin",
+      "zh_hans": "无人之郡地图币",
+      "zh_hant": "County 地圖硬幣"
+    },
+    "1079": {
+      "name": "Iris Map Coin",
+      "en": "Iris Map Coin",
+      "zh_hans": "鸢尾小镇地图币",
+      "zh_hant": "Iris 地圖硬幣"
+    },
+    "1080": {
+      "name": "Climb Map Coin",
+      "en": "Climb Map Coin",
+      "zh_hans": "攀岩运动馆地图币",
+      "zh_hant": "Climb 地圖硬幣"
+    },
+    "1081": {
+      "name": "Crete Map Coin",
+      "en": "Crete Map Coin",
+      "zh_hans": "克里特岛地图币",
+      "zh_hant": "Crete 地圖硬幣"
+    },
+    "1082": {
+      "name": "Hive Map Coin",
+      "en": "Hive Map Coin",
+      "zh_hans": "蜂巢研究所地图币",
+      "zh_hant": "Hive 地圖硬幣"
+    },
+    "1083": {
+      "name": "Vineyard Map Coin",
+      "en": "Vineyard Map Coin",
+      "zh_hans": "葡萄庄园地图币",
+      "zh_hant": "Vineyard 地圖硬幣"
+    },
+    "1084": {
+      "name": "Ember Map Coin",
+      "en": "Ember Map Coin",
+      "zh_hans": "余烬岛地图币",
+      "zh_hant": "Ember 地圖硬幣"
+    },
+    "1085": {
+      "name": "Tuscan Map Coin",
+      "en": "Tuscan Map Coin",
+      "zh_hans": "托斯卡纳地图币",
+      "zh_hant": "Tuscan 地圖硬幣"
+    },
+    "1086": {
+      "name": "Cascade Map Coin",
+      "en": "Cascade Map Coin",
+      "zh_hans": "悬河钻场地图币",
+      "zh_hant": "Cascade 地圖硬幣"
+    },
+    "1087": {
+      "name": "Blagai Map Coin",
+      "en": "Blagai Map Coin",
+      "zh_hans": "布拉盖修道院地图币",
+      "zh_hant": "Blagai 地圖硬幣"
+    },
+    "1088": {
+      "name": "Boyard Map Coin",
+      "en": "Boyard Map Coin",
+      "zh_hans": "博涯堡垒地图币",
+      "zh_hant": "Boyard 地圖硬幣"
+    },
+    "1089": {
+      "name": "Chalice Map Coin",
+      "en": "Chalice Map Coin",
+      "zh_hans": "圣杯村庄地图币",
+      "zh_hant": "Chalice 地圖硬幣"
+    },
+    "1316": {
+      "name": "Operation Vanguard Challenge Coin",
+      "en": "Operation Vanguard Challenge Coin",
+      "zh_hans": "“先锋大行动”挑战币",
+      "zh_hant": "《先鋒行動》挑戰幣"
+    },
+    "1317": {
+      "name": "Silver Operation Vanguard Coin",
+      "en": "Silver Operation Vanguard Coin",
+      "zh_hans": "“先锋大行动”银币",
+      "zh_hant": "《先鋒行動》銀幣"
+    },
+    "1318": {
+      "name": "Gold Operation Vanguard Coin",
+      "en": "Gold Operation Vanguard Coin",
+      "zh_hans": "“先锋大行动”金币",
+      "zh_hant": "《先鋒行動》金幣"
+    },
+    "1327": {
+      "name": "Operation Bloodhound Challenge Coin",
+      "en": "Operation Bloodhound Challenge Coin",
+      "zh_hans": "“血猎大行动”挑战币",
+      "zh_hant": "《獵犬行動》挑戰幣"
+    },
+    "1328": {
+      "name": "Silver Operation Bloodhound Coin",
+      "en": "Silver Operation Bloodhound Coin",
+      "zh_hans": "“血猎大行动”银币",
+      "zh_hant": "《獵犬行動》銀幣"
+    },
+    "1329": {
+      "name": "Gold Operation Bloodhound Coin",
+      "en": "Gold Operation Bloodhound Coin",
+      "zh_hans": "“血猎大行动”金币",
+      "zh_hant": "《獵犬行動》金幣"
+    },
+    "1331": {
+      "name": "2015 Service Medal",
+      "en": "2015 Service Medal",
+      "zh_hans": "2015 年服役勋章",
+      "zh_hant": "2015 年服役勳章"
+    },
+    "1332": {
+      "name": "2015 Service Medal",
+      "en": "2015 Service Medal",
+      "zh_hans": "2015 年服役勋章",
+      "zh_hant": "2015 年服役勳章"
+    },
+    "1336": {
+      "name": "Operation Wildfire Challenge Coin",
+      "en": "Operation Wildfire Challenge Coin",
+      "zh_hans": "“野火大行动”挑战币",
+      "zh_hant": "《野火行動》挑戰幣"
+    },
+    "1337": {
+      "name": "Silver Operation Wildfire Coin",
+      "en": "Silver Operation Wildfire Coin",
+      "zh_hans": "“野火大行动”银币",
+      "zh_hant": "《野火行動》銀幣"
+    },
+    "1338": {
+      "name": "Gold Operation Wildfire Coin",
+      "en": "Gold Operation Wildfire Coin",
+      "zh_hans": "“野火大行动”金币",
+      "zh_hant": "《野火行動》金幣"
+    },
+    "1339": {
+      "name": "2016 Service Medal",
+      "en": "2016 Service Medal",
+      "zh_hans": "2016 年服役勋章",
+      "zh_hant": "2016 年服役勳章"
+    },
+    "1340": {
+      "name": "2016 Service Medal",
+      "en": "2016 Service Medal",
+      "zh_hans": "2016 年服役勋章",
+      "zh_hant": "2016 年服役勳章"
+    },
+    "1341": {
+      "name": "2016 Service Medal",
+      "en": "2016 Service Medal",
+      "zh_hans": "2016 年服役勋章",
+      "zh_hant": "2016 年服役勳章"
+    },
+    "1342": {
+      "name": "2016 Service Medal",
+      "en": "2016 Service Medal",
+      "zh_hans": "2016 年服役勋章",
+      "zh_hant": "2016 年服役勳章"
+    },
+    "1343": {
+      "name": "2016 Service Medal",
+      "en": "2016 Service Medal",
+      "zh_hans": "2016 年服役勋章",
+      "zh_hant": "2016 年服役勳章"
+    },
+    "1344": {
+      "name": "2016 Service Medal",
+      "en": "2016 Service Medal",
+      "zh_hans": "2016 年服役勋章",
+      "zh_hant": "2016 年服役勳章"
+    },
+    "1353": {
+      "name": "Counter-Strike Game License",
+      "en": "Counter-Strike Game License",
+      "zh_hans": "反恐精英 游戏许可证",
+      "zh_hant": "絕對武力遊戲許可證"
+    },
+    "1357": {
+      "name": "2017 Service Medal",
+      "en": "2017 Service Medal",
+      "zh_hans": "2017 年服役勋章",
+      "zh_hant": "2017 年服役勳章"
+    },
+    "1358": {
+      "name": "2017 Service Medal",
+      "en": "2017 Service Medal",
+      "zh_hans": "2017 年服役勋章",
+      "zh_hant": "2017 年服役勳章"
+    },
+    "1359": {
+      "name": "2017 Service Medal",
+      "en": "2017 Service Medal",
+      "zh_hans": "2017 年服役勋章",
+      "zh_hant": "2017 年服役勳章"
+    },
+    "1360": {
+      "name": "2017 Service Medal",
+      "en": "2017 Service Medal",
+      "zh_hans": "2017 年服役勋章",
+      "zh_hant": "2017 年服役勳章"
+    },
+    "1361": {
+      "name": "2017 Service Medal",
+      "en": "2017 Service Medal",
+      "zh_hans": "2017 年服役勋章",
+      "zh_hant": "2017 年服役勳章"
+    },
+    "1362": {
+      "name": "2017 Service Medal",
+      "en": "2017 Service Medal",
+      "zh_hans": "2017 年服役勋章",
+      "zh_hant": "2017 年服役勳章"
+    },
+    "1363": {
+      "name": "2017 Service Medal",
+      "en": "2017 Service Medal",
+      "zh_hans": "2017 年服役勋章",
+      "zh_hant": "2017 年服役勳章"
+    },
+    "1367": {
+      "name": "2018 Service Medal",
+      "en": "2018 Service Medal",
+      "zh_hans": "2018 年服役勋章",
+      "zh_hant": "2018 年服役勳章"
+    },
+    "1368": {
+      "name": "2018 Service Medal",
+      "en": "2018 Service Medal",
+      "zh_hans": "2018 年服役勋章",
+      "zh_hant": "2018 年服役勳章"
+    },
+    "1369": {
+      "name": "2018 Service Medal",
+      "en": "2018 Service Medal",
+      "zh_hans": "2018 年服役勋章",
+      "zh_hant": "2018 年服役勳章"
+    },
+    "1370": {
+      "name": "2018 Service Medal",
+      "en": "2018 Service Medal",
+      "zh_hans": "2018 年服役勋章",
+      "zh_hant": "2018 年服役勳章"
+    },
+    "1371": {
+      "name": "2018 Service Medal",
+      "en": "2018 Service Medal",
+      "zh_hans": "2018 年服役勋章",
+      "zh_hant": "2018 年服役勳章"
+    },
+    "1372": {
+      "name": "2018 Service Medal",
+      "en": "2018 Service Medal",
+      "zh_hans": "2018 年服役勋章",
+      "zh_hant": "2018 年服役勳章"
+    },
+    "1376": {
+      "name": "2019 Service Medal",
+      "en": "2019 Service Medal",
+      "zh_hans": "2019 年服役勋章",
+      "zh_hant": "2019 年服役勳章"
+    },
+    "1377": {
+      "name": "2019 Service Medal",
+      "en": "2019 Service Medal",
+      "zh_hans": "2019 年服役勋章",
+      "zh_hant": "2019 年服役勳章"
+    },
+    "1378": {
+      "name": "2019 Service Medal",
+      "en": "2019 Service Medal",
+      "zh_hans": "2019 年服役勋章",
+      "zh_hant": "2019 年服役勳章"
+    },
+    "1379": {
+      "name": "2019 Service Medal",
+      "en": "2019 Service Medal",
+      "zh_hans": "2019 年服役勋章",
+      "zh_hant": "2019 年服役勳章"
+    },
+    "1380": {
+      "name": "2019 Service Medal",
+      "en": "2019 Service Medal",
+      "zh_hans": "2019 年服役勋章",
+      "zh_hant": "2019 年服役勳章"
+    },
+    "1381": {
+      "name": "2019 Service Medal",
+      "en": "2019 Service Medal",
+      "zh_hans": "2019 年服役勋章",
+      "zh_hant": "2019 年服役勳章"
+    },
+    "4353": {
+      "name": "Operation Hydra Challenge Coin",
+      "en": "Operation Hydra Challenge Coin",
+      "zh_hans": "“九头蛇大行动”挑战币",
+      "zh_hant": "《九頭蛇行動》挑戰幣"
+    },
+    "4354": {
+      "name": "Silver Operation Hydra Coin",
+      "en": "Silver Operation Hydra Coin",
+      "zh_hans": "“九头蛇大行动”银币",
+      "zh_hant": "《九頭蛇行動》銀幣"
+    },
+    "4355": {
+      "name": "Gold Operation Hydra Coin",
+      "en": "Gold Operation Hydra Coin",
+      "zh_hans": "“九头蛇大行动”金币",
+      "zh_hant": "《九頭蛇行動》金幣"
+    },
+    "4356": {
+      "name": "Diamond Operation Hydra Coin",
+      "en": "Diamond Operation Hydra Coin",
+      "zh_hans": "“九头蛇大行动”钻石币",
+      "zh_hant": "《九頭蛇行動》鑽石幣"
+    },
+    "4550": {
+      "name": "Operation Shattered Web Challenge Coin",
+      "en": "Operation Shattered Web Challenge Coin",
+      "zh_hans": "“裂网大行动”挑战币",
+      "zh_hant": "《裂網行動》挑戰幣"
+    },
+    "4551": {
+      "name": "Silver Operation Shattered Web Coin",
+      "en": "Silver Operation Shattered Web Coin",
+      "zh_hans": "“裂网大行动”银币",
+      "zh_hant": "《裂網行動》銀幣"
+    },
+    "4552": {
+      "name": "Gold Operation Shattered Web Coin",
+      "en": "Gold Operation Shattered Web Coin",
+      "zh_hans": "“裂网大行动”金币",
+      "zh_hant": "《裂網行動》金幣"
+    },
+    "4553": {
+      "name": "Diamond Operation Shattered Web Coin",
+      "en": "Diamond Operation Shattered Web Coin",
+      "zh_hans": "“裂网大行动”钻石币",
+      "zh_hant": "《裂網行動》鑽石幣"
+    },
+    "4555": {
+      "name": "Katowice 2019 Coin",
+      "en": "Katowice 2019 Coin",
+      "zh_hans": "卡托维兹 2019 硬币",
+      "zh_hant": "Katowice 2019 硬幣"
+    },
+    "4556": {
+      "name": "Katowice 2019 Silver Coin",
+      "en": "Katowice 2019 Silver Coin",
+      "zh_hans": "卡托维兹 2019 银色硬币",
+      "zh_hant": "Katowice 2019 銀幣"
+    },
+    "4557": {
+      "name": "Katowice 2019 Gold Coin",
+      "en": "Katowice 2019 Gold Coin",
+      "zh_hans": "卡托维兹 2019 金色硬币",
+      "zh_hant": "Katowice 2019 金幣"
+    },
+    "4558": {
+      "name": "Katowice 2019 Diamond Coin",
+      "en": "Katowice 2019 Diamond Coin",
+      "zh_hans": "卡托维兹 2019 钻石硬币",
+      "zh_hant": "Katowice 2019 鑽石幣"
+    },
+    "4623": {
+      "name": "Berlin 2019 Coin",
+      "en": "Berlin 2019 Coin",
+      "zh_hans": "柏林 2019 硬币",
+      "zh_hant": "Berlin 2019 硬幣"
+    },
+    "4624": {
+      "name": "Berlin 2019 Silver Coin",
+      "en": "Berlin 2019 Silver Coin",
+      "zh_hans": "柏林 2019 银色硬币",
+      "zh_hant": "Berlin 2019 銀幣"
+    },
+    "4625": {
+      "name": "Berlin 2019 Gold Coin",
+      "en": "Berlin 2019 Gold Coin",
+      "zh_hans": "柏林 2019 金色硬币",
+      "zh_hant": "Berlin 2019 金幣"
+    },
+    "4626": {
+      "name": "Berlin 2019 Diamond Coin",
+      "en": "Berlin 2019 Diamond Coin",
+      "zh_hans": "柏林 2019 钻石硬币",
+      "zh_hant": "Berlin 2019 鑽石幣"
+    },
+    "4674": {
+      "name": "2020 Service Medal",
+      "en": "2020 Service Medal",
+      "zh_hans": "2020 年服役勋章",
+      "zh_hant": "2020 年服役勳章"
+    },
+    "4675": {
+      "name": "2020 Service Medal",
+      "en": "2020 Service Medal",
+      "zh_hans": "2020 年服役勋章",
+      "zh_hant": "2020 年服役勳章"
+    },
+    "4676": {
+      "name": "2020 Service Medal",
+      "en": "2020 Service Medal",
+      "zh_hans": "2020 年服役勋章",
+      "zh_hant": "2020 年服役勳章"
+    },
+    "4677": {
+      "name": "2020 Service Medal",
+      "en": "2020 Service Medal",
+      "zh_hans": "2020 年服役勋章",
+      "zh_hant": "2020 年服役勳章"
+    },
+    "4678": {
+      "name": "2020 Service Medal",
+      "en": "2020 Service Medal",
+      "zh_hans": "2020 年服役勋章",
+      "zh_hant": "2020 年服役勳章"
+    },
+    "4679": {
+      "name": "2020 Service Medal",
+      "en": "2020 Service Medal",
+      "zh_hans": "2020 年服役勋章",
+      "zh_hant": "2020 年服役勳章"
+    },
+    "4682": {
+      "name": "Civil Protection Pin",
+      "en": "Civil Protection Pin",
+      "zh_hans": "国民护卫队胸章",
+      "zh_hant": "城市保安局徽章"
+    },
+    "4683": {
+      "name": "Sustenance! Pin",
+      "en": "Sustenance! Pin",
+      "zh_hans": "养料！胸章",
+      "zh_hant": "營養品！徽章"
+    },
+    "4684": {
+      "name": "Vortigaunt Pin",
+      "en": "Vortigaunt Pin",
+      "zh_hans": "弗地岗人胸章",
+      "zh_hant": "弗地崗人徽章"
+    },
+    "4685": {
+      "name": "Headcrab Glyph Pin",
+      "en": "Headcrab Glyph Pin",
+      "zh_hans": "猎头蟹符文胸章",
+      "zh_hant": "食腦蟲圖像字符徽章"
+    },
+    "4686": {
+      "name": "Health Pin",
+      "en": "Health Pin",
+      "zh_hans": "生命值胸章",
+      "zh_hant": "生命值徽章"
+    },
+    "4687": {
+      "name": "Lambda Pin",
+      "en": "Lambda Pin",
+      "zh_hans": "λ 胸章",
+      "zh_hant": "λ 符號徽章"
+    },
+    "4688": {
+      "name": "Copper Lambda Pin",
+      "en": "Copper Lambda Pin",
+      "zh_hans": "铜质 λ 胸章",
+      "zh_hant": "銅 λ 符號徽章"
+    },
+    "4689": {
+      "name": "CMB Pin",
+      "en": "CMB Pin",
+      "zh_hans": "联合军胸章",
+      "zh_hant": "CMB 徽章"
+    },
+    "4690": {
+      "name": "Black Mesa Pin",
+      "en": "Black Mesa Pin",
+      "zh_hans": "黑山基地胸章",
+      "zh_hant": "黑色高地徽章"
+    },
+    "4691": {
+      "name": "Combine Helmet Pin",
+      "en": "Combine Helmet Pin",
+      "zh_hans": "联合军头盔胸章",
+      "zh_hant": "合成人頭盔徽章"
+    },
+    "4692": {
+      "name": "City 17 Pin",
+      "en": "City 17 Pin",
+      "zh_hans": "17号城市胸章",
+      "zh_hant": "17 號城徽章"
+    },
+    "4700": {
+      "name": "Operation Broken Fang Challenge Coin",
+      "en": "Operation Broken Fang Challenge Coin",
+      "zh_hans": "“狂牙大行动”挑战币",
+      "zh_hant": "「狂牙行動」挑戰幣"
+    },
+    "4701": {
+      "name": "Silver Operation Broken Fang Coin",
+      "en": "Silver Operation Broken Fang Coin",
+      "zh_hans": "“狂牙大行动”银币",
+      "zh_hant": "「狂牙行動」銀幣"
+    },
+    "4702": {
+      "name": "Gold Operation Broken Fang Coin",
+      "en": "Gold Operation Broken Fang Coin",
+      "zh_hans": "“狂牙大行动”金币",
+      "zh_hant": "「狂牙行動」金幣"
+    },
+    "4703": {
+      "name": "Diamond Operation Broken Fang Coin",
+      "en": "Diamond Operation Broken Fang Coin",
+      "zh_hans": "“狂牙大行动”钻石币",
+      "zh_hant": "「狂牙行動」鑽石幣"
+    },
+    "4737": {
+      "name": "2021 Service Medal",
+      "en": "2021 Service Medal",
+      "zh_hans": "2021 年服役勋章",
+      "zh_hant": "2021 年服役勳章"
+    },
+    "4738": {
+      "name": "2021 Service Medal",
+      "en": "2021 Service Medal",
+      "zh_hans": "2021 年服役勋章",
+      "zh_hant": "2021 年服役勳章"
+    },
+    "4739": {
+      "name": "2021 Service Medal",
+      "en": "2021 Service Medal",
+      "zh_hans": "2021 年服役勋章",
+      "zh_hant": "2021 年服役勳章"
+    },
+    "4740": {
+      "name": "2021 Service Medal",
+      "en": "2021 Service Medal",
+      "zh_hans": "2021 年服役勋章",
+      "zh_hant": "2021 年服役勳章"
+    },
+    "4741": {
+      "name": "2021 Service Medal",
+      "en": "2021 Service Medal",
+      "zh_hans": "2021 年服役勋章",
+      "zh_hant": "2021 年服役勳章"
+    },
+    "4742": {
+      "name": "2021 Service Medal",
+      "en": "2021 Service Medal",
+      "zh_hans": "2021 年服役勋章",
+      "zh_hant": "2021 年服役勳章"
+    },
+    "4759": {
+      "name": "Operation Riptide Challenge Coin",
+      "en": "Operation Riptide Challenge Coin",
+      "zh_hans": "“激流大行动”挑战币",
+      "zh_hant": "《猛潮行動》挑戰幣"
+    },
+    "4760": {
+      "name": "Silver Operation Riptide Coin",
+      "en": "Silver Operation Riptide Coin",
+      "zh_hans": "“激流大行动”银币",
+      "zh_hant": "《狂潮行動》銀幣"
+    },
+    "4761": {
+      "name": "Gold Operation Riptide Coin",
+      "en": "Gold Operation Riptide Coin",
+      "zh_hans": "“激流大行动”金币",
+      "zh_hant": "《猛潮行動》金幣"
+    },
+    "4762": {
+      "name": "Diamond Operation Riptide Coin",
+      "en": "Diamond Operation Riptide Coin",
+      "zh_hans": "“激流大行动”钻石币",
+      "zh_hant": "《猛潮行動》鑽石幣"
+    },
+    "4797": {
+      "name": "Stockholm 2021 Coin",
+      "en": "Stockholm 2021 Coin",
+      "zh_hans": "斯德哥尔摩 2021 硬币",
+      "zh_hant": "Stockholm 2021 硬幣"
+    },
+    "4798": {
+      "name": "Stockholm 2021 Silver Coin",
+      "en": "Stockholm 2021 Silver Coin",
+      "zh_hans": "斯德哥尔摩 2021 银色硬币",
+      "zh_hant": "Stockholm 2021 銀幣"
+    },
+    "4799": {
+      "name": "Stockholm 2021 Gold Coin",
+      "en": "Stockholm 2021 Gold Coin",
+      "zh_hans": "斯德哥尔摩 2021 金色硬币",
+      "zh_hant": "Stockholm 2021 金幣"
+    },
+    "4800": {
+      "name": "Stockholm 2021 Diamond Coin",
+      "en": "Stockholm 2021 Diamond Coin",
+      "zh_hans": "斯德哥尔摩 2021 钻石硬币",
+      "zh_hant": "Stockholm 2021 鑽石幣"
+    },
+    "4819": {
+      "name": "2022 Service Medal",
+      "en": "2022 Service Medal",
+      "zh_hans": "2022 年服役勋章",
+      "zh_hant": "2022 年服役勳章"
+    },
+    "4820": {
+      "name": "2022 Service Medal",
+      "en": "2022 Service Medal",
+      "zh_hans": "2022 年服役勋章",
+      "zh_hant": "2022 年服役勳章"
+    },
+    "4821": {
+      "name": "2022 Service Medal",
+      "en": "2022 Service Medal",
+      "zh_hans": "2022 年服役勋章",
+      "zh_hant": "2022 年服役勳章"
+    },
+    "4822": {
+      "name": "2022 Service Medal",
+      "en": "2022 Service Medal",
+      "zh_hans": "2022 年服役勋章",
+      "zh_hant": "2022 年服役勳章"
+    },
+    "4823": {
+      "name": "2022 Service Medal",
+      "en": "2022 Service Medal",
+      "zh_hans": "2022 年服役勋章",
+      "zh_hant": "2022 年服役勳章"
+    },
+    "4824": {
+      "name": "2022 Service Medal",
+      "en": "2022 Service Medal",
+      "zh_hans": "2022 年服役勋章",
+      "zh_hant": "2022 年服役勳章"
+    },
+    "4826": {
+      "name": "Antwerp 2022 Coin",
+      "en": "Antwerp 2022 Coin",
+      "zh_hans": "安特卫普 2022 硬币",
+      "zh_hant": "Antwerp 2022 硬幣"
+    },
+    "4827": {
+      "name": "Antwerp 2022 Silver Coin",
+      "en": "Antwerp 2022 Silver Coin",
+      "zh_hans": "安特卫普 2022 银色硬币",
+      "zh_hant": "Antwerp 2022 銀幣"
+    },
+    "4828": {
+      "name": "Antwerp 2022 Gold Coin",
+      "en": "Antwerp 2022 Gold Coin",
+      "zh_hans": "安特卫普 2022 金色硬币",
+      "zh_hant": "Antwerp 2022 金幣"
+    },
+    "4829": {
+      "name": "Antwerp 2022 Diamond Coin",
+      "en": "Antwerp 2022 Diamond Coin",
+      "zh_hans": "安特卫普 2022 钻石硬币",
+      "zh_hant": "Antwerp 2022 鑽石幣"
+    },
+    "4851": {
+      "name": "Rio 2022 Coin",
+      "en": "Rio 2022 Coin",
+      "zh_hans": "里约 2022 硬币",
+      "zh_hant": "Rio 2022 硬幣"
+    },
+    "4852": {
+      "name": "Rio 2022 Silver Coin",
+      "en": "Rio 2022 Silver Coin",
+      "zh_hans": "里约 2022 银色硬币",
+      "zh_hant": "Rio 2022 銀幣"
+    },
+    "4853": {
+      "name": "Rio 2022 Gold Coin",
+      "en": "Rio 2022 Gold Coin",
+      "zh_hans": "里约 2022 金色硬币",
+      "zh_hant": "Rio 2022 金幣"
+    },
+    "4854": {
+      "name": "Rio 2022 Diamond Coin",
+      "en": "Rio 2022 Diamond Coin",
+      "zh_hans": "里约 2022 钻石硬币",
+      "zh_hant": "Rio 2022 鑽石幣"
+    },
+    "4873": {
+      "name": "2023 Service Medal",
+      "en": "2023 Service Medal",
+      "zh_hans": "2023 年服役勋章",
+      "zh_hant": "2023 年服役勳章"
+    },
+    "4874": {
+      "name": "2023 Service Medal",
+      "en": "2023 Service Medal",
+      "zh_hans": "2023 年服役勋章",
+      "zh_hant": "2023 年服役勳章"
+    },
+    "4875": {
+      "name": "2023 Service Medal",
+      "en": "2023 Service Medal",
+      "zh_hans": "2023 年服役勋章",
+      "zh_hant": "2023 年服役勳章"
+    },
+    "4876": {
+      "name": "2023 Service Medal",
+      "en": "2023 Service Medal",
+      "zh_hans": "2023 年服役勋章",
+      "zh_hant": "2023 年服役勳章"
+    },
+    "4877": {
+      "name": "2023 Service Medal",
+      "en": "2023 Service Medal",
+      "zh_hans": "2023 年服役勋章",
+      "zh_hant": "2023 年服役勳章"
+    },
+    "4878": {
+      "name": "2023 Service Medal",
+      "en": "2023 Service Medal",
+      "zh_hans": "2023 年服役勋章",
+      "zh_hant": "2023 年服役勳章"
+    },
+    "4884": {
+      "name": "Paris 2023 Coin",
+      "en": "Paris 2023 Coin",
+      "zh_hans": "巴黎 2023 硬币",
+      "zh_hant": "Paris 2023 硬幣"
+    },
+    "4885": {
+      "name": "Paris 2023 Silver Coin",
+      "en": "Paris 2023 Silver Coin",
+      "zh_hans": "巴黎 2023 银色硬币",
+      "zh_hant": "Paris 2023 銀幣"
+    },
+    "4886": {
+      "name": "Paris 2023 Gold Coin",
+      "en": "Paris 2023 Gold Coin",
+      "zh_hans": "巴黎 2023 金色硬币",
+      "zh_hant": "Paris 2023 金幣"
+    },
+    "4887": {
+      "name": "Paris 2023 Diamond Coin",
+      "en": "Paris 2023 Diamond Coin",
+      "zh_hans": "巴黎 2023 钻石硬币",
+      "zh_hant": "Paris 2023 鑽石幣"
+    },
+    "4906": {
+      "name": "2024 Service Medal",
+      "en": "2024 Service Medal",
+      "zh_hans": "2024 年服役勋章",
+      "zh_hant": "2024 年服役勳章"
+    },
+    "4907": {
+      "name": "2024 Service Medal",
+      "en": "2024 Service Medal",
+      "zh_hans": "2024 年服役勋章",
+      "zh_hant": "2024 年服役勳章"
+    },
+    "4908": {
+      "name": "2024 Service Medal",
+      "en": "2024 Service Medal",
+      "zh_hans": "2024 年服役勋章",
+      "zh_hant": "2024 年服役勳章"
+    },
+    "4909": {
+      "name": "2024 Service Medal",
+      "en": "2024 Service Medal",
+      "zh_hans": "2024 年服役勋章",
+      "zh_hant": "2024 年服役勳章"
+    },
+    "4910": {
+      "name": "2024 Service Medal",
+      "en": "2024 Service Medal",
+      "zh_hans": "2024 年服役勋章",
+      "zh_hant": "2024 年服役勳章"
+    },
+    "4911": {
+      "name": "2024 Service Medal",
+      "en": "2024 Service Medal",
+      "zh_hans": "2024 年服役勋章",
+      "zh_hant": "2024 年服役勳章"
+    },
+    "4917": {
+      "name": "Copenhagen 2024 Coin",
+      "en": "Copenhagen 2024 Coin",
+      "zh_hans": "哥本哈根 2024 硬币",
+      "zh_hant": "Copenhagen 2024 硬幣"
+    },
+    "4918": {
+      "name": "Copenhagen 2024 Silver Coin",
+      "en": "Copenhagen 2024 Silver Coin",
+      "zh_hans": "哥本哈根 2024 银色硬币",
+      "zh_hant": "Copenhagen 2024 銀幣"
+    },
+    "4919": {
+      "name": "Copenhagen 2024 Gold Coin",
+      "en": "Copenhagen 2024 Gold Coin",
+      "zh_hans": "哥本哈根 2024 金色硬币",
+      "zh_hant": "Copenhagen 2024 金幣"
+    },
+    "4920": {
+      "name": "Copenhagen 2024 Diamond Coin",
+      "en": "Copenhagen 2024 Diamond Coin",
+      "zh_hans": "哥本哈根 2024 钻石硬币",
+      "zh_hant": "Copenhagen 2024 鑽石幣"
+    },
+    "4933": {
+      "name": "Champion at PGL Copenhagen 2024",
+      "en": "Champion at PGL Copenhagen 2024",
+      "zh_hans": "2024年 PGL 哥本哈根锦标赛冠军",
+      "zh_hant": "PGL Copenhagen 2024 冠軍"
+    },
+    "4934": {
+      "name": "Finalist at PGL Copenhagen 2024",
+      "en": "Finalist at PGL Copenhagen 2024",
+      "zh_hans": "2024年 PGL 哥本哈根锦标赛决赛选手",
+      "zh_hant": "PGL Copenhagen 2024 決賽選手"
+    },
+    "4935": {
+      "name": "Semifinalist at PGL Copenhagen 2024",
+      "en": "Semifinalist at PGL Copenhagen 2024",
+      "zh_hans": "2024年 PGL 哥本哈根锦标赛半决赛选手",
+      "zh_hant": "PGL Copenhagen 2024 四強選手"
+    },
+    "4936": {
+      "name": "Quarterfinalist at PGL Copenhagen 2024",
+      "en": "Quarterfinalist at PGL Copenhagen 2024",
+      "zh_hans": "2024年 PGL 哥本哈根锦标赛四分之一决赛选手",
+      "zh_hant": "PGL Copenhagen 2024 八強選手"
+    },
+    "4941": {
+      "name": "Thera Map Coin",
+      "en": "Thera Map Coin",
+      "zh_hans": "假日锡拉地图硬币",
+      "zh_hant": "Thera 地圖硬幣"
+    },
+    "4942": {
+      "name": "Mills Map Coin",
+      "en": "Mills Map Coin",
+      "zh_hans": "风情磨坊地图硬币",
+      "zh_hant": "Mills 地圖硬幣"
+    },
+    "4943": {
+      "name": "Assembly Map Coin",
+      "en": "Assembly Map Coin",
+      "zh_hans": "装配车间地图硬币",
+      "zh_hant": "Assembly 地圖硬幣"
+    },
+    "4944": {
+      "name": "Memento Map Coin",
+      "en": "Memento Map Coin",
+      "zh_hans": "婚礼会馆地图硬币",
+      "zh_hant": "Memento 地圖硬幣"
+    },
+    "4945": {
+      "name": "Pool Day Map Coin",
+      "en": "Pool Day Map Coin",
+      "zh_hans": "泳池派对地图硬币",
+      "zh_hant": "Pool Day 地圖硬幣"
+    },
+    "4951": {
+      "name": "2025 Service Medal",
+      "en": "2025 Service Medal",
+      "zh_hans": "2025 年服役勋章",
+      "zh_hant": "2025 年服役勳章"
+    },
+    "4952": {
+      "name": "2025 Service Medal",
+      "en": "2025 Service Medal",
+      "zh_hans": "2025 年服役勋章",
+      "zh_hant": "2025 年服役勳章"
+    },
+    "4953": {
+      "name": "2025 Service Medal",
+      "en": "2025 Service Medal",
+      "zh_hans": "2025 年服役勋章",
+      "zh_hant": "2025 年服役勳章"
+    },
+    "4954": {
+      "name": "2025 Service Medal",
+      "en": "2025 Service Medal",
+      "zh_hans": "2025 年服役勋章",
+      "zh_hant": "2025 年服役勳章"
+    },
+    "4955": {
+      "name": "2025 Service Medal",
+      "en": "2025 Service Medal",
+      "zh_hans": "2025 年服役勋章",
+      "zh_hant": "2025 年服役勳章"
+    },
+    "4956": {
+      "name": "2025 Service Medal",
+      "en": "2025 Service Medal",
+      "zh_hans": "2025 年服役勋章",
+      "zh_hant": "2025 年服役勳章"
+    },
+    "4958": {
+      "name": "Shanghai 2024 Coin",
+      "en": "Shanghai 2024 Coin",
+      "zh_hans": "上海 2024 硬币",
+      "zh_hant": "Shanghai 2024 硬幣"
+    },
+    "4959": {
+      "name": "Shanghai 2024 Silver Coin",
+      "en": "Shanghai 2024 Silver Coin",
+      "zh_hans": "上海 2024 银色硬币",
+      "zh_hant": "Shanghai 2024 銀幣"
+    },
+    "4960": {
+      "name": "Shanghai 2024 Gold Coin",
+      "en": "Shanghai 2024 Gold Coin",
+      "zh_hans": "上海 2024 金色硬币",
+      "zh_hant": "Shanghai 2024 金幣"
+    },
+    "4961": {
+      "name": "Shanghai 2024 Diamond Coin",
+      "en": "Shanghai 2024 Diamond Coin",
+      "zh_hans": "上海 2024 钻石硬币",
+      "zh_hant": "Shanghai 2024 鑽石幣"
+    },
+    "4974": {
+      "name": "Champion at Perfect World Shanghai 2024",
+      "en": "Champion at Perfect World Shanghai 2024",
+      "zh_hans": "2024年 完美世界 锦标赛冠军",
+      "zh_hant": "Perfect World Shanghai 2024 冠軍"
+    },
+    "4975": {
+      "name": "Finalist at Perfect World Shanghai 2024",
+      "en": "Finalist at Perfect World Shanghai 2024",
+      "zh_hans": "2024年 完美世界 上海锦标赛决赛选手",
+      "zh_hant": "Perfect World Shanghai 2024 亞軍"
+    },
+    "4976": {
+      "name": "Semifinalist at Perfect World Shanghai 2024",
+      "en": "Semifinalist at Perfect World Shanghai 2024",
+      "zh_hans": "2024年 完美世界 上海锦标赛半决赛选手",
+      "zh_hant": "Perfect World Shanghai 2024 準決賽選手"
+    },
+    "4977": {
+      "name": "Quarterfinalist at Perfect World Shanghai 2024",
+      "en": "Quarterfinalist at Perfect World Shanghai 2024",
+      "zh_hans": "2024年 完美世界 上海锦标赛四分之一决赛选手",
+      "zh_hant": "Perfect World Shanghai 2024 前八強選手"
+    },
+    "4982": {
+      "name": "Whistle Map Coin",
+      "en": "Whistle Map Coin",
+      "zh_hans": "火车博物馆地图币",
+      "zh_hant": "Whistle 地圖硬幣"
+    },
+    "4983": {
+      "name": "Palais Map Coin",
+      "en": "Palais Map Coin",
+      "zh_hans": "大皇宫地图币",
+      "zh_hant": "Palais 地圖硬幣"
+    },
+    "4984": {
+      "name": "Edin Map Coin",
+      "en": "Edin Map Coin",
+      "zh_hans": "爱丁堡地图币",
+      "zh_hant": "Edin 地圖硬幣"
+    },
+    "4985": {
+      "name": "Basalt Map Coin",
+      "en": "Basalt Map Coin",
+      "zh_hans": "冰火岛地图币",
+      "zh_hant": "Basalt 地圖硬幣"
+    },
+    "4986": {
+      "name": "Premier Season One Medal",
+      "en": "Premier Season One Medal",
+      "zh_hans": "优先模式第一赛季奖牌",
+      "zh_hant": "優先權第 1 賽季勳章"
+    },
+    "4987": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4988": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4989": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4990": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4991": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4992": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4993": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4994": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4995": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4996": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4997": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4998": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "4999": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5000": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5001": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5002": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5003": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5004": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5005": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5006": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5007": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5008": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5009": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5010": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5011": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5012": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5013": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5014": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5015": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5016": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5017": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5018": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5019": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5020": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5021": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5022": {
+      "name": "Premier Season Two Medal",
+      "en": "Premier Season Two Medal",
+      "zh_hans": "优先模式第二赛季奖牌",
+      "zh_hant": "優先權第 2 賽季勳章"
+    },
+    "5111": {
+      "name": "Austin 2025 Coin",
+      "en": "Austin 2025 Coin",
+      "zh_hans": "奥斯汀 2025 硬币",
+      "zh_hant": "Austin 2025 硬幣"
+    },
+    "5112": {
+      "name": "Austin 2025 Silver Coin",
+      "en": "Austin 2025 Silver Coin",
+      "zh_hans": "奥斯汀 2025 银色硬币",
+      "zh_hant": "Austin 2025 銀幣"
+    },
+    "5113": {
+      "name": "Austin 2025 Gold Coin",
+      "en": "Austin 2025 Gold Coin",
+      "zh_hans": "奥斯汀 2025 金色硬币",
+      "zh_hant": "Austin 2025 金幣"
+    },
+    "5114": {
+      "name": "Austin 2025 Diamond Coin",
+      "en": "Austin 2025 Diamond Coin",
+      "zh_hans": "奥斯汀 2025 钻石硬币",
+      "zh_hant": "Austin 2025 鑽石幣"
+    },
+    "5127": {
+      "name": "Champion at BLAST.tv Austin 2025",
+      "en": "Champion at BLAST.tv Austin 2025",
+      "zh_hans": "2025年 BLAST.tv 奥斯汀锦标赛冠军",
+      "zh_hant": "Champion at BLAST.tv Austin 2025"
+    },
+    "5128": {
+      "name": "Finalist at BLAST.tv Austin 2025",
+      "en": "Finalist at BLAST.tv Austin 2025",
+      "zh_hans": "2025年 BLAST.tv 奥斯汀锦标赛决赛选手",
+      "zh_hant": "BLAST.tv Austin 2025 的亞軍"
+    },
+    "5129": {
+      "name": "Semifinalist at BLAST.tv Austin 2025",
+      "en": "Semifinalist at BLAST.tv Austin 2025",
+      "zh_hans": "2025年 BLAST.tv 奥斯汀锦标赛半决赛选手",
+      "zh_hant": "BLAST.tv Austin 2025 的前四強選手"
+    },
+    "5130": {
+      "name": "Quarterfinalist at BLAST.tv Austin 2025",
+      "en": "Quarterfinalist at BLAST.tv Austin 2025",
+      "zh_hans": "2025年 BLAST.tv 奥斯汀锦标赛四分之一决赛选手",
+      "zh_hant": "BLAST.tv Austin 2025 的前八強選手"
+    },
+    "5135": {
+      "name": "Agency Map Coin",
+      "en": "Agency Map Coin",
+      "zh_hans": "办公大楼地图币",
+      "zh_hant": "Agency 地圖硬幣"
+    },
+    "5136": {
+      "name": "Jura Map Coin",
+      "en": "Jura Map Coin",
+      "zh_hans": "侏罗地图硬币",
+      "zh_hant": "Jura 地圖硬幣"
+    },
+    "5137": {
+      "name": "Grail Map Coin",
+      "en": "Grail Map Coin",
+      "zh_hans": "圣杯地图币",
+      "zh_hant": "Grail 地圖硬幣"
+    },
+    "5138": {
+      "name": "Dogtown Map Coin",
+      "en": "Dogtown Map Coin",
+      "zh_hans": "多格镇地图币",
+      "zh_hant": "Dogtown 地圖硬幣"
+    },
+    "5139": {
+      "name": "Brewery Map Coin",
+      "en": "Brewery Map Coin",
+      "zh_hans": "酿酒厂地图币",
+      "zh_hant": "Brewery 地圖硬幣"
+    },
+    "5140": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5141": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5142": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5143": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5144": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5145": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5146": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5147": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5148": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5149": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5150": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5151": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5152": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5153": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5154": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5155": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5156": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5157": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5158": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5159": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5160": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5161": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5162": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5163": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5164": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5165": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5166": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5167": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5168": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5169": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5170": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5171": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5172": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5173": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5174": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5175": {
+      "name": "Premier Season Three Medal",
+      "en": "Premier Season Three Medal",
+      "zh_hans": "优先模式第三赛季奖牌",
+      "zh_hant": "優先權第 3 賽季勳章"
+    },
+    "5177": {
+      "name": "Golden Map Coin",
+      "en": "Golden Map Coin",
+      "zh_hans": "黄金之岛地图币",
+      "zh_hant": "Golden 地圖硬幣"
+    },
+    "5178": {
+      "name": "Rooftop Map Coin",
+      "en": "Rooftop Map Coin",
+      "zh_hans": "巅峰对决地图币",
+      "zh_hant": "Rooftop 地圖硬幣"
+    },
+    "5179": {
+      "name": "Palacio Map Coin",
+      "en": "Palacio Map Coin",
+      "zh_hans": "佩纳宫地图币",
+      "zh_hant": "Palacio 地圖硬幣"
+    },
+    "5180": {
+      "name": "(Redacted) Map Coin",
+      "en": "(Redacted) Map Coin",
+      "zh_hans": "（已编辑）地图币",
+      "zh_hant": "（已刪除）地圖硬幣"
+    },
+    "5210": {
+      "name": "Budapest 2025 Coin",
+      "en": "Budapest 2025 Coin",
+      "zh_hans": "布达佩斯 2025 硬币",
+      "zh_hant": "Budapest 2025 硬幣"
+    },
+    "5211": {
+      "name": "Budapest 2025 Silver Coin",
+      "en": "Budapest 2025 Silver Coin",
+      "zh_hans": "布达佩斯 2025 银色硬币",
+      "zh_hant": "Budapest 2025 銀幣"
+    },
+    "5212": {
+      "name": "Budapest 2025 Gold Coin",
+      "en": "Budapest 2025 Gold Coin",
+      "zh_hans": "布达佩斯 2025 金色硬币",
+      "zh_hant": "Budapest 2025 金幣"
+    },
+    "5213": {
+      "name": "Budapest 2025 Diamond Coin",
+      "en": "Budapest 2025 Diamond Coin",
+      "zh_hans": "布达佩斯 2025 钻石硬币",
+      "zh_hant": "Budapest 2025 鑽石幣"
+    },
+    "5226": {
+      "name": "Champion at StarLadder Budapest 2025",
+      "en": "Champion at StarLadder Budapest 2025",
+      "zh_hans": "2025年 StarLadder 布达佩斯锦标赛冠军",
+      "zh_hant": "StarLadder Budapest 2025 冠軍"
+    },
+    "5227": {
+      "name": "Finalist at StarLadder Budapest 2025",
+      "en": "Finalist at StarLadder Budapest 2025",
+      "zh_hans": "2025年 StarLadder 布达佩斯锦标赛决赛选手",
+      "zh_hant": "StarLadder Budapest 2025 決賽選手"
+    },
+    "5228": {
+      "name": "Semifinalist at StarLadder Budapest 2025",
+      "en": "Semifinalist at StarLadder Budapest 2025",
+      "zh_hans": "2025年 StarLadder 布达佩斯锦标赛半决赛选手",
+      "zh_hant": "StarLadder Budapest 2025 準決賽選手"
+    },
+    "5229": {
+      "name": "Quarterfinalist at StarLadder Budapest 2025",
+      "en": "Quarterfinalist at StarLadder Budapest 2025",
+      "zh_hans": "2025年 StarLadder 布达佩斯锦标赛四分之一决赛选手",
+      "zh_hant": "StarLadder Budapest 2025 前八強選手"
+    },
+    "5234": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5235": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5236": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5237": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5238": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5239": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5240": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5241": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5242": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5243": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5244": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5245": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5246": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5247": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5248": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5249": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5250": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5251": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5252": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5253": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5254": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5255": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5256": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5257": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5258": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5259": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5260": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5261": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5262": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5263": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5264": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5265": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5266": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5267": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5268": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5269": {
+      "name": "Premier Season Four Medal",
+      "en": "Premier Season Four Medal",
+      "zh_hans": "优先模式第四赛季奖牌",
+      "zh_hant": "優先權第 4 賽季勳章"
+    },
+    "5270": {
+      "name": "2026 Service Medal",
+      "en": "2026 Service Medal",
+      "zh_hans": "2026 年服役勋章",
+      "zh_hant": "2026 年服役勳章"
+    },
+    "5271": {
+      "name": "2026 Service Medal",
+      "en": "2026 Service Medal",
+      "zh_hans": "2026 年服役勋章",
+      "zh_hant": "2026 年服役勳章"
+    },
+    "5272": {
+      "name": "2026 Service Medal",
+      "en": "2026 Service Medal",
+      "zh_hans": "2026 年服役勋章",
+      "zh_hant": "2026 年服役勳章"
+    },
+    "5273": {
+      "name": "2026 Service Medal",
+      "en": "2026 Service Medal",
+      "zh_hans": "2026 年服役勋章",
+      "zh_hant": "2026 年服役勳章"
+    },
+    "5274": {
+      "name": "2026 Service Medal",
+      "en": "2026 Service Medal",
+      "zh_hans": "2026 年服役勋章",
+      "zh_hant": "2026 年服役勳章"
+    },
+    "5275": {
+      "name": "2026 Service Medal",
+      "en": "2026 Service Medal",
+      "zh_hans": "2026 年服役勋章",
+      "zh_hant": "2026 年服役勳章"
+    },
+    "5276": {
+      "name": "Warden Map Coin",
+      "en": "Warden Map Coin",
+      "zh_hans": "恶魔岛地图币",
+      "zh_hant": "Warden 地圖硬幣"
+    },
+    "5277": {
+      "name": "Stronghold Map Coin",
+      "en": "Stronghold Map Coin",
+      "zh_hans": "钢铁要塞地图币",
+      "zh_hant": "Stronghold 地圖硬幣"
+    },
+    "5278": {
+      "name": "Alpine Map Coin",
+      "en": "Alpine Map Coin",
+      "zh_hans": "阿尔卑斯地图币",
+      "zh_hant": "Alpine 地圖硬幣"
+    },
+    "5279": {
+      "name": "Poseidon Map Coin",
+      "en": "Poseidon Map Coin",
+      "zh_hans": "波塞冬地图币",
+      "zh_hant": "Poseidon 地圖硬幣"
+    },
+    "5280": {
+      "name": "Sanctum Map Coin",
+      "en": "Sanctum Map Coin",
+      "zh_hans": "圣堂地图币",
+      "zh_hant": "Sanctum 地圖硬幣"
+    },
+    "5312": {
+      "name": "Cologne 2026 Coin",
+      "en": "Cologne 2026 Coin",
+      "zh_hans": "科隆 2026 硬币",
+      "zh_hant": "Cologne 2026 硬幣"
+    },
+    "5313": {
+      "name": "Cologne 2026 Silver Coin",
+      "en": "Cologne 2026 Silver Coin",
+      "zh_hans": "科隆 2026 银色硬币",
+      "zh_hant": "Cologne 2026 銀幣"
+    },
+    "5314": {
+      "name": "Cologne 2026 Gold Coin",
+      "en": "Cologne 2026 Gold Coin",
+      "zh_hans": "科隆 2026 金色硬币",
+      "zh_hant": "Cologne 2026 金幣"
+    },
+    "5315": {
+      "name": "Cologne 2026 Diamond Coin",
+      "en": "Cologne 2026 Diamond Coin",
+      "zh_hans": "科隆 2026 钻石硬币",
+      "zh_hant": "Cologne 2026 鑽石幣"
+    },
+    "5319": {
+      "name": "Champion at IEM Cologne 2026",
+      "en": "Champion at IEM Cologne 2026",
+      "zh_hans": "2026年IEM科隆冠军",
+      "zh_hant": "IEM Cologne 2026 冠軍"
+    },
+    "5320": {
+      "name": "Finalist at IEM Cologne 2026",
+      "en": "Finalist at IEM Cologne 2026",
+      "zh_hans": "2026 年 IEM 科隆决赛选手",
+      "zh_hant": "IEM Cologne 2026 亞軍"
+    },
+    "5321": {
+      "name": "Semifinalist at IEM Cologne 2026",
+      "en": "Semifinalist at IEM Cologne 2026",
+      "zh_hans": "2026年IEM科隆锦标赛半决赛选手",
+      "zh_hant": "IEM Cologne 2026 四強選手"
+    },
+    "5322": {
+      "name": "Quarterfinalist at IEM Cologne 2026",
+      "en": "Quarterfinalist at IEM Cologne 2026",
+      "zh_hans": "2026年IEM科隆四分之一决赛选手",
+      "zh_hant": "IEM Cologne 2026 八強選手"
+    },
+    "6001": {
+      "name": "Dust II Pin",
+      "en": "Dust II Pin",
+      "zh_hans": "炙热沙城 II 胸章",
+      "zh_hant": "Dust II 徽章"
+    },
+    "6002": {
+      "name": "Guardian Elite Pin",
+      "en": "Guardian Elite Pin",
+      "zh_hans": "精英守护者胸章",
+      "zh_hant": "菁英守衛者徽章"
+    },
+    "6003": {
+      "name": "Mirage Pin",
+      "en": "Mirage Pin",
+      "zh_hans": "荒漠迷城胸章",
+      "zh_hant": "Mirage 徽章"
+    },
+    "6004": {
+      "name": "Inferno Pin",
+      "en": "Inferno Pin",
+      "zh_hans": "炼狱小镇胸章",
+      "zh_hant": "Inferno 徽章"
+    },
+    "6005": {
+      "name": "Italy Pin",
+      "en": "Italy Pin",
+      "zh_hans": "意大利小镇胸章",
+      "zh_hant": "Italy 徽章"
+    },
+    "6006": {
+      "name": "Victory Pin",
+      "en": "Victory Pin",
+      "zh_hans": "胜利胸章",
+      "zh_hant": "勝利徽章"
+    },
+    "6007": {
+      "name": "Militia Pin",
+      "en": "Militia Pin",
+      "zh_hans": "佣兵训练营胸章",
+      "zh_hant": "Militia 徽章"
+    },
+    "6008": {
+      "name": "Nuke Pin",
+      "en": "Nuke Pin",
+      "zh_hans": "核子危机胸章",
+      "zh_hant": "Nuke 徽章"
+    },
+    "6009": {
+      "name": "Train Pin",
+      "en": "Train Pin",
+      "zh_hans": "列车停放站胸章",
+      "zh_hant": "Train 徽章"
+    },
+    "6010": {
+      "name": "Guardian Pin",
+      "en": "Guardian Pin",
+      "zh_hans": "守护者胸章",
+      "zh_hant": "守護者徽章"
+    },
+    "6011": {
+      "name": "Tactics Pin",
+      "en": "Tactics Pin",
+      "zh_hans": "战术胸章",
+      "zh_hant": "戰術徽章"
+    },
+    "6012": {
+      "name": "Guardian 2 Pin",
+      "en": "Guardian 2 Pin",
+      "zh_hans": "守护者 2 号胸章",
+      "zh_hant": "守護者 2 徽章"
+    },
+    "6013": {
+      "name": "Bravo Pin",
+      "en": "Bravo Pin",
+      "zh_hans": "英勇胸章",
+      "zh_hant": "英勇徽章"
+    },
+    "6014": {
+      "name": "Baggage Pin",
+      "en": "Baggage Pin",
+      "zh_hans": "行李仓库胸章",
+      "zh_hant": "Baggage 徽章"
+    },
+    "6015": {
+      "name": "Phoenix Pin",
+      "en": "Phoenix Pin",
+      "zh_hans": "凤凰胸章",
+      "zh_hant": "鳳凰徽章"
+    },
+    "6016": {
+      "name": "Office Pin",
+      "en": "Office Pin",
+      "zh_hans": "办公室胸章",
+      "zh_hant": "Office 徽章"
+    },
+    "6017": {
+      "name": "Cobblestone Pin",
+      "en": "Cobblestone Pin",
+      "zh_hans": "古堡激战胸章",
+      "zh_hant": "Cobblestone 徽章"
+    },
+    "6018": {
+      "name": "Overpass Pin",
+      "en": "Overpass Pin",
+      "zh_hans": "死亡游乐园胸章",
+      "zh_hant": "Overpass 徽章"
+    },
+    "6019": {
+      "name": "Bloodhound Pin",
+      "en": "Bloodhound Pin",
+      "zh_hans": "血猎胸章",
+      "zh_hant": "獵犬徽章"
+    },
+    "6020": {
+      "name": "Cache Pin",
+      "en": "Cache Pin",
+      "zh_hans": "死城之谜胸章",
+      "zh_hant": "Cache 徽章"
+    },
+    "6021": {
+      "name": "Valeria Phoenix Pin",
+      "en": "Valeria Phoenix Pin",
+      "zh_hans": "瓦莱里娅凤凰胸章",
+      "zh_hant": "維勒芮亞鳳凰徽章"
+    },
+    "6022": {
+      "name": "Chroma Pin",
+      "en": "Chroma Pin",
+      "zh_hans": "幻彩胸章",
+      "zh_hant": "炫彩徽章"
+    },
+    "6023": {
+      "name": "Guardian 3 Pin",
+      "en": "Guardian 3 Pin",
+      "zh_hans": "守护者 3 号胸章",
+      "zh_hant": "守護者 3 徽章"
+    },
+    "6024": {
+      "name": "Canals Pin",
+      "en": "Canals Pin",
+      "zh_hans": "运河水城胸章",
+      "zh_hant": "Canals 徽章"
+    },
+    "6025": {
+      "name": "Welcome to the Clutch Pin",
+      "en": "Welcome to the Clutch Pin",
+      "zh_hans": "欢迎翻盘胸章",
+      "zh_hant": "歡迎來倒胃徽章"
+    },
+    "6026": {
+      "name": "Death Sentence Pin",
+      "en": "Death Sentence Pin",
+      "zh_hans": "死刑胸章",
+      "zh_hant": "死亡判決徽章"
+    },
+    "6027": {
+      "name": "Inferno 2 Pin",
+      "en": "Inferno 2 Pin",
+      "zh_hans": "炼狱小镇 2 号胸章",
+      "zh_hant": "Inferno 2 徽章"
+    },
+    "6028": {
+      "name": "Wildfire Pin",
+      "en": "Wildfire Pin",
+      "zh_hans": "野火胸章",
+      "zh_hant": "野火徽章"
+    },
+    "6029": {
+      "name": "Easy Peasy Pin",
+      "en": "Easy Peasy Pin",
+      "zh_hans": "柠檬汁胸章",
+      "zh_hant": "擠檸檬般簡單徽章"
+    },
+    "6030": {
+      "name": "Aces High Pin",
+      "en": "Aces High Pin",
+      "zh_hans": "黑桃 A 胸章",
+      "zh_hant": "高調王牌徽章"
+    },
+    "6031": {
+      "name": "Hydra Pin",
+      "en": "Hydra Pin",
+      "zh_hans": "九头蛇胸章",
+      "zh_hant": "九頭蛇徽章"
+    },
+    "6032": {
+      "name": "Howl Pin",
+      "en": "Howl Pin",
+      "zh_hans": "咆哮胸章",
+      "zh_hant": "咆嚎徽章"
+    },
+    "6033": {
+      "name": "Brigadier General Pin",
+      "en": "Brigadier General Pin",
+      "zh_hans": "准将胸章",
+      "zh_hant": "准將徽章"
+    },
+    "6034": {
+      "name": "Alyx Pin",
+      "en": "Alyx Pin",
+      "zh_hans": "爱莉克斯胸章",
+      "zh_hant": "艾莉克絲徽章"
+    },
+    "6046": {
+      "name": "item 6046",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6047": {
+      "name": "item 6047",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6048": {
+      "name": "item 6048",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6049": {
+      "name": "item 6049",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6050": {
+      "name": "item 6050",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6051": {
+      "name": "item 6051",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6052": {
+      "name": "item 6052",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6053": {
+      "name": "item 6053",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6054": {
+      "name": "item 6054",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6055": {
+      "name": "item 6055",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6056": {
+      "name": "item 6056",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6057": {
+      "name": "item 6057",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6058": {
+      "name": "item 6058",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6059": {
+      "name": "item 6059",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6060": {
+      "name": "item 6060",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6061": {
+      "name": "item 6061",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6062": {
+      "name": "item 6062",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6063": {
+      "name": "item 6063",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6064": {
+      "name": "item 6064",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6065": {
+      "name": "item 6065",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6066": {
+      "name": "item 6066",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6067": {
+      "name": "item 6067",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6068": {
+      "name": "item 6068",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6069": {
+      "name": "item 6069",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6070": {
+      "name": "item 6070",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6071": {
+      "name": "item 6071",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6072": {
+      "name": "item 6072",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6073": {
+      "name": "item 6073",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6074": {
+      "name": "item 6074",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6075": {
+      "name": "item 6075",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6076": {
+      "name": "item 6076",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6077": {
+      "name": "item 6077",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6078": {
+      "name": "item 6078",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6079": {
+      "name": "item 6079",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6080": {
+      "name": "item 6080",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6081": {
+      "name": "item 6081",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6082": {
+      "name": "item 6082",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6083": {
+      "name": "item 6083",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6084": {
+      "name": "item 6084",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6085": {
+      "name": "item 6085",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6086": {
+      "name": "item 6086",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6087": {
+      "name": "item 6087",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6088": {
+      "name": "item 6088",
+      "en": null,
+      "zh_hans": null,
+      "zh_hant": null
+    },
+    "6101": {
+      "name": "Dust II Pin",
+      "en": "Dust II Pin",
+      "zh_hans": "炙热沙城 II 胸章",
+      "zh_hant": "Dust II 徽章"
+    },
+    "6102": {
+      "name": "Guardian Elite Pin",
+      "en": "Guardian Elite Pin",
+      "zh_hans": "精英守护者胸章",
+      "zh_hant": "菁英守衛者徽章"
+    },
+    "6103": {
+      "name": "Mirage Pin",
+      "en": "Mirage Pin",
+      "zh_hans": "荒漠迷城胸章",
+      "zh_hant": "Mirage 徽章"
+    },
+    "6104": {
+      "name": "Inferno Pin",
+      "en": "Inferno Pin",
+      "zh_hans": "炼狱小镇胸章",
+      "zh_hant": "Inferno 徽章"
+    },
+    "6105": {
+      "name": "Italy Pin",
+      "en": "Italy Pin",
+      "zh_hans": "意大利小镇胸章",
+      "zh_hant": "Italy 徽章"
+    },
+    "6106": {
+      "name": "Victory Pin",
+      "en": "Victory Pin",
+      "zh_hans": "胜利胸章",
+      "zh_hant": "勝利徽章"
+    },
+    "6107": {
+      "name": "Militia Pin",
+      "en": "Militia Pin",
+      "zh_hans": "佣兵训练营胸章",
+      "zh_hant": "Militia 徽章"
+    },
+    "6108": {
+      "name": "Nuke Pin",
+      "en": "Nuke Pin",
+      "zh_hans": "核子危机胸章",
+      "zh_hant": "Nuke 徽章"
+    },
+    "6109": {
+      "name": "Train Pin",
+      "en": "Train Pin",
+      "zh_hans": "列车停放站胸章",
+      "zh_hant": "Train 徽章"
+    },
+    "6110": {
+      "name": "Guardian Pin",
+      "en": "Guardian Pin",
+      "zh_hans": "守护者胸章",
+      "zh_hant": "守護者徽章"
+    },
+    "6111": {
+      "name": "Tactics Pin",
+      "en": "Tactics Pin",
+      "zh_hans": "战术胸章",
+      "zh_hant": "戰術徽章"
+    },
+    "6112": {
+      "name": "Guardian 2 Pin",
+      "en": "Guardian 2 Pin",
+      "zh_hans": "守护者 2 号胸章",
+      "zh_hant": "守護者 2 徽章"
+    },
+    "6113": {
+      "name": "Bravo Pin",
+      "en": "Bravo Pin",
+      "zh_hans": "英勇胸章",
+      "zh_hant": "英勇徽章"
+    },
+    "6114": {
+      "name": "Baggage Pin",
+      "en": "Baggage Pin",
+      "zh_hans": "行李仓库胸章",
+      "zh_hant": "Baggage 徽章"
+    },
+    "6115": {
+      "name": "Phoenix Pin",
+      "en": "Phoenix Pin",
+      "zh_hans": "凤凰胸章",
+      "zh_hant": "鳳凰徽章"
+    },
+    "6116": {
+      "name": "Office Pin",
+      "en": "Office Pin",
+      "zh_hans": "办公室胸章",
+      "zh_hant": "Office 徽章"
+    },
+    "6117": {
+      "name": "Cobblestone Pin",
+      "en": "Cobblestone Pin",
+      "zh_hans": "古堡激战胸章",
+      "zh_hant": "Cobblestone 徽章"
+    },
+    "6118": {
+      "name": "Overpass Pin",
+      "en": "Overpass Pin",
+      "zh_hans": "死亡游乐园胸章",
+      "zh_hant": "Overpass 徽章"
+    },
+    "6119": {
+      "name": "Bloodhound Pin",
+      "en": "Bloodhound Pin",
+      "zh_hans": "血猎胸章",
+      "zh_hant": "獵犬徽章"
+    },
+    "6120": {
+      "name": "Cache Pin",
+      "en": "Cache Pin",
+      "zh_hans": "死城之谜胸章",
+      "zh_hant": "Cache 徽章"
+    },
+    "6121": {
+      "name": "Valeria Phoenix Pin",
+      "en": "Valeria Phoenix Pin",
+      "zh_hans": "瓦莱里娅凤凰胸章",
+      "zh_hant": "維勒芮亞鳳凰徽章"
+    },
+    "6122": {
+      "name": "Chroma Pin",
+      "en": "Chroma Pin",
+      "zh_hans": "幻彩胸章",
+      "zh_hant": "炫彩徽章"
+    },
+    "6123": {
+      "name": "Guardian 3 Pin",
+      "en": "Guardian 3 Pin",
+      "zh_hans": "守护者 3 号胸章",
+      "zh_hant": "守護者 3 徽章"
+    },
+    "6124": {
+      "name": "Canals Pin",
+      "en": "Canals Pin",
+      "zh_hans": "运河水城胸章",
+      "zh_hant": "Canals 徽章"
+    },
+    "6125": {
+      "name": "Welcome to the Clutch Pin",
+      "en": "Welcome to the Clutch Pin",
+      "zh_hans": "欢迎翻盘胸章",
+      "zh_hant": "歡迎來倒胃徽章"
+    },
+    "6126": {
+      "name": "Death Sentence Pin",
+      "en": "Death Sentence Pin",
+      "zh_hans": "死刑胸章",
+      "zh_hant": "死亡判決徽章"
+    },
+    "6127": {
+      "name": "Inferno 2 Pin",
+      "en": "Inferno 2 Pin",
+      "zh_hans": "炼狱小镇 2 号胸章",
+      "zh_hant": "Inferno 2 徽章"
+    },
+    "6128": {
+      "name": "Wildfire Pin",
+      "en": "Wildfire Pin",
+      "zh_hans": "野火胸章",
+      "zh_hant": "野火徽章"
+    },
+    "6129": {
+      "name": "Easy Peasy Pin",
+      "en": "Easy Peasy Pin",
+      "zh_hans": "柠檬汁胸章",
+      "zh_hant": "擠檸檬般簡單徽章"
+    },
+    "6130": {
+      "name": "Aces High Pin",
+      "en": "Aces High Pin",
+      "zh_hans": "黑桃 A 胸章",
+      "zh_hant": "高調王牌徽章"
+    },
+    "6131": {
+      "name": "Hydra Pin",
+      "en": "Hydra Pin",
+      "zh_hans": "九头蛇胸章",
+      "zh_hant": "九頭蛇徽章"
+    },
+    "6132": {
+      "name": "Howl Pin",
+      "en": "Howl Pin",
+      "zh_hans": "咆哮胸章",
+      "zh_hant": "咆嚎徽章"
+    },
+    "6133": {
+      "name": "Brigadier General Pin",
+      "en": "Brigadier General Pin",
+      "zh_hans": "准将胸章",
+      "zh_hant": "准將徽章"
+    },
+    "6134": {
+      "name": "Alyx Pin",
+      "en": "Alyx Pin",
+      "zh_hans": "爱莉克斯胸章",
+      "zh_hant": "艾莉克絲徽章"
+    }
+  }
+}

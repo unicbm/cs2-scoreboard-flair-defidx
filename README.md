@@ -6,7 +6,8 @@ This repository maps CS2 scoreboard flair / medal display values to item definit
 
 ## Data
 
-- [`data/scoreboard-flair-defidx.json`](data/scoreboard-flair-defidx.json)
+- [`data/scoreboard-flair-defidx.json`](data/scoreboard-flair-defidx.json): full schema-derived table with prefab, token, class, slot-source, and localized names.
+- [`data/scoreboard-flair-defidx.compact.json`](data/scoreboard-flair-defidx.compact.json): small lookup table for UI/tools.
 - Snapshot date: `2026-07-04`
 - Item count: `621`
 - Value `0` is reserved as a clear / no-flair sentinel and is not included as an item.
@@ -15,7 +16,7 @@ The map was generated from a CS2 VPK snapshot by resolving item definitions whos
 
 ## Format
 
-Each entry is keyed by the item definition index:
+Each full entry is keyed by the item definition index:
 
 ```json
 {
@@ -36,11 +37,45 @@ Each entry is keyed by the item definition index:
 }
 ```
 
-## Notes
+The compact file keeps only display names:
+
+```json
+{
+  "874": {
+    "name": "5 Year Veteran Coin",
+    "en": "5 Year Veteran Coin",
+    "zh_hans": "5 年老兵硬币",
+    "zh_hant": "5 年老兵硬幣"
+  }
+}
+```
+
+## CounterStrikeSharp Note
 
 `CCSPlayerController_InventoryServices.m_rank` is commonly exposed as a `MedalRank_t` array by generated CS2 schema bindings. In observed CS2 demo and scoreboard behavior, the displayed flair values are item definition indices such as `874`, `4974`, `5313`, and `6132`, not only the small `MedalRank_t` enum values `0..4`.
 
-This repository does not claim that every listed item is safe or appropriate to apply on a public server. Treat it as a schema-derived reference table.
+A plugin that intentionally controls a bot or replay presentation layer can write a raw defidx by casting it through the generated enum type, then marking the array element changed:
+
+```csharp
+var inventory = player.InventoryServices;
+if (inventory != null)
+{
+    var ranks = inventory.Rank;
+    var defidx = 874u;
+
+    for (var i = 0; i < ranks.Length; i++)
+    {
+        ranks[i] = (MedalRank_t)defidx;
+        Utilities.SetStateChanged(
+            player,
+            "CCSPlayerController_InventoryServices",
+            "m_rank",
+            i * sizeof(uint));
+    }
+}
+```
+
+Treat this as display-state manipulation, not as real inventory ownership. Avoid applying cosmetic or identity changes to real players without a very clear reason and server-policy review.
 
 ## Ownership And License
 
