@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import struct
 from collections import Counter, OrderedDict
 from datetime import date
@@ -85,6 +86,16 @@ KEYCHAIN_SCALAR_FIELDS = (
     "pedestal_display_model",
     "model",
 )
+ATTRIBUTE_SCALAR_FIELDS = (
+    "description_format",
+    "effect_type",
+    "hidden",
+    "stored_as_integer",
+    "attribute_type",
+    "group",
+    "score",
+)
+BRACKETED_ITEM_RE = re.compile(r"^\[([^\]]+)\](.+)$")
 LOCAL_PATH_MARKERS = (
     "C:\\",
     "C:/",
@@ -970,6 +981,355 @@ def generate_item_sets(ctx: SchemaContext) -> OrderedDict[str, Any]:
     )
 
 
+def paint_kit_index(ctx: SchemaContext) -> dict[str, tuple[int, dict[str, Any]]]:
+    section = merge_sections(ctx.items_game.get("paint_kits", {}))
+    result: dict[str, tuple[int, dict[str, Any]]] = {}
+    for key, value in section.items():
+        if not str(key).isdigit() or not isinstance(value, dict):
+            continue
+        schema_name = scalar(value.get("name"))
+        if schema_name:
+            result[schema_name] = (int(key), value)
+    return result
+
+
+def sticker_kit_index(ctx: SchemaContext) -> dict[str, tuple[int, dict[str, Any]]]:
+    section = merge_sections(ctx.items_game.get("sticker_kits", {}))
+    result: dict[str, tuple[int, dict[str, Any]]] = {}
+    for key, value in section.items():
+        if not str(key).isdigit() or not isinstance(value, dict):
+            continue
+        schema_name = scalar(value.get("name"))
+        if schema_name:
+            result[schema_name] = (int(key), value)
+    return result
+
+
+def music_definition_index(ctx: SchemaContext) -> dict[str, tuple[int, dict[str, Any]]]:
+    section = merge_sections(ctx.items_game.get("music_definitions", {}))
+    result: dict[str, tuple[int, dict[str, Any]]] = {}
+    for key, value in section.items():
+        if not str(key).isdigit() or not isinstance(value, dict):
+            continue
+        schema_name = scalar(value.get("name"))
+        if schema_name:
+            result[schema_name] = (int(key), value)
+    return result
+
+
+def item_definition_index(ctx: SchemaContext) -> dict[str, tuple[int, dict[str, Any], dict[str, Any]]]:
+    result: dict[str, tuple[int, dict[str, Any], dict[str, Any]]] = {}
+    for key, value in ctx.items.items():
+        if not str(key).isdigit() or not isinstance(value, dict):
+            continue
+        resolved = ctx.resolve_item(value)
+        schema_name = scalar(value.get("name")) or scalar(resolved.get("name"))
+        if schema_name:
+            result[schema_name] = (int(key), value, resolved)
+    return result
+
+
+def bracketed_item_token(token: str) -> tuple[str, str] | None:
+    match = BRACKETED_ITEM_RE.match(token)
+    if not match:
+        return None
+    return match.group(1), match.group(2)
+
+
+def weapon_skin_key(weapon_schema: str, paint_schema: str) -> str:
+    return f"{weapon_schema}|{paint_schema}"
+
+
+def generate_weapon_skins(ctx: SchemaContext) -> OrderedDict[str, Any]:
+    paints = paint_kit_index(ctx)
+    paint_rarities = merge_sections(ctx.items_game.get("paint_kits_rarity", {}))
+    items_by_schema = item_definition_index(ctx)
+    item_sets = merge_sections(ctx.items_game.get("item_sets", {}))
+    loot_lists = merge_sections(ctx.items_game.get("client_loot_lists", {}))
+
+    combos: dict[str, dict[str, Any]] = {}
+
+    def add_source(token: str, source_type: str, source_name: str) -> None:
+        parsed = bracketed_item_token(token)
+        if parsed is None:
+            return
+        paint_schema, weapon_schema = parsed
+        if not weapon_schema.startswith("weapon_"):
+            return
+        if paint_schema not in paints or weapon_schema not in items_by_schema:
+            return
+        key = weapon_skin_key(weapon_schema, paint_schema)
+        entry = combos.setdefault(
+            key,
+            {
+                "token": f"[{paint_schema}]{weapon_schema}",
+                "weapon_schema": weapon_schema,
+                "paint_schema": paint_schema,
+                "collections": set(),
+                "loot_lists": set(),
+            },
+        )
+        if source_type == "collection":
+            entry["collections"].add(source_name)
+        elif source_type == "loot_list":
+            entry["loot_lists"].add(source_name)
+
+    for set_name, item_set in item_sets.items():
+        if not isinstance(item_set, dict) or not isinstance(item_set.get("items"), dict):
+            continue
+        for token in item_set["items"]:
+            add_source(token, "collection", set_name)
+
+    for list_name, entries in loot_lists.items():
+        if not isinstance(entries, dict):
+            continue
+        for token in entries:
+            add_source(token, "loot_list", list_name)
+
+    items: OrderedDict[str, Any] = OrderedDict()
+    for key in sorted(combos):
+        combo = combos[key]
+        weapon_defidx, weapon_item, weapon_resolved = items_by_schema[combo["weapon_schema"]]
+        paint_kit, paint = paints[combo["paint_schema"]]
+        entry = OrderedDict(
+            [
+                ("key", key),
+                ("token", combo["token"]),
+                ("weapon_schema", combo["weapon_schema"]),
+                ("weapon_defidx", weapon_defidx),
+                ("weapon_name", localized_block(scalar(weapon_resolved.get("item_name")), ctx.localizations)),
+                ("paint_schema", combo["paint_schema"]),
+                ("paint_kit", paint_kit),
+                (
+                    "paint_name",
+                    localized_block(
+                        scalar(paint.get("description_tag")) or scalar(paint.get("item_name")),
+                        ctx.localizations,
+                    ),
+                ),
+            ]
+        )
+        add_if_present(entry, "rarity", scalar(paint_rarities.get(combo["paint_schema"])))
+        add_if_present(entry, "collections", sorted(combo["collections"]))
+        add_if_present(entry, "loot_lists", sorted(combo["loot_lists"]))
+        items[key] = entry
+
+    return keyed_dataset(
+        ctx,
+        "cs2-econ-id-index/weapon-skins",
+        "CS2 weapon skin combinations derived from item set and loot list tokens.",
+        "weapon_skin_combo",
+        items,
+    )
+
+
+def explicit_container_links(
+    ctx: SchemaContext,
+    loot_list_names: set[str],
+) -> dict[str, list[OrderedDict[str, Any]]]:
+    result: dict[str, list[OrderedDict[str, Any]]] = {}
+    for key, item in ctx.items.items():
+        if not str(key).isdigit() or not isinstance(item, dict):
+            continue
+        item_id = int(key)
+        resolved = ctx.resolve_item(item)
+        schema_name = scalar(item.get("name")) or scalar(resolved.get("name"))
+        candidates = [
+            ("schema_name", schema_name),
+            ("loot_list_name", scalar(resolved.get("loot_list_name"))),
+        ]
+        seen: set[tuple[str, str]] = set()
+        for link_source, loot_list_name in candidates:
+            if not loot_list_name or loot_list_name not in loot_list_names:
+                continue
+            dedupe_key = (link_source, loot_list_name)
+            if dedupe_key in seen:
+                continue
+            seen.add(dedupe_key)
+            result.setdefault(loot_list_name, []).append(
+                OrderedDict(
+                    [
+                        ("defidx", item_id),
+                        ("schema_name", schema_name),
+                        ("link_source", link_source),
+                        ("name", localized_block(scalar(resolved.get("item_name")), ctx.localizations)),
+                    ]
+                )
+            )
+    for links in result.values():
+        links.sort(key=lambda item: (item["defidx"], item["link_source"]))
+    return result
+
+
+def parse_loot_entry(
+    token: str,
+    weight: Any,
+    loot_list_names: set[str],
+    items_by_schema: dict[str, tuple[int, dict[str, Any], dict[str, Any]]],
+    paints: dict[str, tuple[int, dict[str, Any]]],
+    stickers: dict[str, tuple[int, dict[str, Any]]],
+    music: dict[str, tuple[int, dict[str, Any]]],
+) -> OrderedDict[str, Any]:
+    entry = OrderedDict([("token", token), ("weight", numeric_or_text(weight))])
+    parsed = bracketed_item_token(token)
+    if parsed is not None:
+        modifier_schema, item_schema = parsed
+        if item_schema.startswith("weapon_") and modifier_schema in paints and item_schema in items_by_schema:
+            paint_kit, _paint = paints[modifier_schema]
+            weapon_defidx, _weapon_item, _weapon_resolved = items_by_schema[item_schema]
+            entry["entry_type"] = "weapon_skin"
+            entry["weapon_schema"] = item_schema
+            entry["weapon_defidx"] = weapon_defidx
+            entry["paint_schema"] = modifier_schema
+            entry["paint_kit"] = paint_kit
+            entry["combo_key"] = weapon_skin_key(item_schema, modifier_schema)
+        elif modifier_schema in stickers:
+            sticker_id, _sticker = stickers[modifier_schema]
+            entry["entry_type"] = "sticker_kit"
+            entry["sticker_schema"] = modifier_schema
+            entry["sticker_id"] = sticker_id
+            entry["item_schema"] = item_schema
+        elif modifier_schema in paints:
+            paint_kit, _paint = paints[modifier_schema]
+            entry["entry_type"] = "paint_kit"
+            entry["paint_schema"] = modifier_schema
+            entry["paint_kit"] = paint_kit
+            entry["item_schema"] = item_schema
+        else:
+            entry["entry_type"] = "bracketed_reference"
+            entry["modifier_schema"] = modifier_schema
+            entry["item_schema"] = item_schema
+        return entry
+
+    if token in loot_list_names:
+        entry["entry_type"] = "loot_list"
+        entry["loot_list"] = token
+    elif token in items_by_schema:
+        defidx, _item, _resolved = items_by_schema[token]
+        entry["entry_type"] = "item_definition"
+        entry["schema_name"] = token
+        entry["defidx"] = defidx
+    elif token in stickers:
+        sticker_id, _sticker = stickers[token]
+        entry["entry_type"] = "sticker_kit"
+        entry["sticker_schema"] = token
+        entry["sticker_id"] = sticker_id
+    elif token in music:
+        music_kit_id, _music = music[token]
+        entry["entry_type"] = "music_kit"
+        entry["music_schema"] = token
+        entry["music_kit_id"] = music_kit_id
+    else:
+        entry["entry_type"] = "reference"
+    return entry
+
+
+def generate_loot_lists(ctx: SchemaContext) -> OrderedDict[str, Any]:
+    section = merge_sections(ctx.items_game.get("client_loot_lists", {}))
+    loot_list_names = set(section)
+    items_by_schema = item_definition_index(ctx)
+    paints = paint_kit_index(ctx)
+    stickers = sticker_kit_index(ctx)
+    music = music_definition_index(ctx)
+    container_links = explicit_container_links(ctx, loot_list_names)
+
+    items: OrderedDict[str, Any] = OrderedDict()
+    for list_name in sorted(section):
+        entries = section[list_name]
+        if not isinstance(entries, dict):
+            continue
+        parsed_entries = [
+            parse_loot_entry(
+                token,
+                weight,
+                loot_list_names,
+                items_by_schema,
+                paints,
+                stickers,
+                music,
+            )
+            for token, weight in entries.items()
+        ]
+        entry_type_counts = Counter(entry.get("entry_type", "unknown") for entry in parsed_entries)
+        item = OrderedDict(
+            [
+                ("name", list_name),
+                ("entry_count", len(parsed_entries)),
+                ("entry_type_counts", OrderedDict(sorted(entry_type_counts.items()))),
+                ("entries", parsed_entries),
+            ]
+        )
+        add_if_present(item, "containers", container_links.get(list_name))
+        items[list_name] = item
+
+    return keyed_dataset(
+        ctx,
+        "cs2-econ-id-index/loot-lists",
+        "CS2 client loot lists with parsed references where IDs can be resolved.",
+        "client_loot_list",
+        items,
+    )
+
+
+def generate_revolving_loot_lists(ctx: SchemaContext) -> OrderedDict[str, Any]:
+    section = merge_sections(ctx.items_game.get("revolving_loot_lists", {}))
+    loot_lists = merge_sections(ctx.items_game.get("client_loot_lists", {}))
+    items_by_schema = item_definition_index(ctx)
+    items: OrderedDict[str, Any] = OrderedDict()
+
+    for loot_list_id in sorted(int(key) for key in section if str(key).isdigit()):
+        loot_list = scalar(section[str(loot_list_id)])
+        entry = OrderedDict(
+            [
+                ("loot_list_id", loot_list_id),
+                ("loot_list", loot_list),
+                ("exists_in_client_loot_lists", loot_list in loot_lists),
+            ]
+        )
+        if loot_list in items_by_schema:
+            defidx, item, resolved = items_by_schema[loot_list]
+            entry["container_defidx"] = defidx
+            entry["container_schema_name"] = scalar(item.get("name")) or scalar(resolved.get("name"))
+            entry["container_name"] = localized_block(scalar(resolved.get("item_name")), ctx.localizations)
+        items[str(loot_list_id)] = entry
+
+    return numeric_dataset(
+        ctx,
+        "cs2-econ-id-index/revolving-loot-lists",
+        "CS2 revolving loot list IDs mapped to client loot list names.",
+        "revolving_loot_list_id",
+        items,
+    )
+
+
+def generate_econ_attributes(ctx: SchemaContext) -> OrderedDict[str, Any]:
+    section = merge_sections(ctx.items_game.get("attributes", {}))
+    items: OrderedDict[str, Any] = OrderedDict()
+    for attribute_id in sorted(int(key) for key in section if str(key).isdigit()):
+        attribute = section[str(attribute_id)]
+        if not isinstance(attribute, dict):
+            continue
+        entry = OrderedDict(
+            [
+                ("attribute_id", attribute_id),
+                ("schema_name", scalar(attribute.get("name"))),
+                ("attribute_class", scalar(attribute.get("attribute_class"))),
+                ("description", localized_block(scalar(attribute.get("description_string")), ctx.localizations)),
+            ]
+        )
+        for key, value in copy_scalar_fields(attribute, ATTRIBUTE_SCALAR_FIELDS).items():
+            add_if_present(entry, key, value)
+        items[str(attribute_id)] = entry
+
+    return numeric_dataset(
+        ctx,
+        "cs2-econ-id-index/econ-attributes",
+        "CS2 econ attribute IDs and schema classes.",
+        "econ_attribute_id",
+        items,
+    )
+
+
 def generate_summary(
     ctx: SchemaContext,
     datasets: OrderedDict[str, OrderedDict[str, Any]],
@@ -1013,6 +1373,7 @@ def generate_summary(
 def generate_all(cs2_root: Path, snapshot_date: str) -> OrderedDict[str, OrderedDict[str, Any]]:
     ctx = SchemaContext(cs2_root, snapshot_date)
     item_definitions = generate_item_definitions(ctx)
+    weapon_skins = generate_weapon_skins(ctx)
     paint_kits = generate_paint_kits(ctx)
     sticker_kits = generate_sticker_kits(ctx)
     music_definitions = generate_music_definitions(ctx)
@@ -1021,12 +1382,16 @@ def generate_all(cs2_root: Path, snapshot_date: str) -> OrderedDict[str, Ordered
     pro_players = generate_pro_players(ctx)
     pro_teams = generate_pro_teams(ctx)
     item_sets = generate_item_sets(ctx)
+    loot_lists = generate_loot_lists(ctx)
+    revolving_loot_lists = generate_revolving_loot_lists(ctx)
+    econ_attributes = generate_econ_attributes(ctx)
     scoreboard_flair = generate_scoreboard_flair(ctx)
     scoreboard_flair_compact = compact_from_full(scoreboard_flair)
 
     broad = OrderedDict(
         [
             ("item-definitions.json", item_definitions),
+            ("weapon-skins.json", weapon_skins),
             ("paint-kits.json", paint_kits),
             ("sticker-kits.json", sticker_kits),
             ("music-definitions.json", music_definitions),
@@ -1035,6 +1400,9 @@ def generate_all(cs2_root: Path, snapshot_date: str) -> OrderedDict[str, Ordered
             ("pro-players.json", pro_players),
             ("pro-teams.json", pro_teams),
             ("item-sets.json", item_sets),
+            ("loot-lists.json", loot_lists),
+            ("revolving-loot-lists.json", revolving_loot_lists),
+            ("econ-attributes.json", econ_attributes),
         ]
     )
     summary = generate_summary(ctx, broad, item_definitions, sticker_kits)
@@ -1046,6 +1414,7 @@ def generate_all(cs2_root: Path, snapshot_date: str) -> OrderedDict[str, Ordered
             ("scoreboard-flair-defidx.compact.json", scoreboard_flair_compact),
         ]
     )
+
 
 
 def write_json(path: Path, data: dict[str, Any]) -> None:

@@ -1,0 +1,4596 @@
+{
+  "name": "cs2-econ-id-index/revolving-loot-lists",
+  "description": "CS2 revolving loot list IDs mapped to client loot list names.",
+  "snapshot_date": "2026-07-04",
+  "id_space": "revolving_loot_list_id",
+  "source": {
+    "game": "Counter-Strike 2",
+    "snapshot_date": "2026-07-04",
+    "vpk_dir": "game/csgo/pak01_dir.vpk",
+    "schema_entry": "scripts/items/items_game.txt",
+    "localization_entries": [
+      "resource/csgo_english.txt",
+      "resource/csgo_schinese.txt",
+      "resource/csgo_tchinese.txt"
+    ],
+    "steam_inf": {
+      "ClientVersion": "2000860",
+      "ServerVersion": "2000860",
+      "PatchVersion": "1.41.6.7",
+      "ProductName": "cs2",
+      "appID": "730",
+      "ServerAppID": "2347773",
+      "SourceRevision": "10797849",
+      "VersionDate": "Jul 03 2026",
+      "VersionTime": "11:45:52"
+    },
+    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
+  },
+  "count": 470,
+  "id_ranges": [
+    [
+      1,
+      176
+    ],
+    [
+      178,
+      296
+    ],
+    [
+      298,
+      298
+    ],
+    [
+      300,
+      376
+    ],
+    [
+      378,
+      394
+    ],
+    [
+      396,
+      428
+    ],
+    [
+      430,
+      444
+    ],
+    [
+      446,
+      451
+    ],
+    [
+      454,
+      479
+    ]
+  ],
+  "items": {
+    "1": {
+      "loot_list_id": 1,
+      "loot_list": "crate_valve_1",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4001,
+      "container_schema_name": "crate_valve_1",
+      "container_name": {
+        "token": "#CSGO_crate_valve_1",
+        "en": "CS:GO Weapon Case",
+        "zh_hans": "反恐精英武器箱",
+        "zh_hant": "CS:GO 武器箱"
+      }
+    },
+    "2": {
+      "loot_list_id": 2,
+      "loot_list": "crate_esports_2013",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4002,
+      "container_schema_name": "crate_esports_2013",
+      "container_name": {
+        "token": "#CSGO_crate_esports_2013",
+        "en": "eSports 2013 Case",
+        "zh_hans": "电竞 2013 武器箱",
+        "zh_hant": "2013 年電子競技箱"
+      }
+    },
+    "3": {
+      "loot_list_id": 3,
+      "loot_list": "crate_operation_ii",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4003,
+      "container_schema_name": "crate_operation_ii",
+      "container_name": {
+        "token": "#CSGO_crate_operation_ii",
+        "en": "Operation Bravo Case",
+        "zh_hans": "“英勇大行动”武器箱",
+        "zh_hant": "《Bravo 行動》武器箱"
+      }
+    },
+    "4": {
+      "loot_list_id": 4,
+      "loot_list": "crate_valve_2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4004,
+      "container_schema_name": "crate_valve_2",
+      "container_name": {
+        "token": "#CSGO_crate_valve_2",
+        "en": "CS:GO Weapon Case 2",
+        "zh_hans": "反恐精英 2 号武器箱",
+        "zh_hant": "《絕對武力：全球攻勢》武器箱 2"
+      }
+    },
+    "5": {
+      "loot_list_id": 5,
+      "loot_list": "crate_esports_2013_winter",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4005,
+      "container_schema_name": "crate_esports_2013_winter",
+      "container_name": {
+        "token": "#CSGO_crate_esports_2013_winter",
+        "en": "eSports 2013 Winter Case",
+        "zh_hans": "电竞 2013 冬季武器箱",
+        "zh_hant": "2013 冬季電子競技箱"
+      }
+    },
+    "6": {
+      "loot_list_id": 6,
+      "loot_list": "crate_dhw13_promo",
+      "exists_in_client_loot_lists": false,
+      "container_defidx": 4006,
+      "container_schema_name": "crate_dhw13_promo",
+      "container_name": {
+        "token": "#CSGO_crate_dhw13_promo",
+        "en": "DreamHack 2013 Souvenir Package",
+        "zh_hans": "2013年 DreamHack 纪念包",
+        "zh_hant": "DreamHack 2013 紀念包"
+      }
+    },
+    "7": {
+      "loot_list_id": 7,
+      "loot_list": "crate_community_1",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4009,
+      "container_schema_name": "crate_community_1",
+      "container_name": {
+        "token": "#CSGO_crate_community_1",
+        "en": "Winter Offensive Weapon Case",
+        "zh_hans": "冬季攻势武器箱",
+        "zh_hant": "冬季攻勢武器箱"
+      }
+    },
+    "8": {
+      "loot_list_id": 8,
+      "loot_list": "giftpkg_2013_winter",
+      "exists_in_client_loot_lists": false
+    },
+    "9": {
+      "loot_list_id": 9,
+      "loot_list": "crate_sticker_pack01",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4007,
+      "container_schema_name": "crate_sticker_pack01",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack01",
+        "en": "Sticker Capsule",
+        "zh_hans": "1 号印花胶囊",
+        "zh_hant": "貼紙轉蛋"
+      }
+    },
+    "10": {
+      "loot_list_id": 10,
+      "loot_list": "crate_valve_3",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4010,
+      "container_schema_name": "crate_valve_3",
+      "container_name": {
+        "token": "#CSGO_crate_valve_3",
+        "en": "CS:GO Weapon Case 3",
+        "zh_hans": "反恐精英 3 号武器箱",
+        "zh_hant": "《絕對武力：全球攻勢》武器箱 3"
+      }
+    },
+    "11": {
+      "loot_list_id": 11,
+      "loot_list": "crate_community_2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4011,
+      "container_schema_name": "crate_community_2",
+      "container_name": {
+        "token": "#CSGO_crate_community_2",
+        "en": "Operation Phoenix Weapon Case",
+        "zh_hans": "“凤凰大行动”武器箱",
+        "zh_hant": "《鳳凰行動》武器箱"
+      }
+    },
+    "12": {
+      "loot_list_id": 12,
+      "loot_list": "crate_sticker_pack02",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4012,
+      "container_schema_name": "crate_sticker_pack02",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack02",
+        "en": "Sticker Capsule 2",
+        "zh_hans": "2 号印花胶囊",
+        "zh_hant": "貼紙轉蛋 2"
+      }
+    },
+    "13": {
+      "loot_list_id": 13,
+      "loot_list": "crate_ems14_promo",
+      "exists_in_client_loot_lists": false,
+      "container_defidx": 4013,
+      "container_schema_name": "crate_ems14_promo",
+      "container_name": {
+        "token": "#CSGO_crate_ems14_promo",
+        "en": "EMS One 2014 Souvenir Package",
+        "zh_hans": "2014年 EMS One 纪念包",
+        "zh_hant": "EMS One 2014 紀念包"
+      }
+    },
+    "14": {
+      "loot_list_id": 14,
+      "loot_list": "crate_sticker_pack_kat2014_01",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4014,
+      "container_schema_name": "crate_sticker_pack_kat2014_01",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_kat2014_01",
+        "en": "EMS Katowice 2014 Challengers",
+        "zh_hans": "2014年 EMS 卡托维兹锦标赛挑战组",
+        "zh_hant": "EMS Katowice 2014 挑戰者"
+      }
+    },
+    "15": {
+      "loot_list_id": 15,
+      "loot_list": "crate_sticker_pack_kat2014_02",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4015,
+      "container_schema_name": "crate_sticker_pack_kat2014_02",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_kat2014_02",
+        "en": "EMS Katowice 2014 Legends",
+        "zh_hans": "2014年 EMS 卡托维兹锦标赛传奇",
+        "zh_hant": "EMS Katowice 2014 傳奇"
+      }
+    },
+    "16": {
+      "loot_list_id": 16,
+      "loot_list": "crate_sticker_pack_community01",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4016,
+      "container_schema_name": "crate_sticker_pack_community01",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_community01",
+        "en": "Community Sticker Capsule 1",
+        "zh_hans": "1 号社区印花胶囊",
+        "zh_hant": "社群貼紙轉蛋 1"
+      }
+    },
+    "17": {
+      "loot_list_id": 17,
+      "loot_list": "crate_community_3",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4017,
+      "container_schema_name": "crate_community_3",
+      "container_name": {
+        "token": "#CSGO_crate_community_3",
+        "en": "Huntsman Weapon Case",
+        "zh_hans": "猎杀者武器箱",
+        "zh_hant": "獵人武器箱"
+      }
+    },
+    "18": {
+      "loot_list_id": 18,
+      "loot_list": "crate_community_4",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4018,
+      "container_schema_name": "crate_community_4",
+      "container_name": {
+        "token": "#CSGO_crate_community_4",
+        "en": "Operation Breakout Weapon Case",
+        "zh_hans": "“突围大行动”武器箱",
+        "zh_hant": "《突圍行動》武器箱"
+      }
+    },
+    "19": {
+      "loot_list_id": 19,
+      "loot_list": "crate_esports_2014_summer",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4019,
+      "container_schema_name": "crate_esports_2014_summer",
+      "container_name": {
+        "token": "#CSGO_crate_esports_2014_summer",
+        "en": "eSports 2014 Summer Case",
+        "zh_hans": "电竞 2014 夏季武器箱",
+        "zh_hant": "2014 年夏季電子競技箱"
+      }
+    },
+    "20": {
+      "loot_list_id": 20,
+      "loot_list": "crate_sticker_pack_cologne2014_01",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4020,
+      "container_schema_name": "crate_sticker_pack_cologne2014_01",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cologne2014_01",
+        "en": "ESL One Cologne 2014 Legends",
+        "zh_hans": "2014年 ESL One 科隆锦标赛传奇",
+        "zh_hant": "ESL Cologne 2014 傳奇"
+      }
+    },
+    "21": {
+      "loot_list_id": 21,
+      "loot_list": "crate_sticker_pack_cologne2014_02",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4021,
+      "container_schema_name": "crate_sticker_pack_cologne2014_02",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cologne2014_02",
+        "en": "ESL One Cologne 2014 Challengers",
+        "zh_hans": "2014年 ESL One 科隆锦标赛挑战组",
+        "zh_hant": "ESL One Cologne 2014 挑戰者"
+      }
+    },
+    "22": {
+      "loot_list_id": 22,
+      "loot_list": "crate_esl14_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4022,
+      "container_schema_name": "crate_esl14_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_esl14_promo_de_dust2",
+        "en": "ESL One Cologne 2014 Dust II Souvenir Package",
+        "zh_hans": "2014年 ESL One 科隆锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "ESL One Cologne 2014 Dust II 紀念包"
+      }
+    },
+    "23": {
+      "loot_list_id": 23,
+      "loot_list": "crate_esl14_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4023,
+      "container_schema_name": "crate_esl14_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_esl14_promo_de_inferno",
+        "en": "ESL One Cologne 2014 Inferno Souvenir Package",
+        "zh_hans": "2014年 ESL One 科隆锦标赛炼狱小镇纪念包",
+        "zh_hant": "ESL One Cologne 2014 Inferno 紀念包"
+      }
+    },
+    "24": {
+      "loot_list_id": 24,
+      "loot_list": "crate_esl14_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4024,
+      "container_schema_name": "crate_esl14_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_esl14_promo_de_mirage",
+        "en": "ESL One Cologne 2014 Mirage Souvenir Package",
+        "zh_hans": "2014年 ESL One 科隆锦标赛荒漠迷城纪念包",
+        "zh_hant": "ESL One Cologne 2014 Mirage 紀念包"
+      }
+    },
+    "25": {
+      "loot_list_id": 25,
+      "loot_list": "crate_esl14_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4025,
+      "container_schema_name": "crate_esl14_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_esl14_promo_de_nuke",
+        "en": "ESL One Cologne 2014 Nuke Souvenir Package",
+        "zh_hans": "2014年 ESL One 科隆锦标赛核子危机纪念包",
+        "zh_hant": "ESL One Cologne 2014 Nuke 紀念包"
+      }
+    },
+    "26": {
+      "loot_list_id": 26,
+      "loot_list": "crate_esl14_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4026,
+      "container_schema_name": "crate_esl14_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_esl14_promo_de_cache",
+        "en": "ESL One Cologne 2014 Cache Souvenir Package",
+        "zh_hans": "2014年 ESL One 科隆锦标赛死城之谜纪念包",
+        "zh_hant": "ESL One Cologne 2014 Cache 紀念包"
+      }
+    },
+    "27": {
+      "loot_list_id": 27,
+      "loot_list": "crate_esl14_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4027,
+      "container_schema_name": "crate_esl14_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_esl14_promo_de_cbble",
+        "en": "ESL One Cologne 2014 Cobblestone Souvenir Package",
+        "zh_hans": "2014年 ESL One 科隆锦标赛古堡激战纪念包",
+        "zh_hant": "ESL One Cologne 2014 Cobblestone 紀念包"
+      }
+    },
+    "28": {
+      "loot_list_id": 28,
+      "loot_list": "crate_esl14_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4028,
+      "container_schema_name": "crate_esl14_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_esl14_promo_de_overpass",
+        "en": "ESL One Cologne 2014 Overpass Souvenir Package",
+        "zh_hans": "2014年 ESL One 科隆锦标赛死亡游乐园纪念包",
+        "zh_hant": "ESL One Cologne 2014 Overpass 紀念包"
+      }
+    },
+    "29": {
+      "loot_list_id": 29,
+      "loot_list": "crate_community_5",
+      "exists_in_client_loot_lists": true
+    },
+    "30": {
+      "loot_list_id": 30,
+      "loot_list": "crate_sticker_pack_dhw2014_01",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4030,
+      "container_schema_name": "crate_sticker_pack_dhw2014_01",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_dhw2014_01",
+        "en": "DreamHack 2014 Legends (Holo/Foil)",
+        "zh_hans": "2014年 DreamHack 锦标赛传奇（全息/闪亮）",
+        "zh_hant": "DreamHack 2014 傳奇（彩光/閃亮）"
+      }
+    },
+    "31": {
+      "loot_list_id": 31,
+      "loot_list": "crate_dhw14_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4031,
+      "container_schema_name": "crate_dhw14_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_dhw14_promo_de_dust2",
+        "en": "DreamHack 2014 Dust II Souvenir Package",
+        "zh_hans": "2014年 DreamHack 锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "DreamHack 2014 Dust II 紀念包"
+      }
+    },
+    "32": {
+      "loot_list_id": 32,
+      "loot_list": "crate_dhw14_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4032,
+      "container_schema_name": "crate_dhw14_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_dhw14_promo_de_inferno",
+        "en": "DreamHack 2014 Inferno Souvenir Package",
+        "zh_hans": "2014年 DreamHack 锦标赛炼狱小镇纪念包",
+        "zh_hant": "DreamHack 2014 Inferno 紀念包"
+      }
+    },
+    "33": {
+      "loot_list_id": 33,
+      "loot_list": "crate_dhw14_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4033,
+      "container_schema_name": "crate_dhw14_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_dhw14_promo_de_mirage",
+        "en": "DreamHack 2014 Mirage Souvenir Package",
+        "zh_hans": "2014年 DreamHack 锦标赛荒漠迷城纪念包",
+        "zh_hant": "DreamHack 2014 Mirage 紀念包"
+      }
+    },
+    "34": {
+      "loot_list_id": 34,
+      "loot_list": "crate_dhw14_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4034,
+      "container_schema_name": "crate_dhw14_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_dhw14_promo_de_nuke",
+        "en": "DreamHack 2014 Nuke Souvenir Package",
+        "zh_hans": "2014年 DreamHack 锦标赛核子危机纪念包",
+        "zh_hant": "DreamHack 2014 Nuke 紀念包"
+      }
+    },
+    "35": {
+      "loot_list_id": 35,
+      "loot_list": "crate_dhw14_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4035,
+      "container_schema_name": "crate_dhw14_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_dhw14_promo_de_cache",
+        "en": "DreamHack 2014 Cache Souvenir Package",
+        "zh_hans": "2014年 DreamHack 锦标赛死城之迷纪念包",
+        "zh_hant": "DreamHack 2014 Cache 紀念包"
+      }
+    },
+    "36": {
+      "loot_list_id": 36,
+      "loot_list": "crate_dhw14_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4036,
+      "container_schema_name": "crate_dhw14_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_dhw14_promo_de_cbble",
+        "en": "DreamHack 2014 Cobblestone Souvenir Package",
+        "zh_hans": "2014年 DreamHack 锦标赛古堡激战纪念包",
+        "zh_hant": "DreamHack 2014 Cobblestone 紀念包"
+      }
+    },
+    "37": {
+      "loot_list_id": 37,
+      "loot_list": "crate_dhw14_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4037,
+      "container_schema_name": "crate_dhw14_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_dhw14_promo_de_overpass",
+        "en": "DreamHack 2014 Overpass Souvenir Package",
+        "zh_hans": "2014年 DreamHack 锦标赛死亡游乐园纪念包",
+        "zh_hant": "DreamHack 2014 Overpass 紀念包"
+      }
+    },
+    "38": {
+      "loot_list_id": 38,
+      "loot_list": "crate_community_6",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4061,
+      "container_schema_name": "crate_community_6",
+      "container_name": {
+        "token": "#CSGO_crate_community_6",
+        "en": "Chroma Case",
+        "zh_hans": "幻彩武器箱",
+        "zh_hant": "炫彩武器箱"
+      }
+    },
+    "39": {
+      "loot_list_id": 39,
+      "loot_list": "crate_eslkatowice2015_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4079,
+      "container_schema_name": "crate_eslkatowice2015_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_eslkatowice2015_promo_de_dust2",
+        "en": "ESL One Katowice 2015 Dust II Souvenir Package",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "ESL One Katowice 2015 Dust II 紀念包"
+      }
+    },
+    "40": {
+      "loot_list_id": 40,
+      "loot_list": "crate_eslkatowice2015_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4080,
+      "container_schema_name": "crate_eslkatowice2015_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_eslkatowice2015_promo_de_inferno",
+        "en": "ESL One Katowice 2015 Inferno Souvenir Package",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛炼狱小镇纪念包",
+        "zh_hant": "ESL One Katowice 2015 Inferno 紀念包"
+      }
+    },
+    "41": {
+      "loot_list_id": 41,
+      "loot_list": "crate_eslkatowice2015_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4081,
+      "container_schema_name": "crate_eslkatowice2015_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_eslkatowice2015_promo_de_mirage",
+        "en": "ESL One Katowice 2015 Mirage Souvenir Package",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛荒漠迷城纪念包",
+        "zh_hant": "ESL One Katowice 2015 Mirage 紀念包"
+      }
+    },
+    "42": {
+      "loot_list_id": 42,
+      "loot_list": "crate_eslkatowice2015_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4082,
+      "container_schema_name": "crate_eslkatowice2015_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_eslkatowice2015_promo_de_nuke",
+        "en": "ESL One Katowice 2015 Nuke Souvenir Package",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛核子危机纪念包",
+        "zh_hant": "ESL One Katowice 2015 Nuke 紀念包"
+      }
+    },
+    "43": {
+      "loot_list_id": 43,
+      "loot_list": "crate_eslkatowice2015_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4083,
+      "container_schema_name": "crate_eslkatowice2015_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_eslkatowice2015_promo_de_cache",
+        "en": "ESL One Katowice 2015 Cache Souvenir Package",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛死城之谜纪念包",
+        "zh_hant": "ESL One Katowice 2015 Cache 紀念包"
+      }
+    },
+    "44": {
+      "loot_list_id": 44,
+      "loot_list": "crate_eslkatowice2015_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4084,
+      "container_schema_name": "crate_eslkatowice2015_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_eslkatowice2015_promo_de_cbble",
+        "en": "ESL One Katowice 2015 Cobblestone Souvenir Package",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛古堡激战纪念包",
+        "zh_hant": "ESL One Katowice 2015 Cobblestone 紀念包"
+      }
+    },
+    "45": {
+      "loot_list_id": 45,
+      "loot_list": "crate_eslkatowice2015_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4085,
+      "container_schema_name": "crate_eslkatowice2015_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_eslkatowice2015_promo_de_overpass",
+        "en": "ESL One Katowice 2015 Overpass Souvenir Package",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛死亡游乐园纪念包",
+        "zh_hant": "ESL One Katowice 2015 Overpass 紀念包"
+      }
+    },
+    "46": {
+      "loot_list_id": 46,
+      "loot_list": "crate_sticker_pack_eslkatowice2015_01",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4086,
+      "container_schema_name": "crate_sticker_pack_eslkatowice2015_01",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_eslkatowice2015_01",
+        "en": "ESL One Katowice 2015 Legends (Holo/Foil)",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛传奇（全息/闪亮）",
+        "zh_hant": "ESL One Katowice 2015 傳奇（彩光/閃亮）"
+      }
+    },
+    "47": {
+      "loot_list_id": 47,
+      "loot_list": "crate_sticker_pack_eslkatowice2015_02",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4087,
+      "container_schema_name": "crate_sticker_pack_eslkatowice2015_02",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_eslkatowice2015_02",
+        "en": "ESL One Katowice 2015 Challengers (Holo/Foil)",
+        "zh_hans": "2015年 ESL One 卡托维兹锦标赛挑战组（全息/闪亮）",
+        "zh_hant": "ESL One Katowice 2015 挑戰者（彩光/閃亮）"
+      }
+    },
+    "48": {
+      "loot_list_id": 48,
+      "loot_list": "crate_community_7",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4089,
+      "container_schema_name": "crate_community_7",
+      "container_name": {
+        "token": "#CSGO_crate_community_7",
+        "en": "Chroma 2 Case",
+        "zh_hans": "幻彩 2 号武器箱",
+        "zh_hant": "炫彩武器箱 2"
+      }
+    },
+    "49": {
+      "loot_list_id": 49,
+      "loot_list": "crate_sticker_pack_enfu_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "50": {
+      "loot_list_id": 50,
+      "loot_list": "crate_community_8",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4091,
+      "container_schema_name": "crate_community_8",
+      "container_name": {
+        "token": "#CSGO_crate_community_8",
+        "en": "Falchion Case",
+        "zh_hans": "弯曲猎手武器箱",
+        "zh_hant": "大彎刀武器箱"
+      }
+    },
+    "51": {
+      "loot_list_id": 51,
+      "loot_list": "crate_sticker_pack_eslcologne2015_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4109,
+      "container_schema_name": "crate_sticker_pack_eslcologne2015_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_eslcologne2015_legends",
+        "en": "ESL One Cologne 2015 Legends (Foil)",
+        "zh_hans": "2015年 ESL One 科隆锦标赛传奇（闪亮）",
+        "zh_hant": "ESL One Cologne 2015 傳奇（閃亮）"
+      }
+    },
+    "52": {
+      "loot_list_id": 52,
+      "loot_list": "crate_sticker_pack_eslcologne2015_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4110,
+      "container_schema_name": "crate_sticker_pack_eslcologne2015_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_eslcologne2015_challengers",
+        "en": "ESL One Cologne 2015 Challengers (Foil)",
+        "zh_hans": "2015年 ESL One 科隆锦标赛挑战组（闪亮）",
+        "zh_hant": "ESL One Cologne 2015 挑戰者（閃亮）"
+      }
+    },
+    "53": {
+      "loot_list_id": 53,
+      "loot_list": "crate_signature_pack_eslcologne2015_group_1_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "54": {
+      "loot_list_id": 54,
+      "loot_list": "crate_signature_pack_eslcologne2015_group_2_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "55": {
+      "loot_list_id": 55,
+      "loot_list": "crate_signature_pack_eslcologne2015_group_3_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "56": {
+      "loot_list_id": 56,
+      "loot_list": "crate_signature_pack_eslcologne2015_group_4_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "57": {
+      "loot_list_id": 57,
+      "loot_list": "eslcologne2015_signatures_fnatic",
+      "exists_in_client_loot_lists": true
+    },
+    "58": {
+      "loot_list_id": 58,
+      "loot_list": "eslcologne2015_signatures_luminositygaming",
+      "exists_in_client_loot_lists": true
+    },
+    "59": {
+      "loot_list_id": 59,
+      "loot_list": "eslcologne2015_signatures_navi",
+      "exists_in_client_loot_lists": true
+    },
+    "60": {
+      "loot_list_id": 60,
+      "loot_list": "eslcologne2015_signatures_ninjasinpyjamas",
+      "exists_in_client_loot_lists": true
+    },
+    "61": {
+      "loot_list_id": 61,
+      "loot_list": "eslcologne2015_signatures_envyus",
+      "exists_in_client_loot_lists": true
+    },
+    "62": {
+      "loot_list_id": 62,
+      "loot_list": "eslcologne2015_signatures_titan",
+      "exists_in_client_loot_lists": true
+    },
+    "63": {
+      "loot_list_id": 63,
+      "loot_list": "eslcologne2015_signatures_solomid",
+      "exists_in_client_loot_lists": true
+    },
+    "64": {
+      "loot_list_id": 64,
+      "loot_list": "eslcologne2015_signatures_virtuspro",
+      "exists_in_client_loot_lists": true
+    },
+    "65": {
+      "loot_list_id": 65,
+      "loot_list": "eslcologne2015_signatures_mousesports",
+      "exists_in_client_loot_lists": true
+    },
+    "66": {
+      "loot_list_id": 66,
+      "loot_list": "eslcologne2015_signatures_renegades",
+      "exists_in_client_loot_lists": true
+    },
+    "67": {
+      "loot_list_id": 67,
+      "loot_list": "eslcologne2015_signatures_teamimmunity",
+      "exists_in_client_loot_lists": true
+    },
+    "68": {
+      "loot_list_id": 68,
+      "loot_list": "eslcologne2015_signatures_ebettle",
+      "exists_in_client_loot_lists": true
+    },
+    "69": {
+      "loot_list_id": 69,
+      "loot_list": "eslcologne2015_signatures_kinguin",
+      "exists_in_client_loot_lists": true
+    },
+    "70": {
+      "loot_list_id": 70,
+      "loot_list": "eslcologne2015_signatures_flipside",
+      "exists_in_client_loot_lists": true
+    },
+    "71": {
+      "loot_list_id": 71,
+      "loot_list": "eslcologne2015_signatures_clg",
+      "exists_in_client_loot_lists": true
+    },
+    "72": {
+      "loot_list_id": 72,
+      "loot_list": "eslcologne2015_signatures_cloud9",
+      "exists_in_client_loot_lists": true
+    },
+    "73": {
+      "loot_list_id": 73,
+      "loot_list": "crate_eslcologne2015_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4131,
+      "container_schema_name": "crate_eslcologne2015_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_eslcologne2015_promo_de_dust2",
+        "en": "ESL One Cologne 2015 Dust II Souvenir Package",
+        "zh_hans": "2015年 ESL One 科隆锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "ESL One Cologne 2015 Dust II 紀念包"
+      }
+    },
+    "74": {
+      "loot_list_id": 74,
+      "loot_list": "crate_eslcologne2015_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4132,
+      "container_schema_name": "crate_eslcologne2015_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_eslcologne2015_promo_de_mirage",
+        "en": "ESL One Cologne 2015 Mirage Souvenir Package",
+        "zh_hans": "2015年 ESL One 科隆锦标赛荒漠迷城纪念包",
+        "zh_hant": "ESL One Cologne 2015 Mirage 紀念包"
+      }
+    },
+    "75": {
+      "loot_list_id": 75,
+      "loot_list": "crate_eslcologne2015_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4133,
+      "container_schema_name": "crate_eslcologne2015_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_eslcologne2015_promo_de_inferno",
+        "en": "ESL One Cologne 2015 Inferno Souvenir Package",
+        "zh_hans": "2015年 ESL One 科隆锦标赛炼狱小镇纪念包",
+        "zh_hant": "ESL One Cologne 2015 Inferno 紀念包"
+      }
+    },
+    "76": {
+      "loot_list_id": 76,
+      "loot_list": "crate_eslcologne2015_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4134,
+      "container_schema_name": "crate_eslcologne2015_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_eslcologne2015_promo_de_cbble",
+        "en": "ESL One Cologne 2015 Cobblestone Souvenir Package",
+        "zh_hans": "2015年 ESL One 科隆锦标赛古堡激战纪念包",
+        "zh_hant": "ESL One Cologne 2015 Cobblestone 紀念包"
+      }
+    },
+    "77": {
+      "loot_list_id": 77,
+      "loot_list": "crate_eslcologne2015_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4135,
+      "container_schema_name": "crate_eslcologne2015_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_eslcologne2015_promo_de_overpass",
+        "en": "ESL One Cologne 2015 Overpass Souvenir Package",
+        "zh_hans": "2015年 ESL One 科隆锦标赛死亡游乐园纪念包",
+        "zh_hant": "ESL One Cologne 2015 Overpass 紀念包"
+      }
+    },
+    "78": {
+      "loot_list_id": 78,
+      "loot_list": "crate_eslcologne2015_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4136,
+      "container_schema_name": "crate_eslcologne2015_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_eslcologne2015_promo_de_cache",
+        "en": "ESL One Cologne 2015 Cache Souvenir Package",
+        "zh_hans": "2015年 ESL One 科隆锦标赛死城之谜纪念包",
+        "zh_hant": "ESL One Cologne 2015 Cache 紀念包"
+      }
+    },
+    "79": {
+      "loot_list_id": 79,
+      "loot_list": "crate_eslcologne2015_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4137,
+      "container_schema_name": "crate_eslcologne2015_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_eslcologne2015_promo_de_train",
+        "en": "ESL One Cologne 2015 Train Souvenir Package",
+        "zh_hans": "2015年 ESL One 科隆锦标赛列车停放站纪念包",
+        "zh_hant": "ESL One Cologne 2015 Train 紀念包"
+      }
+    },
+    "80": {
+      "loot_list_id": 80,
+      "loot_list": "crate_community_9",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4138,
+      "container_schema_name": "crate_community_9",
+      "container_name": {
+        "token": "#CSGO_crate_community_9",
+        "en": "Shadow Case",
+        "zh_hans": "暗影武器箱",
+        "zh_hant": "暗影武器箱"
+      }
+    },
+    "81": {
+      "loot_list_id": 81,
+      "loot_list": "crate_sticker_pack_cluj2015_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4156,
+      "container_schema_name": "crate_sticker_pack_cluj2015_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cluj2015_legends",
+        "en": "DreamHack Cluj-Napoca 2015 Legends (Foil)",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛传奇（闪亮）",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 傳奇（閃亮）"
+      }
+    },
+    "82": {
+      "loot_list_id": 82,
+      "loot_list": "crate_sticker_pack_cluj2015_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4157,
+      "container_schema_name": "crate_sticker_pack_cluj2015_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cluj2015_challengers",
+        "en": "DreamHack Cluj-Napoca 2015 Challengers (Foil)",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛挑战组（闪亮）",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 挑戰者（閃亮）"
+      }
+    },
+    "83": {
+      "loot_list_id": 83,
+      "loot_list": "crate_signature_pack_cluj2015_group_1_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "84": {
+      "loot_list_id": 84,
+      "loot_list": "crate_signature_pack_cluj2015_group_2_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "85": {
+      "loot_list_id": 85,
+      "loot_list": "cluj2015_signatures_nip",
+      "exists_in_client_loot_lists": true
+    },
+    "86": {
+      "loot_list_id": 86,
+      "loot_list": "cluj2015_signatures_dig",
+      "exists_in_client_loot_lists": true
+    },
+    "87": {
+      "loot_list_id": 87,
+      "loot_list": "cluj2015_signatures_clg",
+      "exists_in_client_loot_lists": true
+    },
+    "88": {
+      "loot_list_id": 88,
+      "loot_list": "cluj2015_signatures_vex",
+      "exists_in_client_loot_lists": true
+    },
+    "89": {
+      "loot_list_id": 89,
+      "loot_list": "cluj2015_signatures_flip",
+      "exists_in_client_loot_lists": true
+    },
+    "90": {
+      "loot_list_id": 90,
+      "loot_list": "cluj2015_signatures_liq",
+      "exists_in_client_loot_lists": true
+    },
+    "91": {
+      "loot_list_id": 91,
+      "loot_list": "cluj2015_signatures_mss",
+      "exists_in_client_loot_lists": true
+    },
+    "92": {
+      "loot_list_id": 92,
+      "loot_list": "cluj2015_signatures_navi",
+      "exists_in_client_loot_lists": true
+    },
+    "93": {
+      "loot_list_id": 93,
+      "loot_list": "cluj2015_signatures_vp",
+      "exists_in_client_loot_lists": true
+    },
+    "94": {
+      "loot_list_id": 94,
+      "loot_list": "cluj2015_signatures_c9",
+      "exists_in_client_loot_lists": true
+    },
+    "95": {
+      "loot_list_id": 95,
+      "loot_list": "cluj2015_signatures_g2",
+      "exists_in_client_loot_lists": true
+    },
+    "96": {
+      "loot_list_id": 96,
+      "loot_list": "cluj2015_signatures_tit",
+      "exists_in_client_loot_lists": true
+    },
+    "97": {
+      "loot_list_id": 97,
+      "loot_list": "cluj2015_signatures_tsolo",
+      "exists_in_client_loot_lists": true
+    },
+    "98": {
+      "loot_list_id": 98,
+      "loot_list": "cluj2015_signatures_nv",
+      "exists_in_client_loot_lists": true
+    },
+    "99": {
+      "loot_list_id": 99,
+      "loot_list": "cluj2015_signatures_fntc",
+      "exists_in_client_loot_lists": true
+    },
+    "100": {
+      "loot_list_id": 100,
+      "loot_list": "cluj2015_signatures_lumi",
+      "exists_in_client_loot_lists": true
+    },
+    "101": {
+      "loot_list_id": 101,
+      "loot_list": "crate_cluj2015_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4176,
+      "container_schema_name": "crate_cluj2015_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_cluj2015_promo_de_dust2",
+        "en": "DreamHack Cluj-Napoca 2015 Dust II Souvenir Package",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 Dust II 紀念包"
+      }
+    },
+    "102": {
+      "loot_list_id": 102,
+      "loot_list": "crate_cluj2015_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4177,
+      "container_schema_name": "crate_cluj2015_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_cluj2015_promo_de_mirage",
+        "en": "DreamHack Cluj-Napoca 2015 Mirage Souvenir Package",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛荒漠迷城纪念包",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 Mirage 紀念包"
+      }
+    },
+    "103": {
+      "loot_list_id": 103,
+      "loot_list": "crate_cluj2015_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4178,
+      "container_schema_name": "crate_cluj2015_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_cluj2015_promo_de_inferno",
+        "en": "DreamHack Cluj-Napoca 2015 Inferno Souvenir Package",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛炼狱小镇纪念包",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 Inferno 紀念包"
+      }
+    },
+    "104": {
+      "loot_list_id": 104,
+      "loot_list": "crate_cluj2015_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4179,
+      "container_schema_name": "crate_cluj2015_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_cluj2015_promo_de_cbble",
+        "en": "DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛古堡激战纪念包",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 Cobblestone 紀念包"
+      }
+    },
+    "105": {
+      "loot_list_id": 105,
+      "loot_list": "crate_cluj2015_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4180,
+      "container_schema_name": "crate_cluj2015_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_cluj2015_promo_de_overpass",
+        "en": "DreamHack Cluj-Napoca 2015 Overpass Souvenir Package",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛死亡游乐园纪念包",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 Overpass 紀念包"
+      }
+    },
+    "106": {
+      "loot_list_id": 106,
+      "loot_list": "crate_cluj2015_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4181,
+      "container_schema_name": "crate_cluj2015_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_cluj2015_promo_de_cache",
+        "en": "DreamHack Cluj-Napoca 2015 Cache Souvenir Package",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛死城之谜纪念包",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 Cache 紀念包"
+      }
+    },
+    "107": {
+      "loot_list_id": 107,
+      "loot_list": "crate_cluj2015_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4182,
+      "container_schema_name": "crate_cluj2015_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_cluj2015_promo_de_train",
+        "en": "DreamHack Cluj-Napoca 2015 Train Souvenir Package",
+        "zh_hans": "2015年 DreamHack 克卢日-纳波卡锦标赛列车停放站纪念包",
+        "zh_hant": "DreamHack Cluj-Napoca 2015 Train 紀念包"
+      }
+    },
+    "108": {
+      "loot_list_id": 108,
+      "loot_list": "crate_sticker_pack_pinups_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "109": {
+      "loot_list_id": 109,
+      "loot_list": "crate_sticker_pack_slid3_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "110": {
+      "loot_list_id": 110,
+      "loot_list": "crate_sticker_pack_team_roles_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "111": {
+      "loot_list_id": 111,
+      "loot_list": "crate_community_10",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4186,
+      "container_schema_name": "crate_community_10",
+      "container_name": {
+        "token": "#CSGO_crate_community_10",
+        "en": "Revolver Case",
+        "zh_hans": "左轮武器箱",
+        "zh_hant": "左輪武器箱"
+      }
+    },
+    "112": {
+      "loot_list_id": 112,
+      "loot_list": "crate_community_11",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4187,
+      "container_schema_name": "crate_community_11",
+      "container_name": {
+        "token": "#CSGO_crate_community_11",
+        "en": "Operation Wildfire Case",
+        "zh_hans": "“野火大行动”武器箱",
+        "zh_hant": "《野火行動》武器箱"
+      }
+    },
+    "113": {
+      "loot_list_id": 113,
+      "loot_list": "crate_sticker_pack_columbus2016_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4205,
+      "container_schema_name": "crate_sticker_pack_columbus2016_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_columbus2016_legends",
+        "en": "MLG Columbus 2016 Legends (Holo/Foil)",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛传奇（全息/闪亮）",
+        "zh_hant": "MLG Columbus 2016 傳奇（彩光/閃亮）"
+      }
+    },
+    "114": {
+      "loot_list_id": 114,
+      "loot_list": "crate_sticker_pack_columbus2016_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4206,
+      "container_schema_name": "crate_sticker_pack_columbus2016_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_columbus2016_challengers",
+        "en": "MLG Columbus 2016 Challengers (Holo/Foil)",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛挑战组（全息/闪亮）",
+        "zh_hant": "MLG Columbus 2016 挑戰者（彩光/閃亮）"
+      }
+    },
+    "115": {
+      "loot_list_id": 115,
+      "loot_list": "crate_signature_pack_columbus2016_group_1_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "116": {
+      "loot_list_id": 116,
+      "loot_list": "crate_signature_pack_columbus2016_group_2_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "117": {
+      "loot_list_id": 117,
+      "loot_list": "columbus2016_signatures_nip",
+      "exists_in_client_loot_lists": true
+    },
+    "118": {
+      "loot_list_id": 118,
+      "loot_list": "columbus2016_signatures_splc",
+      "exists_in_client_loot_lists": true
+    },
+    "119": {
+      "loot_list_id": 119,
+      "loot_list": "columbus2016_signatures_clg",
+      "exists_in_client_loot_lists": true
+    },
+    "120": {
+      "loot_list_id": 120,
+      "loot_list": "columbus2016_signatures_gamb",
+      "exists_in_client_loot_lists": true
+    },
+    "121": {
+      "loot_list_id": 121,
+      "loot_list": "columbus2016_signatures_flip",
+      "exists_in_client_loot_lists": true
+    },
+    "122": {
+      "loot_list_id": 122,
+      "loot_list": "columbus2016_signatures_liq",
+      "exists_in_client_loot_lists": true
+    },
+    "123": {
+      "loot_list_id": 123,
+      "loot_list": "columbus2016_signatures_mss",
+      "exists_in_client_loot_lists": true
+    },
+    "124": {
+      "loot_list_id": 124,
+      "loot_list": "columbus2016_signatures_navi",
+      "exists_in_client_loot_lists": true
+    },
+    "125": {
+      "loot_list_id": 125,
+      "loot_list": "columbus2016_signatures_vp",
+      "exists_in_client_loot_lists": true
+    },
+    "126": {
+      "loot_list_id": 126,
+      "loot_list": "columbus2016_signatures_c9",
+      "exists_in_client_loot_lists": true
+    },
+    "127": {
+      "loot_list_id": 127,
+      "loot_list": "columbus2016_signatures_g2",
+      "exists_in_client_loot_lists": true
+    },
+    "128": {
+      "loot_list_id": 128,
+      "loot_list": "columbus2016_signatures_faze",
+      "exists_in_client_loot_lists": true
+    },
+    "129": {
+      "loot_list_id": 129,
+      "loot_list": "columbus2016_signatures_astr",
+      "exists_in_client_loot_lists": true
+    },
+    "130": {
+      "loot_list_id": 130,
+      "loot_list": "columbus2016_signatures_nv",
+      "exists_in_client_loot_lists": true
+    },
+    "131": {
+      "loot_list_id": 131,
+      "loot_list": "columbus2016_signatures_fntc",
+      "exists_in_client_loot_lists": true
+    },
+    "132": {
+      "loot_list_id": 132,
+      "loot_list": "columbus2016_signatures_lumi",
+      "exists_in_client_loot_lists": true
+    },
+    "133": {
+      "loot_list_id": 133,
+      "loot_list": "crate_columbus2016_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4225,
+      "container_schema_name": "crate_columbus2016_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_columbus2016_promo_de_dust2",
+        "en": "MLG Columbus 2016 Dust II Souvenir Package",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "MLG Columbus 2016 Dust II 紀念包"
+      }
+    },
+    "134": {
+      "loot_list_id": 134,
+      "loot_list": "crate_columbus2016_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4226,
+      "container_schema_name": "crate_columbus2016_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_columbus2016_promo_de_mirage",
+        "en": "MLG Columbus 2016 Mirage Souvenir Package",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛荒漠迷城纪念包",
+        "zh_hant": "MLG Columbus 2016 Mirage 紀念包"
+      }
+    },
+    "135": {
+      "loot_list_id": 135,
+      "loot_list": "crate_columbus2016_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4227,
+      "container_schema_name": "crate_columbus2016_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_columbus2016_promo_de_inferno",
+        "en": "MLG Columbus 2016 Inferno Souvenir Package",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛炼狱小镇纪念包",
+        "zh_hant": "MLG Columbus 2016 Inferno 紀念包"
+      }
+    },
+    "136": {
+      "loot_list_id": 136,
+      "loot_list": "crate_columbus2016_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4228,
+      "container_schema_name": "crate_columbus2016_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_columbus2016_promo_de_cbble",
+        "en": "MLG Columbus 2016 Cobblestone Souvenir Package",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛古堡激战纪念包",
+        "zh_hant": "MLG Columbus 2016 Cobblestone 紀念包"
+      }
+    },
+    "137": {
+      "loot_list_id": 137,
+      "loot_list": "crate_columbus2016_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4229,
+      "container_schema_name": "crate_columbus2016_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_columbus2016_promo_de_overpass",
+        "en": "MLG Columbus 2016 Overpass Souvenir Package",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛死亡游乐园纪念包",
+        "zh_hant": "MLG Columbus 2016 Overpass 紀念包"
+      }
+    },
+    "138": {
+      "loot_list_id": 138,
+      "loot_list": "crate_columbus2016_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4230,
+      "container_schema_name": "crate_columbus2016_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_columbus2016_promo_de_cache",
+        "en": "MLG Columbus 2016 Cache Souvenir Package",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛死城之谜纪念包",
+        "zh_hant": "MLG Columbus 2016 Cache 紀念包"
+      }
+    },
+    "139": {
+      "loot_list_id": 139,
+      "loot_list": "crate_columbus2016_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4231,
+      "container_schema_name": "crate_columbus2016_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_columbus2016_promo_de_train",
+        "en": "MLG Columbus 2016 Train Souvenir Package",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛列车停放站纪念包",
+        "zh_hant": "MLG Columbus 2016 Train 紀念包"
+      }
+    },
+    "140": {
+      "loot_list_id": 140,
+      "loot_list": "crate_columbus2016_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4232,
+      "container_schema_name": "crate_columbus2016_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_columbus2016_promo_de_nuke",
+        "en": "MLG Columbus 2016 Nuke Souvenir Package",
+        "zh_hans": "2016年 MLG 哥伦布锦标赛核子危机纪念包",
+        "zh_hant": "MLG Columbus 2016 Nuke 紀念包"
+      }
+    },
+    "141": {
+      "loot_list_id": 141,
+      "loot_list": "crate_community_12",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4233,
+      "container_schema_name": "crate_community_12",
+      "container_name": {
+        "token": "#CSGO_crate_community_12",
+        "en": "Chroma 3 Case",
+        "zh_hans": "幻彩 3 号武器箱",
+        "zh_hant": "炫彩武器箱 3"
+      }
+    },
+    "142": {
+      "loot_list_id": 142,
+      "loot_list": "crate_sprays_community_1_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "143": {
+      "loot_list_id": 143,
+      "loot_list": "crate_pins_series_1",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4235,
+      "container_schema_name": "crate_pins_series_1",
+      "container_name": {
+        "token": "#CSGO_crate_pins_series_1",
+        "en": "Collectible Pins Capsule Series 1",
+        "zh_hans": "系列 1 收藏胸章胶囊",
+        "zh_hant": "徽章收藏轉蛋系列 1"
+      }
+    },
+    "144": {
+      "loot_list_id": 144,
+      "loot_list": "crate_community_13",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4236,
+      "container_schema_name": "crate_community_13",
+      "container_name": {
+        "token": "#CSGO_crate_community_13",
+        "en": "Gamma Case",
+        "zh_hans": "伽玛武器箱",
+        "zh_hant": "伽傌武器箱"
+      }
+    },
+    "145": {
+      "loot_list_id": 145,
+      "loot_list": "crate_sticker_pack_cologne2016_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4254,
+      "container_schema_name": "crate_sticker_pack_cologne2016_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cologne2016_legends",
+        "en": "Cologne 2016 Legends (Holo/Foil)",
+        "zh_hans": "2016年科隆锦标赛传奇（全息/闪亮）",
+        "zh_hant": "Cologne 2016 傳奇（彩光／閃亮）"
+      }
+    },
+    "146": {
+      "loot_list_id": 146,
+      "loot_list": "crate_sticker_pack_cologne2016_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4255,
+      "container_schema_name": "crate_sticker_pack_cologne2016_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cologne2016_challengers",
+        "en": "Cologne 2016 Challengers (Holo/Foil)",
+        "zh_hans": "2016年科隆锦标赛挑战组（全息/闪亮）",
+        "zh_hant": "Cologne 2016 挑戰者（彩光／閃亮）"
+      }
+    },
+    "147": {
+      "loot_list_id": 147,
+      "loot_list": "crate_signature_pack_cologne2016_group_1_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "148": {
+      "loot_list_id": 148,
+      "loot_list": "crate_signature_pack_cologne2016_group_2_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "149": {
+      "loot_list_id": 149,
+      "loot_list": "cologne2016_signatures_nip",
+      "exists_in_client_loot_lists": true
+    },
+    "150": {
+      "loot_list_id": 150,
+      "loot_list": "cologne2016_signatures_optc",
+      "exists_in_client_loot_lists": true
+    },
+    "151": {
+      "loot_list_id": 151,
+      "loot_list": "cologne2016_signatures_clg",
+      "exists_in_client_loot_lists": true
+    },
+    "152": {
+      "loot_list_id": 152,
+      "loot_list": "cologne2016_signatures_gamb",
+      "exists_in_client_loot_lists": true
+    },
+    "153": {
+      "loot_list_id": 153,
+      "loot_list": "cologne2016_signatures_flip",
+      "exists_in_client_loot_lists": true
+    },
+    "154": {
+      "loot_list_id": 154,
+      "loot_list": "cologne2016_signatures_liq",
+      "exists_in_client_loot_lists": true
+    },
+    "155": {
+      "loot_list_id": 155,
+      "loot_list": "cologne2016_signatures_mss",
+      "exists_in_client_loot_lists": true
+    },
+    "156": {
+      "loot_list_id": 156,
+      "loot_list": "cologne2016_signatures_navi",
+      "exists_in_client_loot_lists": true
+    },
+    "157": {
+      "loot_list_id": 157,
+      "loot_list": "cologne2016_signatures_vp",
+      "exists_in_client_loot_lists": true
+    },
+    "158": {
+      "loot_list_id": 158,
+      "loot_list": "cologne2016_signatures_sk",
+      "exists_in_client_loot_lists": true
+    },
+    "159": {
+      "loot_list_id": 159,
+      "loot_list": "cologne2016_signatures_g2",
+      "exists_in_client_loot_lists": true
+    },
+    "160": {
+      "loot_list_id": 160,
+      "loot_list": "cologne2016_signatures_faze",
+      "exists_in_client_loot_lists": true
+    },
+    "161": {
+      "loot_list_id": 161,
+      "loot_list": "cologne2016_signatures_astr",
+      "exists_in_client_loot_lists": true
+    },
+    "162": {
+      "loot_list_id": 162,
+      "loot_list": "cologne2016_signatures_nv",
+      "exists_in_client_loot_lists": true
+    },
+    "163": {
+      "loot_list_id": 163,
+      "loot_list": "cologne2016_signatures_fntc",
+      "exists_in_client_loot_lists": true
+    },
+    "164": {
+      "loot_list_id": 164,
+      "loot_list": "cologne2016_signatures_dig",
+      "exists_in_client_loot_lists": true
+    },
+    "165": {
+      "loot_list_id": 165,
+      "loot_list": "crate_cologne2016_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4274,
+      "container_schema_name": "crate_cologne2016_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_cologne2016_promo_de_dust2",
+        "en": "Cologne 2016 Dust II Souvenir Package",
+        "zh_hans": "2016年科隆锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Cologne 2016 Dust II 紀念包"
+      }
+    },
+    "166": {
+      "loot_list_id": 166,
+      "loot_list": "crate_cologne2016_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4275,
+      "container_schema_name": "crate_cologne2016_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_cologne2016_promo_de_mirage",
+        "en": "Cologne 2016 Mirage Souvenir Package",
+        "zh_hans": "2016年科隆锦标赛荒漠迷城纪念包",
+        "zh_hant": "Cologne 2016 Mirage 紀念包"
+      }
+    },
+    "167": {
+      "loot_list_id": 167,
+      "loot_list": "crate_cologne2016_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4276,
+      "container_schema_name": "crate_cologne2016_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_cologne2016_promo_de_cbble",
+        "en": "Cologne 2016 Cobblestone Souvenir Package",
+        "zh_hans": "2016年科隆锦标赛古堡激战纪念包",
+        "zh_hant": "Cologne 2016 Cobblestone 紀念包"
+      }
+    },
+    "168": {
+      "loot_list_id": 168,
+      "loot_list": "crate_cologne2016_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4277,
+      "container_schema_name": "crate_cologne2016_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_cologne2016_promo_de_overpass",
+        "en": "Cologne 2016 Overpass Souvenir Package",
+        "zh_hans": "2016年科隆锦标赛死亡游乐园纪念包",
+        "zh_hant": "Cologne 2016 Overpass 紀念包"
+      }
+    },
+    "169": {
+      "loot_list_id": 169,
+      "loot_list": "crate_cologne2016_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4278,
+      "container_schema_name": "crate_cologne2016_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_cologne2016_promo_de_cache",
+        "en": "Cologne 2016 Cache Souvenir Package",
+        "zh_hans": "2016年科隆锦标赛死城之谜纪念包",
+        "zh_hant": "Cologne 2016 Cache 紀念包"
+      }
+    },
+    "170": {
+      "loot_list_id": 170,
+      "loot_list": "crate_cologne2016_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4279,
+      "container_schema_name": "crate_cologne2016_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_cologne2016_promo_de_train",
+        "en": "Cologne 2016 Train Souvenir Package",
+        "zh_hans": "2016年科隆锦标赛列车停放站纪念包",
+        "zh_hant": "Cologne 2016 Train 紀念包"
+      }
+    },
+    "171": {
+      "loot_list_id": 171,
+      "loot_list": "crate_cologne2016_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4280,
+      "container_schema_name": "crate_cologne2016_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_cologne2016_promo_de_nuke",
+        "en": "Cologne 2016 Nuke Souvenir Package",
+        "zh_hans": "2016年科隆锦标赛核子危机纪念包",
+        "zh_hant": "Cologne 2016 Nuke 紀念包"
+      }
+    },
+    "172": {
+      "loot_list_id": 172,
+      "loot_list": "crate_gamma_2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4281,
+      "container_schema_name": "crate_gamma_2",
+      "container_name": {
+        "token": "#CSGO_crate_gamma_2",
+        "en": "Gamma 2 Case",
+        "zh_hans": "伽玛 2 号武器箱",
+        "zh_hant": "伽傌武器箱 2"
+      }
+    },
+    "173": {
+      "loot_list_id": 173,
+      "loot_list": "crate_sticker_pack_sugarface_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "174": {
+      "loot_list_id": 174,
+      "loot_list": "crate_sticker_pack_bestiary_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "175": {
+      "loot_list_id": 175,
+      "loot_list": "crate_pins_series_2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4284,
+      "container_schema_name": "crate_pins_series_2",
+      "container_name": {
+        "token": "#CSGO_crate_pins_series_2",
+        "en": "Collectible Pins Capsule Series 2",
+        "zh_hans": "系列 2 收藏胸章胶囊",
+        "zh_hant": "徽章收藏轉蛋系列 2"
+      }
+    },
+    "176": {
+      "loot_list_id": 176,
+      "loot_list": "crate_sprays_vcap1_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "178": {
+      "loot_list_id": 178,
+      "loot_list": "crate_musickit_radicals_stattrak_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "179": {
+      "loot_list_id": 179,
+      "loot_list": "crate_community_15",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4288,
+      "container_schema_name": "crate_community_15",
+      "container_name": {
+        "token": "#CSGO_crate_community_15",
+        "en": "Glove Case",
+        "zh_hans": "手套武器箱",
+        "zh_hant": "手套箱"
+      }
+    },
+    "180": {
+      "loot_list_id": 180,
+      "loot_list": "crate_sticker_pack_atlanta2017_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4323,
+      "container_schema_name": "crate_sticker_pack_atlanta2017_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_atlanta2017_legends",
+        "en": "Atlanta 2017 Legends (Holo/Foil)",
+        "zh_hans": "2017年亚特兰大锦标赛传奇（全息/闪亮）",
+        "zh_hant": "Atlanta 2017 傳奇（彩光／閃亮）"
+      }
+    },
+    "181": {
+      "loot_list_id": 181,
+      "loot_list": "crate_sticker_pack_atlanta2017_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4324,
+      "container_schema_name": "crate_sticker_pack_atlanta2017_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_atlanta2017_challengers",
+        "en": "Atlanta 2017 Challengers (Holo/Foil)",
+        "zh_hans": "2017年亚特兰大锦标赛挑战组（全息/闪亮）",
+        "zh_hant": "Atlanta 2017 挑戰者（彩光／閃亮）"
+      }
+    },
+    "182": {
+      "loot_list_id": 182,
+      "loot_list": "crate_signature_pack_atlanta2017_group_1_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "183": {
+      "loot_list_id": 183,
+      "loot_list": "crate_signature_pack_atlanta2017_group_2_legendary",
+      "exists_in_client_loot_lists": true
+    },
+    "184": {
+      "loot_list_id": 184,
+      "loot_list": "atlanta2017_signatures_astr",
+      "exists_in_client_loot_lists": true
+    },
+    "185": {
+      "loot_list_id": 185,
+      "loot_list": "atlanta2017_signatures_nv",
+      "exists_in_client_loot_lists": true
+    },
+    "186": {
+      "loot_list_id": 186,
+      "loot_list": "atlanta2017_signatures_faze",
+      "exists_in_client_loot_lists": true
+    },
+    "187": {
+      "loot_list_id": 187,
+      "loot_list": "atlanta2017_signatures_flip",
+      "exists_in_client_loot_lists": true
+    },
+    "188": {
+      "loot_list_id": 188,
+      "loot_list": "atlanta2017_signatures_fntc",
+      "exists_in_client_loot_lists": true
+    },
+    "189": {
+      "loot_list_id": 189,
+      "loot_list": "atlanta2017_signatures_g2",
+      "exists_in_client_loot_lists": true
+    },
+    "190": {
+      "loot_list_id": 190,
+      "loot_list": "atlanta2017_signatures_gamb",
+      "exists_in_client_loot_lists": true
+    },
+    "191": {
+      "loot_list_id": 191,
+      "loot_list": "atlanta2017_signatures_god",
+      "exists_in_client_loot_lists": true
+    },
+    "192": {
+      "loot_list_id": 192,
+      "loot_list": "atlanta2017_signatures_hlr",
+      "exists_in_client_loot_lists": true
+    },
+    "193": {
+      "loot_list_id": 193,
+      "loot_list": "atlanta2017_signatures_mss",
+      "exists_in_client_loot_lists": true
+    },
+    "194": {
+      "loot_list_id": 194,
+      "loot_list": "atlanta2017_signatures_navi",
+      "exists_in_client_loot_lists": true
+    },
+    "195": {
+      "loot_list_id": 195,
+      "loot_list": "atlanta2017_signatures_nor",
+      "exists_in_client_loot_lists": true
+    },
+    "196": {
+      "loot_list_id": 196,
+      "loot_list": "atlanta2017_signatures_optc",
+      "exists_in_client_loot_lists": true
+    },
+    "197": {
+      "loot_list_id": 197,
+      "loot_list": "atlanta2017_signatures_sk",
+      "exists_in_client_loot_lists": true
+    },
+    "198": {
+      "loot_list_id": 198,
+      "loot_list": "atlanta2017_signatures_liq",
+      "exists_in_client_loot_lists": true
+    },
+    "199": {
+      "loot_list_id": 199,
+      "loot_list": "atlanta2017_signatures_vp",
+      "exists_in_client_loot_lists": true
+    },
+    "200": {
+      "loot_list_id": 200,
+      "loot_list": "crate_atlanta2017_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4344,
+      "container_schema_name": "crate_atlanta2017_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_atlanta2017_promo_de_dust2",
+        "en": "Atlanta 2017 Dust II Souvenir Package",
+        "zh_hans": "2017年亚特兰大锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Atlanta 2017 Dust II 紀念包"
+      }
+    },
+    "201": {
+      "loot_list_id": 201,
+      "loot_list": "crate_atlanta2017_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4345,
+      "container_schema_name": "crate_atlanta2017_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_atlanta2017_promo_de_mirage",
+        "en": "Atlanta 2017 Mirage Souvenir Package",
+        "zh_hans": "2017年亚特兰大锦标赛荒漠迷城纪念包",
+        "zh_hant": "Atlanta 2017 Mirage 紀念包"
+      }
+    },
+    "202": {
+      "loot_list_id": 202,
+      "loot_list": "crate_atlanta2017_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4346,
+      "container_schema_name": "crate_atlanta2017_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_atlanta2017_promo_de_cbble",
+        "en": "Atlanta 2017 Cobblestone Souvenir Package",
+        "zh_hans": "2017年亚特兰大锦标赛古堡激战纪念包",
+        "zh_hant": "Atlanta 2017 Cobblestone 紀念包"
+      }
+    },
+    "203": {
+      "loot_list_id": 203,
+      "loot_list": "crate_atlanta2017_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4347,
+      "container_schema_name": "crate_atlanta2017_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_atlanta2017_promo_de_overpass",
+        "en": "Atlanta 2017 Overpass Souvenir Package",
+        "zh_hans": "2017年亚特兰大锦标赛死亡游乐园纪念包",
+        "zh_hant": "Atlanta 2017 Overpass 紀念包"
+      }
+    },
+    "204": {
+      "loot_list_id": 204,
+      "loot_list": "crate_atlanta2017_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4348,
+      "container_schema_name": "crate_atlanta2017_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_atlanta2017_promo_de_cache",
+        "en": "Atlanta 2017 Cache Souvenir Package",
+        "zh_hans": "2017年亚特兰大锦标赛死城之谜纪念包",
+        "zh_hant": "Atlanta 2017 Cache 紀念包"
+      }
+    },
+    "205": {
+      "loot_list_id": 205,
+      "loot_list": "crate_atlanta2017_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4349,
+      "container_schema_name": "crate_atlanta2017_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_atlanta2017_promo_de_train",
+        "en": "Atlanta 2017 Train Souvenir Package",
+        "zh_hans": "2017年亚特兰大锦标赛列车停放站纪念包",
+        "zh_hant": "Atlanta 2017 Train 紀念包"
+      }
+    },
+    "206": {
+      "loot_list_id": 206,
+      "loot_list": "crate_atlanta2017_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4350,
+      "container_schema_name": "crate_atlanta2017_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_atlanta2017_promo_de_nuke",
+        "en": "Atlanta 2017 Nuke Souvenir Package",
+        "zh_hans": "2017年亚特兰大锦标赛核子危机纪念包",
+        "zh_hant": "Atlanta 2017 Nuke 紀念包"
+      }
+    },
+    "207": {
+      "loot_list_id": 207,
+      "loot_list": "crate_community_16",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4351,
+      "container_schema_name": "crate_community_16",
+      "container_name": {
+        "token": "#CSGO_crate_community_16",
+        "en": "Spectrum Case",
+        "zh_hans": "光谱武器箱",
+        "zh_hant": "光譜武器箱"
+      }
+    },
+    "208": {
+      "loot_list_id": 208,
+      "loot_list": "crate_community_17",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4352,
+      "container_schema_name": "crate_community_17",
+      "container_name": {
+        "token": "#CSGO_crate_community_17",
+        "en": "Operation Hydra Case",
+        "zh_hans": "“九头蛇大行动”武器箱",
+        "zh_hant": "《九頭蛇行動》武器箱"
+      }
+    },
+    "209": {
+      "loot_list_id": 209,
+      "loot_list": "crate_sticker_pack_krakow2017_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4391,
+      "container_schema_name": "crate_sticker_pack_krakow2017_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_krakow2017_legends",
+        "en": "Krakow 2017 Legends (Holo/Foil)",
+        "zh_hans": "2017年克拉科夫锦标赛传奇（全息/闪亮）",
+        "zh_hant": "Krakow 2017 傳奇（彩光／閃亮）"
+      }
+    },
+    "210": {
+      "loot_list_id": 210,
+      "loot_list": "crate_sticker_pack_krakow2017_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4392,
+      "container_schema_name": "crate_sticker_pack_krakow2017_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_krakow2017_challengers",
+        "en": "Krakow 2017 Challengers (Holo/Foil)",
+        "zh_hans": "2017年克拉科夫锦标赛挑战组（全息/闪亮）",
+        "zh_hant": "Krakow 2017 挑戰者（彩光／閃亮）"
+      }
+    },
+    "211": {
+      "loot_list_id": 211,
+      "loot_list": "crate_signature_pack_krakow2017_group_players_collection_1",
+      "exists_in_client_loot_lists": true
+    },
+    "212": {
+      "loot_list_id": 212,
+      "loot_list": "crate_signature_pack_krakow2017_group_players_collection_2",
+      "exists_in_client_loot_lists": true
+    },
+    "213": {
+      "loot_list_id": 213,
+      "loot_list": "crate_krakow2017_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4396,
+      "container_schema_name": "crate_krakow2017_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_krakow2017_promo_de_inferno",
+        "en": "Krakow 2017 Inferno Souvenir Package",
+        "zh_hans": "2017年克拉科夫锦标赛炼狱小镇纪念包",
+        "zh_hant": "Krakow 2017 Inferno 紀念包"
+      }
+    },
+    "214": {
+      "loot_list_id": 214,
+      "loot_list": "crate_krakow2017_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4397,
+      "container_schema_name": "crate_krakow2017_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_krakow2017_promo_de_mirage",
+        "en": "Krakow 2017 Mirage Souvenir Package",
+        "zh_hans": "2017年克拉科夫锦标赛荒漠迷城纪念包",
+        "zh_hant": "Krakow 2017 Mirage 紀念包"
+      }
+    },
+    "215": {
+      "loot_list_id": 215,
+      "loot_list": "crate_krakow2017_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4398,
+      "container_schema_name": "crate_krakow2017_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_krakow2017_promo_de_cbble",
+        "en": "Krakow 2017 Cobblestone Souvenir Package",
+        "zh_hans": "2017年克拉科夫锦标赛古堡激战纪念包",
+        "zh_hant": "Krakow 2017 Cobblestone 紀念包"
+      }
+    },
+    "216": {
+      "loot_list_id": 216,
+      "loot_list": "crate_krakow2017_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4399,
+      "container_schema_name": "crate_krakow2017_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_krakow2017_promo_de_overpass",
+        "en": "Krakow 2017 Overpass Souvenir Package",
+        "zh_hans": "2017年克拉科夫锦标赛死亡游乐园纪念包",
+        "zh_hant": "Krakow 2017 Overpass 紀念包"
+      }
+    },
+    "217": {
+      "loot_list_id": 217,
+      "loot_list": "crate_krakow2017_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4400,
+      "container_schema_name": "crate_krakow2017_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_krakow2017_promo_de_cache",
+        "en": "Krakow 2017 Cache Souvenir Package",
+        "zh_hans": "2017年克拉科夫锦标赛死城之迷纪念包",
+        "zh_hant": "Krakow 2017 Cache 紀念包"
+      }
+    },
+    "218": {
+      "loot_list_id": 218,
+      "loot_list": "crate_krakow2017_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4401,
+      "container_schema_name": "crate_krakow2017_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_krakow2017_promo_de_train",
+        "en": "Krakow 2017 Train Souvenir Package",
+        "zh_hans": "2017年克拉科夫锦标赛列车停放站纪念包",
+        "zh_hant": "Krakow 2017 Train 紀念包"
+      }
+    },
+    "219": {
+      "loot_list_id": 219,
+      "loot_list": "crate_krakow2017_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4402,
+      "container_schema_name": "crate_krakow2017_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_krakow2017_promo_de_nuke",
+        "en": "Krakow 2017 Nuke Souvenir Package",
+        "zh_hans": "2017年克拉科夫锦标赛核子危机纪念包",
+        "zh_hant": "Krakow 2017 Nuke 紀念包"
+      }
+    },
+    "220": {
+      "loot_list_id": 220,
+      "loot_list": "crate_community_18",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4403,
+      "container_schema_name": "crate_community_18",
+      "container_name": {
+        "token": "#CSGO_crate_community_18",
+        "en": "Spectrum 2 Case",
+        "zh_hans": "光谱 2 号武器箱",
+        "zh_hant": "光譜武器箱 2"
+      }
+    },
+    "221": {
+      "loot_list_id": 221,
+      "loot_list": "crate_sticker_pack_illuminate_capsule_01_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "222": {
+      "loot_list_id": 222,
+      "loot_list": "crate_sticker_pack_illuminate_capsule_02_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "223": {
+      "loot_list_id": 223,
+      "loot_list": "crate_sprays_illuminate1_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "224": {
+      "loot_list_id": 224,
+      "loot_list": "crate_sticker_pack_boston2018_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4456,
+      "container_schema_name": "crate_sticker_pack_boston2018_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_boston2018_legends",
+        "en": "Boston 2018 Legends (Holo/Foil)",
+        "zh_hans": "2018年波士顿锦标赛传奇（全息/闪亮）（含 100 Thieves）",
+        "zh_hant": "Boston 2018 傳奇（彩光／閃亮）"
+      }
+    },
+    "225": {
+      "loot_list_id": 225,
+      "loot_list": "crate_sticker_pack_boston2018_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4457,
+      "container_schema_name": "crate_sticker_pack_boston2018_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_boston2018_challengers",
+        "en": "Boston 2018 Returning Challengers (Holo/Foil)",
+        "zh_hans": "2018年波士顿锦标赛挑战组（全息/闪亮）",
+        "zh_hant": "Boston 2018 回歸挑戰者（彩光／閃亮）"
+      }
+    },
+    "226": {
+      "loot_list_id": 226,
+      "loot_list": "crate_sticker_pack_boston2018_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4458,
+      "container_schema_name": "crate_sticker_pack_boston2018_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_boston2018_contenders",
+        "en": "Boston 2018 Minor Challengers (Holo/Foil)",
+        "zh_hans": "2018年波士顿锦标赛竞争组（全息/闪亮）（含 TYLOO）",
+        "zh_hant": "Boston 2018 次級挑戰者（彩光／閃亮）"
+      }
+    },
+    "227": {
+      "loot_list_id": 227,
+      "loot_list": "crate_signature_pack_boston2018_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "228": {
+      "loot_list_id": 228,
+      "loot_list": "crate_signature_pack_boston2018_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "229": {
+      "loot_list_id": 229,
+      "loot_list": "crate_signature_pack_boston2018_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "230": {
+      "loot_list_id": 230,
+      "loot_list": "crate_boston2018_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4463,
+      "container_schema_name": "crate_boston2018_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_boston2018_promo_de_inferno",
+        "en": "Boston 2018 Inferno Souvenir Package",
+        "zh_hans": "2018年波士顿锦标赛炼狱小镇纪念包",
+        "zh_hant": "Boston 2018 Inferno 紀念包"
+      }
+    },
+    "231": {
+      "loot_list_id": 231,
+      "loot_list": "crate_boston2018_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4464,
+      "container_schema_name": "crate_boston2018_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_boston2018_promo_de_mirage",
+        "en": "Boston 2018 Mirage Souvenir Package",
+        "zh_hans": "2018年波士顿锦标赛荒漠迷城纪念包",
+        "zh_hant": "Boston 2018 Mirage 紀念包"
+      }
+    },
+    "232": {
+      "loot_list_id": 232,
+      "loot_list": "crate_boston2018_promo_de_cbble",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4465,
+      "container_schema_name": "crate_boston2018_promo_de_cbble",
+      "container_name": {
+        "token": "#CSGO_crate_boston2018_promo_de_cbble",
+        "en": "Boston 2018 Cobblestone Souvenir Package",
+        "zh_hans": "2018年波士顿锦标赛古堡激战纪念包",
+        "zh_hant": "Boston 2018 Cobblestone 紀念包"
+      }
+    },
+    "233": {
+      "loot_list_id": 233,
+      "loot_list": "crate_boston2018_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4466,
+      "container_schema_name": "crate_boston2018_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_boston2018_promo_de_overpass",
+        "en": "Boston 2018 Overpass Souvenir Package",
+        "zh_hans": "2018年波士顿锦标赛死亡游乐园纪念包",
+        "zh_hant": "Boston 2018 Overpass 紀念包"
+      }
+    },
+    "234": {
+      "loot_list_id": 234,
+      "loot_list": "crate_boston2018_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4467,
+      "container_schema_name": "crate_boston2018_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_boston2018_promo_de_cache",
+        "en": "Boston 2018 Cache Souvenir Package",
+        "zh_hans": "2018年波士顿锦标赛死城之谜纪念包",
+        "zh_hant": "Boston 2018 Cache 紀念包"
+      }
+    },
+    "235": {
+      "loot_list_id": 235,
+      "loot_list": "crate_boston2018_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4468,
+      "container_schema_name": "crate_boston2018_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_boston2018_promo_de_train",
+        "en": "Boston 2018 Train Souvenir Package",
+        "zh_hans": "2018年波士顿锦标赛列车停放站纪念包",
+        "zh_hant": "Boston 2018 Train 紀念包"
+      }
+    },
+    "236": {
+      "loot_list_id": 236,
+      "loot_list": "crate_boston2018_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4469,
+      "container_schema_name": "crate_boston2018_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_boston2018_promo_de_nuke",
+        "en": "Boston 2018 Nuke Souvenir Package",
+        "zh_hans": "2018年波士顿锦标赛核子危机纪念包",
+        "zh_hant": "Boston 2018 Nuke 紀念包"
+      }
+    },
+    "237": {
+      "loot_list_id": 237,
+      "loot_list": "crate_sticker_pack_comm2018_01_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "238": {
+      "loot_list_id": 238,
+      "loot_list": "crate_community_19",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4471,
+      "container_schema_name": "crate_community_19",
+      "container_name": {
+        "token": "#CSGO_crate_community_19",
+        "en": "Clutch Case",
+        "zh_hans": "命悬一线武器箱",
+        "zh_hant": "鷹爪武器箱"
+      }
+    },
+    "239": {
+      "loot_list_id": 239,
+      "loot_list": "crate_sticker_pack_boston2018_contenders_flg",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4474,
+      "container_schema_name": "crate_sticker_pack_boston2018_contenders_flg",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_boston2018_contenders_flg",
+        "en": "Boston 2018 Minor Challengers with Flash Gaming (Holo/Foil)",
+        "zh_hans": "2018年波士顿锦标赛竞争组（闪亮/全息）（含 Flash Gaming）",
+        "zh_hant": "Boston 2018 次級挑戰者（含 Flash Gaming）（彩光／閃亮）"
+      }
+    },
+    "240": {
+      "loot_list_id": 240,
+      "loot_list": "crate_signature_pack_boston2018_group_players_collection_contenders_flg",
+      "exists_in_client_loot_lists": true
+    },
+    "241": {
+      "loot_list_id": 241,
+      "loot_list": "crate_sticker_pack_boston2018_legends_ntv",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4478,
+      "container_schema_name": "crate_sticker_pack_boston2018_legends_ntv",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_boston2018_legends_ntv",
+        "en": "Boston 2018 Attending Legends (Holo/Foil)",
+        "zh_hans": "2018年波士顿锦标赛参赛传奇（全息/闪亮）",
+        "zh_hant": "Boston 2018 參賽傳奇（彩光／閃亮）"
+      }
+    },
+    "242": {
+      "loot_list_id": 242,
+      "loot_list": "crate_signature_pack_boston2018_group_players_collection_legends_ntv",
+      "exists_in_client_loot_lists": true
+    },
+    "243": {
+      "loot_list_id": 243,
+      "loot_list": "crate_pins_series_3",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4481,
+      "container_schema_name": "crate_pins_series_3",
+      "container_name": {
+        "token": "#CSGO_crate_pins_series_3",
+        "en": "Collectible Pins Capsule Series 3",
+        "zh_hans": "系列 3 收藏胸章胶囊",
+        "zh_hant": "徽章收藏轉蛋系列 3"
+      }
+    },
+    "244": {
+      "loot_list_id": 244,
+      "loot_list": "crate_community_20",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4482,
+      "container_schema_name": "crate_community_20",
+      "container_name": {
+        "token": "#CSGO_crate_community_20",
+        "en": "Horizon Case",
+        "zh_hans": "地平线武器箱",
+        "zh_hant": "天涯武器箱"
+      }
+    },
+    "245": {
+      "loot_list_id": 245,
+      "loot_list": "crate_sticker_pack_london2018_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4533,
+      "container_schema_name": "crate_sticker_pack_london2018_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_london2018_legends",
+        "en": "London 2018 Legends (Holo/Foil)",
+        "zh_hans": "2018年伦敦锦标赛传奇（全息/闪亮）",
+        "zh_hant": "London 2018 傳奇（彩光／閃亮）"
+      }
+    },
+    "246": {
+      "loot_list_id": 246,
+      "loot_list": "crate_sticker_pack_london2018_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4534,
+      "container_schema_name": "crate_sticker_pack_london2018_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_london2018_challengers",
+        "en": "London 2018 Returning Challengers (Holo/Foil)",
+        "zh_hans": "2018年伦敦锦标赛挑战组（全息/闪亮）",
+        "zh_hant": "London 2018 回歸挑戰者（彩光／閃亮）"
+      }
+    },
+    "247": {
+      "loot_list_id": 247,
+      "loot_list": "crate_sticker_pack_london2018_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4535,
+      "container_schema_name": "crate_sticker_pack_london2018_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_london2018_contenders",
+        "en": "London 2018 Minor Challengers (Holo/Foil)",
+        "zh_hans": "2018年伦敦特锦赛竞争组（全息/闪亮）",
+        "zh_hant": "London 2018 Minor 次級挑戰者（彩光／閃亮）"
+      }
+    },
+    "248": {
+      "loot_list_id": 248,
+      "loot_list": "crate_signature_pack_london2018_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "249": {
+      "loot_list_id": 249,
+      "loot_list": "crate_signature_pack_london2018_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "250": {
+      "loot_list_id": 250,
+      "loot_list": "crate_signature_pack_london2018_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "251": {
+      "loot_list_id": 251,
+      "loot_list": "crate_london2018_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4540,
+      "container_schema_name": "crate_london2018_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_london2018_promo_de_inferno",
+        "en": "London 2018 Inferno Souvenir Package",
+        "zh_hans": "2018年伦敦锦标赛炼狱小镇纪念包",
+        "zh_hant": "London 2018 Inferno 紀念包"
+      }
+    },
+    "252": {
+      "loot_list_id": 252,
+      "loot_list": "crate_london2018_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4541,
+      "container_schema_name": "crate_london2018_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_london2018_promo_de_mirage",
+        "en": "London 2018 Mirage Souvenir Package",
+        "zh_hans": "2018年伦敦锦标赛荒漠迷城纪念包",
+        "zh_hant": "London 2018 Mirage 紀念包"
+      }
+    },
+    "253": {
+      "loot_list_id": 253,
+      "loot_list": "crate_london2018_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4542,
+      "container_schema_name": "crate_london2018_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_london2018_promo_de_dust2",
+        "en": "London 2018 Dust II Souvenir Package",
+        "zh_hans": "2018年伦敦锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "London 2018 Dust II 紀念包"
+      }
+    },
+    "254": {
+      "loot_list_id": 254,
+      "loot_list": "crate_london2018_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4543,
+      "container_schema_name": "crate_london2018_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_london2018_promo_de_overpass",
+        "en": "London 2018 Overpass Souvenir Package",
+        "zh_hans": "2018年伦敦锦标赛死亡游乐园纪念包",
+        "zh_hant": "London 2018 Overpass 紀念包"
+      }
+    },
+    "255": {
+      "loot_list_id": 255,
+      "loot_list": "crate_london2018_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4544,
+      "container_schema_name": "crate_london2018_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_london2018_promo_de_cache",
+        "en": "London 2018 Cache Souvenir Package",
+        "zh_hans": "2018年伦敦锦标赛死城之谜纪念包",
+        "zh_hant": "London 2018 Cache 紀念包"
+      }
+    },
+    "256": {
+      "loot_list_id": 256,
+      "loot_list": "crate_london2018_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4545,
+      "container_schema_name": "crate_london2018_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_london2018_promo_de_train",
+        "en": "London 2018 Train Souvenir Package",
+        "zh_hans": "2018年伦敦锦标赛列车停放站纪念包",
+        "zh_hant": "London 2018 Train 紀念包"
+      }
+    },
+    "257": {
+      "loot_list_id": 257,
+      "loot_list": "crate_london2018_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4546,
+      "container_schema_name": "crate_london2018_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_london2018_promo_de_nuke",
+        "en": "London 2018 Nuke Souvenir Package",
+        "zh_hans": "2018年伦敦锦标赛核子危机纪念包",
+        "zh_hant": "London 2018 Nuke 紀念包"
+      }
+    },
+    "258": {
+      "loot_list_id": 258,
+      "loot_list": "crate_sticker_pack_skillgroup_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "259": {
+      "loot_list_id": 259,
+      "loot_list": "crate_community_21",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4548,
+      "container_schema_name": "crate_community_21",
+      "container_name": {
+        "token": "#CSGO_crate_community_21",
+        "en": "Danger Zone Case",
+        "zh_hans": "“头号特训”武器箱",
+        "zh_hant": "危險區域武器箱"
+      }
+    },
+    "260": {
+      "loot_list_id": 260,
+      "loot_list": "crate_sticker_pack_katowice2019_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4584,
+      "container_schema_name": "crate_sticker_pack_katowice2019_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_katowice2019_legends",
+        "en": "Katowice 2019 Legends (Holo/Foil)",
+        "zh_hans": "2019年卡托维兹锦标赛传奇（全息/闪亮）",
+        "zh_hant": "Katowice 2019 傳奇（彩光／閃亮）"
+      }
+    },
+    "261": {
+      "loot_list_id": 261,
+      "loot_list": "crate_sticker_pack_katowice2019_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4585,
+      "container_schema_name": "crate_sticker_pack_katowice2019_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_katowice2019_challengers",
+        "en": "Katowice 2019 Returning Challengers (Holo/Foil)",
+        "zh_hans": "2019年卡托维兹锦标赛挑战组（全息/闪亮）",
+        "zh_hant": "Katowice 2019 回歸挑戰者（彩光／閃亮）"
+      }
+    },
+    "262": {
+      "loot_list_id": 262,
+      "loot_list": "crate_sticker_pack_katowice2019_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4586,
+      "container_schema_name": "crate_sticker_pack_katowice2019_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_katowice2019_contenders",
+        "en": "Katowice 2019 Minor Challengers (Holo/Foil)",
+        "zh_hans": "2019年卡托维兹锦标赛竞争组（全息/闪亮）",
+        "zh_hant": "Katowice 2019 次級挑戰者（彩光／閃亮）"
+      }
+    },
+    "263": {
+      "loot_list_id": 263,
+      "loot_list": "crate_signature_pack_katowice2019_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "264": {
+      "loot_list_id": 264,
+      "loot_list": "crate_signature_pack_katowice2019_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "265": {
+      "loot_list_id": 265,
+      "loot_list": "crate_signature_pack_katowice2019_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "266": {
+      "loot_list_id": 266,
+      "loot_list": "crate_katowice2019_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4590,
+      "container_schema_name": "crate_katowice2019_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_katowice2019_promo_de_inferno",
+        "en": "Katowice 2019 Inferno Souvenir Package",
+        "zh_hans": "卡托维兹 2019 炼狱小镇纪念包",
+        "zh_hant": "Katowice 2019 Inferno 紀念包"
+      }
+    },
+    "267": {
+      "loot_list_id": 267,
+      "loot_list": "crate_katowice2019_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4591,
+      "container_schema_name": "crate_katowice2019_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_katowice2019_promo_de_mirage",
+        "en": "Katowice 2019 Mirage Souvenir Package",
+        "zh_hans": "卡托维兹 2019 荒漠迷城纪念包",
+        "zh_hant": "Katowice 2019 Mirage 紀念包"
+      }
+    },
+    "268": {
+      "loot_list_id": 268,
+      "loot_list": "crate_katowice2019_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4592,
+      "container_schema_name": "crate_katowice2019_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_katowice2019_promo_de_dust2",
+        "en": "Katowice 2019 Dust II Souvenir Package",
+        "zh_hans": "卡托维兹 2019 炙热沙城 II 纪念包",
+        "zh_hant": "Katowice 2019 Dust II 紀念包"
+      }
+    },
+    "269": {
+      "loot_list_id": 269,
+      "loot_list": "crate_katowice2019_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4593,
+      "container_schema_name": "crate_katowice2019_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_katowice2019_promo_de_overpass",
+        "en": "Katowice 2019 Overpass Souvenir Package",
+        "zh_hans": "卡托维兹 2019 死亡游乐园纪念包",
+        "zh_hant": "Katowice 2019 Overpass 紀念包"
+      }
+    },
+    "270": {
+      "loot_list_id": 270,
+      "loot_list": "crate_katowice2019_promo_de_cache",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4594,
+      "container_schema_name": "crate_katowice2019_promo_de_cache",
+      "container_name": {
+        "token": "#CSGO_crate_katowice2019_promo_de_cache",
+        "en": "Katowice 2019 Cache Souvenir Package",
+        "zh_hans": "卡托维兹 2019 死城之谜纪念包",
+        "zh_hant": "Katowice 2019 Cache 紀念包"
+      }
+    },
+    "271": {
+      "loot_list_id": 271,
+      "loot_list": "crate_katowice2019_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4595,
+      "container_schema_name": "crate_katowice2019_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_katowice2019_promo_de_train",
+        "en": "Katowice 2019 Train Souvenir Package",
+        "zh_hans": "卡托维兹 2019 列车停放站纪念包",
+        "zh_hant": "Katowice 2019 Train 紀念包"
+      }
+    },
+    "272": {
+      "loot_list_id": 272,
+      "loot_list": "crate_katowice2019_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4596,
+      "container_schema_name": "crate_katowice2019_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_katowice2019_promo_de_nuke",
+        "en": "Katowice 2019 Nuke Souvenir Package",
+        "zh_hans": "卡托维兹 2019 核子危机纪念包",
+        "zh_hant": "Katowice 2019 Nuke 紀念包"
+      }
+    },
+    "273": {
+      "loot_list_id": 273,
+      "loot_list": "set_community_36",
+      "exists_in_client_loot_lists": true
+    },
+    "274": {
+      "loot_list_id": 274,
+      "loot_list": "crate_community_22",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4598,
+      "container_schema_name": "crate_community_22",
+      "container_name": {
+        "token": "#CSGO_crate_community_22",
+        "en": "Prisma Case",
+        "zh_hans": "棱彩武器箱",
+        "zh_hant": "棱鏡武器箱"
+      }
+    },
+    "275": {
+      "loot_list_id": 275,
+      "loot_list": "crate_sticker_pack_feral_predators_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "276": {
+      "loot_list_id": 276,
+      "loot_list": "crate_sticker_pack_chicken_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "277": {
+      "loot_list_id": 277,
+      "loot_list": "crate_community_23",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4620,
+      "container_schema_name": "crate_community_23",
+      "container_name": {
+        "token": "#CSGO_crate_community_23",
+        "en": "Shattered Web Case",
+        "zh_hans": "“裂网大行动”武器箱",
+        "zh_hant": "《裂網行動》武器箱"
+      }
+    },
+    "278": {
+      "loot_list_id": 278,
+      "loot_list": "crate_sticker_pack_berlin2019_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4654,
+      "container_schema_name": "crate_sticker_pack_berlin2019_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_berlin2019_legends",
+        "en": "Berlin 2019 Legends (Holo/Foil)",
+        "zh_hans": "2019年柏林锦标赛传奇组胶囊（全息/闪亮）",
+        "zh_hant": "Berlin 2019 傳奇（彩光／閃亮）"
+      }
+    },
+    "279": {
+      "loot_list_id": 279,
+      "loot_list": "crate_sticker_pack_berlin2019_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4655,
+      "container_schema_name": "crate_sticker_pack_berlin2019_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_berlin2019_challengers",
+        "en": "Berlin 2019 Returning Challengers (Holo/Foil)",
+        "zh_hans": "2019年柏林锦标赛挑战组胶囊（全息/闪亮）",
+        "zh_hant": "Berlin 2019 回歸挑戰者（彩光／閃亮）"
+      }
+    },
+    "280": {
+      "loot_list_id": 280,
+      "loot_list": "crate_sticker_pack_berlin2019_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4656,
+      "container_schema_name": "crate_sticker_pack_berlin2019_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_berlin2019_contenders",
+        "en": "Berlin 2019 Minor Challengers (Holo/Foil)",
+        "zh_hans": "2019年柏林锦标赛竞争组胶囊（全息/闪亮）",
+        "zh_hant": "Berlin 2019 次級挑戰者（彩光／閃亮）"
+      }
+    },
+    "281": {
+      "loot_list_id": 281,
+      "loot_list": "crate_signature_pack_berlin2019_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "282": {
+      "loot_list_id": 282,
+      "loot_list": "crate_signature_pack_berlin2019_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "283": {
+      "loot_list_id": 283,
+      "loot_list": "crate_signature_pack_berlin2019_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "284": {
+      "loot_list_id": 284,
+      "loot_list": "crate_berlin2019_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4660,
+      "container_schema_name": "crate_berlin2019_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_berlin2019_promo_de_inferno",
+        "en": "Berlin 2019 Inferno Souvenir Package",
+        "zh_hans": "2019年柏林锦标赛炼狱小镇纪念包",
+        "zh_hant": "Berlin 2019 Inferno 紀念包"
+      }
+    },
+    "285": {
+      "loot_list_id": 285,
+      "loot_list": "crate_berlin2019_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4661,
+      "container_schema_name": "crate_berlin2019_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_berlin2019_promo_de_mirage",
+        "en": "Berlin 2019 Mirage Souvenir Package",
+        "zh_hans": "2019年柏林锦标赛荒漠迷城纪念包",
+        "zh_hant": "Berlin 2019 Mirage 紀念包"
+      }
+    },
+    "286": {
+      "loot_list_id": 286,
+      "loot_list": "crate_berlin2019_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4662,
+      "container_schema_name": "crate_berlin2019_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_berlin2019_promo_de_dust2",
+        "en": "Berlin 2019 Dust II Souvenir Package",
+        "zh_hans": "2019年柏林锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Berlin 2019 Dust II 紀念包"
+      }
+    },
+    "287": {
+      "loot_list_id": 287,
+      "loot_list": "crate_berlin2019_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4663,
+      "container_schema_name": "crate_berlin2019_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_berlin2019_promo_de_overpass",
+        "en": "Berlin 2019 Overpass Souvenir Package",
+        "zh_hans": "2019年柏林锦标赛死亡游乐园纪念包",
+        "zh_hant": "Berlin 2019 Overpass 紀念包"
+      }
+    },
+    "288": {
+      "loot_list_id": 288,
+      "loot_list": "crate_berlin2019_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4664,
+      "container_schema_name": "crate_berlin2019_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_berlin2019_promo_de_train",
+        "en": "Berlin 2019 Train Souvenir Package",
+        "zh_hans": "2019年柏林锦标赛列车停放站纪念包",
+        "zh_hant": "Berlin 2019 Train 紀念包"
+      }
+    },
+    "289": {
+      "loot_list_id": 289,
+      "loot_list": "crate_berlin2019_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4665,
+      "container_schema_name": "crate_berlin2019_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_berlin2019_promo_de_nuke",
+        "en": "Berlin 2019 Nuke Souvenir Package",
+        "zh_hans": "2019年柏林锦标赛核子危机纪念包",
+        "zh_hant": "Berlin 2019 Nuke 紀念包"
+      }
+    },
+    "290": {
+      "loot_list_id": 290,
+      "loot_list": "crate_berlin2019_promo_de_vertigo",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4666,
+      "container_schema_name": "crate_berlin2019_promo_de_vertigo",
+      "container_name": {
+        "token": "#CSGO_crate_berlin2019_promo_de_vertigo",
+        "en": "Berlin 2019 Vertigo Souvenir Package",
+        "zh_hans": "2019年柏林锦标赛殒命大厦纪念包",
+        "zh_hant": "Berlin 2019 Vertigo 紀念包"
+      }
+    },
+    "291": {
+      "loot_list_id": 291,
+      "loot_list": "crate_sticker_pack_shattered_web_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "292": {
+      "loot_list_id": 292,
+      "loot_list": "crate_xray_p250_lootlist",
+      "exists_in_client_loot_lists": false
+    },
+    "293": {
+      "loot_list_id": 293,
+      "loot_list": "crate_community_24",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4669,
+      "container_schema_name": "crate_community_24",
+      "container_name": {
+        "token": "#CSGO_crate_community_24",
+        "en": "CS20 Case",
+        "zh_hans": "反恐精英20周年武器箱",
+        "zh_hant": "CS20 武器箱"
+      }
+    },
+    "294": {
+      "loot_list_id": 294,
+      "loot_list": "crate_sticker_pack_cs20_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "295": {
+      "loot_list_id": 295,
+      "loot_list": "crate_sticker_pack_halo_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "296": {
+      "loot_list_id": 296,
+      "loot_list": "crate_patch_pack01",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4610,
+      "container_schema_name": "crate_patch_pack01",
+      "container_name": {
+        "token": "#CSGO_crate_patch_pack01",
+        "en": "CS:GO Patch Pack",
+        "zh_hans": "反恐精英布章包",
+        "zh_hant": "CS:GO 布章包"
+      }
+    },
+    "298": {
+      "loot_list_id": 298,
+      "loot_list": "crate_patch_pack02",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4614,
+      "container_schema_name": "crate_patch_pack02",
+      "container_name": {
+        "token": "#CSGO_crate_patch_pack02",
+        "en": "Metal Skill Group Patch Collection",
+        "zh_hans": "金·段位布章收藏品",
+        "zh_hant": "金屬技術組布章收藏"
+      }
+    },
+    "300": {
+      "loot_list_id": 300,
+      "loot_list": "crate_pins_hlalyx",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4693,
+      "container_schema_name": "crate_pins_hlalyx",
+      "container_name": {
+        "token": "#CSGO_crate_pins_hlalyx",
+        "en": "Half-Life: Alyx Collectible Pins Capsule",
+        "zh_hans": "《半衰期：爱莉克斯》收藏胸章胶囊",
+        "zh_hant": "《戰慄時空：艾莉克絲》收藏徽章轉蛋"
+      }
+    },
+    "301": {
+      "loot_list_id": 301,
+      "loot_list": "crate_sticker_pack_hlalyx_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "302": {
+      "loot_list_id": 302,
+      "loot_list": "crate_patch_pack_hlalyx",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4615,
+      "container_schema_name": "crate_patch_pack_hlalyx",
+      "container_name": {
+        "token": "#CSGO_crate_patch_pack_hlalyx",
+        "en": "Half-Life: Alyx Patch Pack",
+        "zh_hans": "《半衰期：爱莉克斯》布章包",
+        "zh_hant": "《戰慄時空：艾莉克絲》布章包"
+      }
+    },
+    "303": {
+      "loot_list_id": 303,
+      "loot_list": "crate_community_25",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4695,
+      "container_schema_name": "crate_community_25",
+      "container_name": {
+        "token": "#CSGO_crate_community_25",
+        "en": "Prisma 2 Case",
+        "zh_hans": "棱彩2号武器箱",
+        "zh_hant": "棱鏡武器箱 2"
+      }
+    },
+    "304": {
+      "loot_list_id": 304,
+      "loot_list": "crate_musickit_masterminds_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "305": {
+      "loot_list_id": 305,
+      "loot_list": "crate_musickit_masterminds_stattrak_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "306": {
+      "loot_list_id": 306,
+      "loot_list": "crate_sticker_pack_warhammer_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "307": {
+      "loot_list_id": 307,
+      "loot_list": "crate_community_26",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4698,
+      "container_schema_name": "crate_community_26",
+      "container_name": {
+        "token": "#CSGO_crate_community_26",
+        "en": "Fracture Case",
+        "zh_hans": "裂空武器箱",
+        "zh_hant": "裂片武器箱"
+      }
+    },
+    "308": {
+      "loot_list_id": 308,
+      "loot_list": "crate_community_27",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4717,
+      "container_schema_name": "crate_community_27",
+      "container_name": {
+        "token": "#CSGO_crate_community_27",
+        "en": "Operation Broken Fang Case",
+        "zh_hans": "“狂牙大行动”武器箱",
+        "zh_hant": "《狂牙行動》武器箱"
+      }
+    },
+    "309": {
+      "loot_list_id": 309,
+      "loot_list": "crate_sticker_pack_recoil_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "310": {
+      "loot_list_id": 310,
+      "loot_list": "crate_sticker_pack_broken_fang_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "311": {
+      "loot_list_id": 311,
+      "loot_list": "crate_sticker_pack_rmr2020_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4743,
+      "container_schema_name": "crate_sticker_pack_rmr2020_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_rmr2020_legends",
+        "en": "2020 RMR Legends",
+        "zh_hans": "2020 RMR 传奇组战队胶囊",
+        "zh_hant": "2020 RMR 傳奇"
+      }
+    },
+    "312": {
+      "loot_list_id": 312,
+      "loot_list": "crate_sticker_pack_rmr2020_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4744,
+      "container_schema_name": "crate_sticker_pack_rmr2020_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_rmr2020_challengers",
+        "en": "2020 RMR Challengers",
+        "zh_hans": "2020 RMR 挑战组战队胶囊",
+        "zh_hant": "2020 RMR 挑戰者"
+      }
+    },
+    "313": {
+      "loot_list_id": 313,
+      "loot_list": "crate_sticker_pack_rmr2020_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4745,
+      "container_schema_name": "crate_sticker_pack_rmr2020_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_rmr2020_contenders",
+        "en": "2020 RMR Contenders",
+        "zh_hans": "2020 RMR 竞争组战队胶囊",
+        "zh_hant": "2020 RMR 競爭者"
+      }
+    },
+    "314": {
+      "loot_list_id": 314,
+      "loot_list": "crate_sticker_pack_poorly_drawn_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "315": {
+      "loot_list_id": 315,
+      "loot_list": "crate_community_28",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4747,
+      "container_schema_name": "crate_community_28",
+      "container_name": {
+        "token": "#CSGO_crate_community_28",
+        "en": "Snakebite Case",
+        "zh_hans": "蛇噬武器箱",
+        "zh_hant": "蛇吻武器箱"
+      }
+    },
+    "316": {
+      "loot_list_id": 316,
+      "loot_list": "crate_musickit_tacticians_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "317": {
+      "loot_list_id": 317,
+      "loot_list": "crate_musickit_tacticians_stattrak_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "318": {
+      "loot_list_id": 318,
+      "loot_list": "crate_sticker_pack_riptide_surfshop_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "319": {
+      "loot_list_id": 319,
+      "loot_list": "crate_sticker_pack_community2021_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "320": {
+      "loot_list_id": 320,
+      "loot_list": "crate_sticker_pack_bf2042_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "321": {
+      "loot_list_id": 321,
+      "loot_list": "crate_community_29",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4790,
+      "container_schema_name": "crate_community_29",
+      "container_name": {
+        "token": "#CSGO_crate_community_29",
+        "en": "Operation Riptide Case",
+        "zh_hans": "“激流大行动”武器箱",
+        "zh_hant": "《猛潮行動》武器箱"
+      }
+    },
+    "322": {
+      "loot_list_id": 322,
+      "loot_list": "crate_sticker_pack_op_riptide_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "323": {
+      "loot_list_id": 323,
+      "loot_list": "crate_patch_pack03",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4795,
+      "container_schema_name": "crate_patch_pack03",
+      "container_name": {
+        "token": "#CSGO_crate_patch_pack03",
+        "en": "Operation Riptide Patch Collection",
+        "zh_hans": "“激流大行动”布章收藏品",
+        "zh_hant": "《猛潮行動》布章收藏"
+      }
+    },
+    "324": {
+      "loot_list_id": 324,
+      "loot_list": "crate_sticker_pack_stockh2021_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4803,
+      "container_schema_name": "crate_sticker_pack_stockh2021_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_stockh2021_legends",
+        "en": "Stockholm 2021 Legends Sticker Capsule",
+        "zh_hans": "2021年斯德哥尔摩锦标赛传奇组印花胶囊",
+        "zh_hant": "Stockholm 2021 傳奇貼紙轉蛋"
+      }
+    },
+    "325": {
+      "loot_list_id": 325,
+      "loot_list": "crate_sticker_pack_stockh2021_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4804,
+      "container_schema_name": "crate_sticker_pack_stockh2021_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_stockh2021_challengers",
+        "en": "Stockholm 2021 Challengers Sticker Capsule",
+        "zh_hans": "2021年斯德哥尔摩锦标赛挑战组印花胶囊",
+        "zh_hant": "Stockholm 2021 挑戰者貼紙轉蛋"
+      }
+    },
+    "326": {
+      "loot_list_id": 326,
+      "loot_list": "crate_sticker_pack_stockh2021_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4805,
+      "container_schema_name": "crate_sticker_pack_stockh2021_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_stockh2021_contenders",
+        "en": "Stockholm 2021 Contenders Sticker Capsule",
+        "zh_hans": "2021年斯德哥尔摩锦标赛竞争组印花胶囊",
+        "zh_hant": "Stockholm 2021 競爭者貼紙轉蛋"
+      }
+    },
+    "327": {
+      "loot_list_id": 327,
+      "loot_list": "crate_patch_pack_stockh2021_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4806,
+      "container_schema_name": "crate_patch_pack_stockh2021_legends",
+      "container_name": {
+        "token": "#CSGO_crate_patch_pack_stockh2021_legends",
+        "en": "Stockholm 2021 Legends Patch Pack",
+        "zh_hans": "2021年斯德哥尔摩锦标赛传奇组布章包",
+        "zh_hant": "Stockholm 2021 傳奇布章包"
+      }
+    },
+    "328": {
+      "loot_list_id": 328,
+      "loot_list": "crate_patch_pack_stockh2021_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4807,
+      "container_schema_name": "crate_patch_pack_stockh2021_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_patch_pack_stockh2021_challengers",
+        "en": "Stockholm 2021 Challengers Patch Pack",
+        "zh_hans": "2021年斯德哥尔摩锦标赛挑战组布章包",
+        "zh_hant": "Stockholm 2021 挑戰者布章包"
+      }
+    },
+    "329": {
+      "loot_list_id": 329,
+      "loot_list": "crate_patch_pack_stockh2021_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4808,
+      "container_schema_name": "crate_patch_pack_stockh2021_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_patch_pack_stockh2021_contenders",
+        "en": "Stockholm 2021 Contenders Patch Pack",
+        "zh_hans": "2021年斯德哥尔摩锦标赛竞争组布章包",
+        "zh_hant": "Stockholm 2021 競爭者布章包"
+      }
+    },
+    "330": {
+      "loot_list_id": 330,
+      "loot_list": "crate_stockh2021_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4809,
+      "container_schema_name": "crate_stockh2021_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_stockh2021_promo_de_inferno",
+        "en": "Stockholm 2021 Inferno Souvenir Package",
+        "zh_hans": "2021年斯德哥尔摩锦标赛炼狱小镇纪念包",
+        "zh_hant": "Stockholm 2021 Inferno 紀念包"
+      }
+    },
+    "331": {
+      "loot_list_id": 331,
+      "loot_list": "crate_stockh2021_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4810,
+      "container_schema_name": "crate_stockh2021_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_stockh2021_promo_de_mirage",
+        "en": "Stockholm 2021 Mirage Souvenir Package",
+        "zh_hans": "2021年斯德哥尔摩锦标赛荒漠迷城纪念包",
+        "zh_hant": "Stockholm 2021 Mirage 紀念包"
+      }
+    },
+    "332": {
+      "loot_list_id": 332,
+      "loot_list": "crate_stockh2021_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4811,
+      "container_schema_name": "crate_stockh2021_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_stockh2021_promo_de_dust2",
+        "en": "Stockholm 2021 Dust II Souvenir Package",
+        "zh_hans": "2021年斯德哥尔摩锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Stockholm 2021 Dust II 紀念包"
+      }
+    },
+    "333": {
+      "loot_list_id": 333,
+      "loot_list": "crate_stockh2021_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4812,
+      "container_schema_name": "crate_stockh2021_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_stockh2021_promo_de_overpass",
+        "en": "Stockholm 2021 Overpass Souvenir Package",
+        "zh_hans": "2021年斯德哥尔摩锦标赛死亡游乐园纪念包",
+        "zh_hant": "Stockholm 2021 Overpass 紀念包"
+      }
+    },
+    "334": {
+      "loot_list_id": 334,
+      "loot_list": "crate_stockh2021_promo_de_ancient",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4813,
+      "container_schema_name": "crate_stockh2021_promo_de_ancient",
+      "container_name": {
+        "token": "#CSGO_crate_stockh2021_promo_de_ancient",
+        "en": "Stockholm 2021 Ancient Souvenir Package",
+        "zh_hans": "2021年斯德哥尔摩锦标赛远古遗迹纪念包",
+        "zh_hant": "Stockholm 2021 Ancient 紀念品"
+      }
+    },
+    "335": {
+      "loot_list_id": 335,
+      "loot_list": "crate_stockh2021_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4814,
+      "container_schema_name": "crate_stockh2021_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_stockh2021_promo_de_nuke",
+        "en": "Stockholm 2021 Nuke Souvenir Package",
+        "zh_hans": "2021年斯德哥尔摩锦标赛核子危机纪念包",
+        "zh_hant": "Stockholm 2021 Nuke 紀念包"
+      }
+    },
+    "336": {
+      "loot_list_id": 336,
+      "loot_list": "crate_stockh2021_promo_de_vertigo",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4815,
+      "container_schema_name": "crate_stockh2021_promo_de_vertigo",
+      "container_name": {
+        "token": "#CSGO_crate_stockh2021_promo_de_vertigo",
+        "en": "Stockholm 2021 Vertigo Souvenir Package",
+        "zh_hans": "2021年斯德哥尔摩锦标赛殒命大厦纪念包",
+        "zh_hant": "Stockholm 2021 Vertigo 紀念品"
+      }
+    },
+    "337": {
+      "loot_list_id": 337,
+      "loot_list": "crate_signature_pack_stockh2021_group_players_collection_champions",
+      "exists_in_client_loot_lists": true
+    },
+    "338": {
+      "loot_list_id": 338,
+      "loot_list": "crate_signature_pack_stockh2021_group_players_collection_finalists",
+      "exists_in_client_loot_lists": true
+    },
+    "339": {
+      "loot_list_id": 339,
+      "loot_list": "crate_community_30",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4818,
+      "container_schema_name": "crate_community_30",
+      "container_name": {
+        "token": "#CSGO_crate_community_30",
+        "en": "Dreams & Nightmares Case",
+        "zh_hans": "梦魇武器箱",
+        "zh_hant": "夢境與夢魘武器箱"
+      }
+    },
+    "340": {
+      "loot_list_id": 340,
+      "loot_list": "crate_sticker_pack_spring2022_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "341": {
+      "loot_list_id": 341,
+      "loot_list": "crate_sticker_pack_antwerp2022_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4832,
+      "container_schema_name": "crate_sticker_pack_antwerp2022_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_antwerp2022_legends",
+        "en": "Antwerp 2022 Legends Sticker Capsule",
+        "zh_hans": "2022年安特卫普锦标赛传奇组印花胶囊",
+        "zh_hant": "Antwerp 2022 傳奇貼紙轉蛋"
+      }
+    },
+    "342": {
+      "loot_list_id": 342,
+      "loot_list": "crate_sticker_pack_antwerp2022_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4833,
+      "container_schema_name": "crate_sticker_pack_antwerp2022_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_antwerp2022_challengers",
+        "en": "Antwerp 2022 Challengers Sticker Capsule",
+        "zh_hans": "2022年安特卫普锦标赛挑战组印花胶囊",
+        "zh_hant": "Antwerp 2022 挑戰者貼紙轉蛋"
+      }
+    },
+    "343": {
+      "loot_list_id": 343,
+      "loot_list": "crate_sticker_pack_antwerp2022_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4834,
+      "container_schema_name": "crate_sticker_pack_antwerp2022_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_antwerp2022_contenders",
+        "en": "Antwerp 2022 Contenders Sticker Capsule",
+        "zh_hans": "2022年安特卫普锦标赛竞争组印花胶囊",
+        "zh_hant": "Antwerp 2022 競爭者貼紙轉蛋"
+      }
+    },
+    "344": {
+      "loot_list_id": 344,
+      "loot_list": "crate_antwerp2022_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4835,
+      "container_schema_name": "crate_antwerp2022_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_antwerp2022_promo_de_inferno",
+        "en": "Antwerp 2022 Inferno Souvenir Package",
+        "zh_hans": "2022年安特卫普锦标赛炼狱小镇纪念包",
+        "zh_hant": "Antwerp 2022 Inferno 紀念包"
+      }
+    },
+    "345": {
+      "loot_list_id": 345,
+      "loot_list": "crate_antwerp2022_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4836,
+      "container_schema_name": "crate_antwerp2022_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_antwerp2022_promo_de_mirage",
+        "en": "Antwerp 2022 Mirage Souvenir Package",
+        "zh_hans": "2022年安特卫普锦标赛荒漠迷城纪念包",
+        "zh_hant": "Antwerp 2022 Mirage 紀念包"
+      }
+    },
+    "346": {
+      "loot_list_id": 346,
+      "loot_list": "crate_antwerp2022_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4837,
+      "container_schema_name": "crate_antwerp2022_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_antwerp2022_promo_de_dust2",
+        "en": "Antwerp 2022 Dust II Souvenir Package",
+        "zh_hans": "2022年安特卫普锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Antwerp 2022 Dust II 紀念包"
+      }
+    },
+    "347": {
+      "loot_list_id": 347,
+      "loot_list": "crate_antwerp2022_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4838,
+      "container_schema_name": "crate_antwerp2022_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_antwerp2022_promo_de_overpass",
+        "en": "Antwerp 2022 Overpass Souvenir Package",
+        "zh_hans": "2022年安特卫普锦标赛死亡游乐园纪念包",
+        "zh_hant": "Antwerp 2022 Overpass 紀念包"
+      }
+    },
+    "348": {
+      "loot_list_id": 348,
+      "loot_list": "crate_antwerp2022_promo_de_ancient",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4839,
+      "container_schema_name": "crate_antwerp2022_promo_de_ancient",
+      "container_name": {
+        "token": "#CSGO_crate_antwerp2022_promo_de_ancient",
+        "en": "Antwerp 2022 Ancient Souvenir Package",
+        "zh_hans": "2022年安特卫普锦标赛远古遗迹纪念包",
+        "zh_hant": "Antwerp 2022 Ancient 紀念包"
+      }
+    },
+    "349": {
+      "loot_list_id": 349,
+      "loot_list": "crate_antwerp2022_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4840,
+      "container_schema_name": "crate_antwerp2022_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_antwerp2022_promo_de_nuke",
+        "en": "Antwerp 2022 Nuke Souvenir Package",
+        "zh_hans": "2022年安特卫普锦标赛核子危机纪念包",
+        "zh_hant": "Antwerp 2022 Nuke 紀念包"
+      }
+    },
+    "350": {
+      "loot_list_id": 350,
+      "loot_list": "crate_antwerp2022_promo_de_vertigo",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4841,
+      "container_schema_name": "crate_antwerp2022_promo_de_vertigo",
+      "container_name": {
+        "token": "#CSGO_crate_antwerp2022_promo_de_vertigo",
+        "en": "Antwerp 2022 Vertigo Souvenir Package",
+        "zh_hans": "2022年安特卫普锦标赛殒命大厦纪念包",
+        "zh_hant": "Antwerp 2022 Vertigo 紀念包"
+      }
+    },
+    "351": {
+      "loot_list_id": 351,
+      "loot_list": "crate_signature_pack_antwerp2022_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "352": {
+      "loot_list_id": 352,
+      "loot_list": "crate_signature_pack_antwerp2022_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "353": {
+      "loot_list_id": 353,
+      "loot_list": "crate_signature_pack_antwerp2022_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "354": {
+      "loot_list_id": 354,
+      "loot_list": "crate_signature_pack_antwerp2022_group_players_collection_champions",
+      "exists_in_client_loot_lists": true
+    },
+    "355": {
+      "loot_list_id": 355,
+      "loot_list": "crate_community_31",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4846,
+      "container_schema_name": "crate_community_31",
+      "container_name": {
+        "token": "#CSGO_crate_community_31",
+        "en": "Recoil Case",
+        "zh_hans": "反冲武器箱",
+        "zh_hant": "迅猛反擊武器箱"
+      }
+    },
+    "356": {
+      "loot_list_id": 356,
+      "loot_list": "crate_sticker_pack_csgo10_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "357": {
+      "loot_list_id": 357,
+      "loot_list": "crate_musickit_initiators_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "358": {
+      "loot_list_id": 358,
+      "loot_list": "crate_musickit_initiators_stattrak_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "359": {
+      "loot_list_id": 359,
+      "loot_list": "crate_sticker_pack_rio2022_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4857,
+      "container_schema_name": "crate_sticker_pack_rio2022_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_rio2022_legends",
+        "en": "Rio 2022 Legends Sticker Capsule",
+        "zh_hans": "2022年里约热内卢锦标赛传奇组印花胶囊",
+        "zh_hant": "Rio 2022 傳奇貼紙轉蛋"
+      }
+    },
+    "360": {
+      "loot_list_id": 360,
+      "loot_list": "crate_sticker_pack_rio2022_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4858,
+      "container_schema_name": "crate_sticker_pack_rio2022_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_rio2022_challengers",
+        "en": "Rio 2022 Challengers Sticker Capsule",
+        "zh_hans": "2022年里约热内卢锦标赛挑战组印花胶囊",
+        "zh_hant": "Rio 2022 挑戰者貼紙轉蛋"
+      }
+    },
+    "361": {
+      "loot_list_id": 361,
+      "loot_list": "crate_sticker_pack_rio2022_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4859,
+      "container_schema_name": "crate_sticker_pack_rio2022_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_rio2022_contenders",
+        "en": "Rio 2022 Contenders Sticker Capsule",
+        "zh_hans": "2022年里约热内卢锦标赛竞争组印花胶囊",
+        "zh_hant": "Rio 2022 競爭者貼紙轉蛋"
+      }
+    },
+    "362": {
+      "loot_list_id": 362,
+      "loot_list": "crate_rio2022_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4860,
+      "container_schema_name": "crate_rio2022_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_rio2022_promo_de_inferno",
+        "en": "Rio 2022 Inferno Souvenir Package",
+        "zh_hans": "2022年里约热内卢锦标赛炼狱小镇纪念包",
+        "zh_hant": "Rio 2022 Inferno 紀念包"
+      }
+    },
+    "363": {
+      "loot_list_id": 363,
+      "loot_list": "crate_rio2022_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4861,
+      "container_schema_name": "crate_rio2022_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_rio2022_promo_de_mirage",
+        "en": "Rio 2022 Mirage Souvenir Package",
+        "zh_hans": "2022年里约热内卢锦标赛荒漠迷城纪念包",
+        "zh_hant": "Rio 2022 Mirage 紀念包"
+      }
+    },
+    "364": {
+      "loot_list_id": 364,
+      "loot_list": "crate_rio2022_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4862,
+      "container_schema_name": "crate_rio2022_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_rio2022_promo_de_dust2",
+        "en": "Rio 2022 Dust II Souvenir Package",
+        "zh_hans": "2022年里约热内卢锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Rio 2022 Dust II 紀念包"
+      }
+    },
+    "365": {
+      "loot_list_id": 365,
+      "loot_list": "crate_rio2022_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4863,
+      "container_schema_name": "crate_rio2022_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_rio2022_promo_de_overpass",
+        "en": "Rio 2022 Overpass Souvenir Package",
+        "zh_hans": "2022年里约热内卢锦标赛死亡游乐园纪念包",
+        "zh_hant": "Rio 2022 Overpass 紀念包"
+      }
+    },
+    "366": {
+      "loot_list_id": 366,
+      "loot_list": "crate_rio2022_promo_de_ancient",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4864,
+      "container_schema_name": "crate_rio2022_promo_de_ancient",
+      "container_name": {
+        "token": "#CSGO_crate_rio2022_promo_de_ancient",
+        "en": "Rio 2022 Ancient Souvenir Package",
+        "zh_hans": "2022年里约热内卢锦标赛远古遗迹纪念包",
+        "zh_hant": "Rio 2022 Ancient 紀念包"
+      }
+    },
+    "367": {
+      "loot_list_id": 367,
+      "loot_list": "crate_rio2022_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4865,
+      "container_schema_name": "crate_rio2022_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_rio2022_promo_de_nuke",
+        "en": "Rio 2022 Nuke Souvenir Package",
+        "zh_hans": "2022年里约热内卢锦标赛核子危机纪念包",
+        "zh_hant": "Rio 2022 Nuke 紀念包"
+      }
+    },
+    "368": {
+      "loot_list_id": 368,
+      "loot_list": "crate_rio2022_promo_de_vertigo",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4866,
+      "container_schema_name": "crate_rio2022_promo_de_vertigo",
+      "container_name": {
+        "token": "#CSGO_crate_rio2022_promo_de_vertigo",
+        "en": "Rio 2022 Vertigo Souvenir Package",
+        "zh_hans": "2022年里约热内卢锦标赛殒命大厦纪念包",
+        "zh_hant": "Rio 2022 Vertigo 紀念包"
+      }
+    },
+    "369": {
+      "loot_list_id": 369,
+      "loot_list": "crate_signature_pack_rio2022_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "370": {
+      "loot_list_id": 370,
+      "loot_list": "crate_signature_pack_rio2022_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "371": {
+      "loot_list_id": 371,
+      "loot_list": "crate_signature_pack_rio2022_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "372": {
+      "loot_list_id": 372,
+      "loot_list": "crate_signature_pack_rio2022_group_players_collection_champions",
+      "exists_in_client_loot_lists": true
+    },
+    "373": {
+      "loot_list_id": 373,
+      "loot_list": "storageunit0_rio2022_generated_contents",
+      "exists_in_client_loot_lists": true
+    },
+    "374": {
+      "loot_list_id": 374,
+      "loot_list": "storageunit1_rio2022_generated_contents",
+      "exists_in_client_loot_lists": true
+    },
+    "375": {
+      "loot_list_id": 375,
+      "loot_list": "crate_sticker_pack_community2022_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "376": {
+      "loot_list_id": 376,
+      "loot_list": "crate_community_32",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4880,
+      "container_schema_name": "crate_community_32",
+      "container_name": {
+        "token": "#CSGO_crate_community_32",
+        "en": "Revolution Case",
+        "zh_hans": "变革武器箱",
+        "zh_hant": "革命武器箱"
+      }
+    },
+    "378": {
+      "loot_list_id": 378,
+      "loot_list": "set_anubis",
+      "exists_in_client_loot_lists": true
+    },
+    "379": {
+      "loot_list_id": 379,
+      "loot_list": "crate_sticker_pack_paris2023_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4890,
+      "container_schema_name": "crate_sticker_pack_paris2023_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_paris2023_legends",
+        "en": "Paris 2023 Legends Sticker Capsule",
+        "zh_hans": "2023年巴黎锦标赛传奇组印花胶囊",
+        "zh_hant": "Paris 2023 傳奇貼紙轉蛋"
+      }
+    },
+    "380": {
+      "loot_list_id": 380,
+      "loot_list": "crate_sticker_pack_paris2023_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4891,
+      "container_schema_name": "crate_sticker_pack_paris2023_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_paris2023_challengers",
+        "en": "Paris 2023 Challengers Sticker Capsule",
+        "zh_hans": "2023年巴黎锦标赛挑战组印花胶囊",
+        "zh_hant": "Paris 2023 挑戰者貼紙轉蛋"
+      }
+    },
+    "381": {
+      "loot_list_id": 381,
+      "loot_list": "crate_sticker_pack_paris2023_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4892,
+      "container_schema_name": "crate_sticker_pack_paris2023_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_paris2023_contenders",
+        "en": "Paris 2023 Contenders Sticker Capsule",
+        "zh_hans": "2023年巴黎锦标赛竞争组印花胶囊",
+        "zh_hant": "Paris 2023 競爭者貼紙轉蛋"
+      }
+    },
+    "382": {
+      "loot_list_id": 382,
+      "loot_list": "crate_paris2023_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4893,
+      "container_schema_name": "crate_paris2023_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_paris2023_promo_de_inferno",
+        "en": "Paris 2023 Inferno Souvenir Package",
+        "zh_hans": "2023年巴黎锦标赛炼狱小镇纪念包",
+        "zh_hant": "Paris 2023 Inferno 紀念包"
+      }
+    },
+    "383": {
+      "loot_list_id": 383,
+      "loot_list": "crate_paris2023_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4894,
+      "container_schema_name": "crate_paris2023_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_paris2023_promo_de_mirage",
+        "en": "Paris 2023 Mirage Souvenir Package",
+        "zh_hans": "2023年巴黎锦标赛荒漠迷城纪念包",
+        "zh_hant": "Paris 2023 Mirage 紀念包"
+      }
+    },
+    "384": {
+      "loot_list_id": 384,
+      "loot_list": "crate_paris2023_promo_de_anubis",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4895,
+      "container_schema_name": "crate_paris2023_promo_de_anubis",
+      "container_name": {
+        "token": "#CSGO_crate_paris2023_promo_de_anubis",
+        "en": "Paris 2023 Anubis Souvenir Package",
+        "zh_hans": "2023年巴黎锦标赛阿努比斯纪念包",
+        "zh_hant": "Paris 2023 Anubis 紀念包"
+      }
+    },
+    "385": {
+      "loot_list_id": 385,
+      "loot_list": "crate_paris2023_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4896,
+      "container_schema_name": "crate_paris2023_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_paris2023_promo_de_overpass",
+        "en": "Paris 2023 Overpass Souvenir Package",
+        "zh_hans": "2023年巴黎锦标赛死亡游乐园纪念包",
+        "zh_hant": "Paris 2023 Overpass 紀念包"
+      }
+    },
+    "386": {
+      "loot_list_id": 386,
+      "loot_list": "crate_paris2023_promo_de_ancient",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4897,
+      "container_schema_name": "crate_paris2023_promo_de_ancient",
+      "container_name": {
+        "token": "#CSGO_crate_paris2023_promo_de_ancient",
+        "en": "Paris 2023 Ancient Souvenir Package",
+        "zh_hans": "2023年巴黎锦标赛远古遗迹纪念包",
+        "zh_hant": "Paris 2023 Ancient 紀念包"
+      }
+    },
+    "387": {
+      "loot_list_id": 387,
+      "loot_list": "crate_paris2023_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4898,
+      "container_schema_name": "crate_paris2023_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_paris2023_promo_de_nuke",
+        "en": "Paris 2023 Nuke Souvenir Package",
+        "zh_hans": "2023年巴黎锦标赛核子危机纪念包",
+        "zh_hant": "Paris 2023 Nuke 紀念包"
+      }
+    },
+    "388": {
+      "loot_list_id": 388,
+      "loot_list": "crate_paris2023_promo_de_vertigo",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4899,
+      "container_schema_name": "crate_paris2023_promo_de_vertigo",
+      "container_name": {
+        "token": "#CSGO_crate_paris2023_promo_de_vertigo",
+        "en": "Paris 2023 Vertigo Souvenir Package",
+        "zh_hans": "2023年巴黎锦标赛殒命大厦纪念包",
+        "zh_hant": "Paris 2023 Vertigo 紀念包"
+      }
+    },
+    "389": {
+      "loot_list_id": 389,
+      "loot_list": "crate_signature_pack_paris2023_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "390": {
+      "loot_list_id": 390,
+      "loot_list": "crate_signature_pack_paris2023_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "391": {
+      "loot_list_id": 391,
+      "loot_list": "crate_signature_pack_paris2023_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "392": {
+      "loot_list_id": 392,
+      "loot_list": "crate_signature_pack_paris2023_group_players_collection_champions",
+      "exists_in_client_loot_lists": true
+    },
+    "393": {
+      "loot_list_id": 393,
+      "loot_list": "crate_community_33_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "394": {
+      "loot_list_id": 394,
+      "loot_list": "crate_sticker_pack_community_2024_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "396": {
+      "loot_list_id": 396,
+      "loot_list": "crate_musickit_nightmode_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "397": {
+      "loot_list_id": 397,
+      "loot_list": "crate_musickit_nightmode_stattrak_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "398": {
+      "loot_list_id": 398,
+      "loot_list": "crate_sticker_pack_cph2024_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4923,
+      "container_schema_name": "crate_sticker_pack_cph2024_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cph2024_legends",
+        "en": "Copenhagen 2024 Legends Sticker Capsule",
+        "zh_hans": "2024年哥本哈根锦标赛传奇组印花胶囊",
+        "zh_hant": "Copenhagen 2024 傳奇貼紙轉蛋"
+      }
+    },
+    "399": {
+      "loot_list_id": 399,
+      "loot_list": "crate_sticker_pack_cph2024_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4924,
+      "container_schema_name": "crate_sticker_pack_cph2024_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cph2024_challengers",
+        "en": "Copenhagen 2024 Challengers Sticker Capsule",
+        "zh_hans": "2024年哥本哈根锦标赛挑战组印花胶囊",
+        "zh_hant": "Copenhagen 2024 挑戰者貼紙轉蛋"
+      }
+    },
+    "400": {
+      "loot_list_id": 400,
+      "loot_list": "crate_sticker_pack_cph2024_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4925,
+      "container_schema_name": "crate_sticker_pack_cph2024_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cph2024_contenders",
+        "en": "Copenhagen 2024 Contenders Sticker Capsule",
+        "zh_hans": "2024年哥本哈根锦标赛竞争组印花胶囊",
+        "zh_hant": "Copenhagen 2024 競爭者貼紙轉蛋"
+      }
+    },
+    "401": {
+      "loot_list_id": 401,
+      "loot_list": "crate_cph2024_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4926,
+      "container_schema_name": "crate_cph2024_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_cph2024_promo_de_inferno",
+        "en": "Copenhagen 2024 Inferno Souvenir Package",
+        "zh_hans": "2024年哥本哈根锦标赛炼狱小镇纪念包",
+        "zh_hant": "Copenhagen 2024 Inferno 紀念包"
+      }
+    },
+    "402": {
+      "loot_list_id": 402,
+      "loot_list": "crate_cph2024_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4927,
+      "container_schema_name": "crate_cph2024_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_cph2024_promo_de_mirage",
+        "en": "Copenhagen 2024 Mirage Souvenir Package",
+        "zh_hans": "2024年哥本哈根锦标赛荒漠迷城纪念包",
+        "zh_hant": "Copenhagen 2024 Mirage 紀念包"
+      }
+    },
+    "403": {
+      "loot_list_id": 403,
+      "loot_list": "crate_cph2024_promo_de_anubis",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4928,
+      "container_schema_name": "crate_cph2024_promo_de_anubis",
+      "container_name": {
+        "token": "#CSGO_crate_cph2024_promo_de_anubis",
+        "en": "Copenhagen 2024 Anubis Souvenir Package",
+        "zh_hans": "2024年哥本哈根锦标赛阿努比斯纪念包",
+        "zh_hant": "Copenhagen 2024 Anubis 紀念包"
+      }
+    },
+    "404": {
+      "loot_list_id": 404,
+      "loot_list": "crate_cph2024_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4929,
+      "container_schema_name": "crate_cph2024_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_cph2024_promo_de_overpass",
+        "en": "Copenhagen 2024 Overpass Souvenir Package",
+        "zh_hans": "2024年哥本哈根锦标赛死亡游乐园纪念包",
+        "zh_hant": "Copenhagen 2024 Overpass 紀念包"
+      }
+    },
+    "405": {
+      "loot_list_id": 405,
+      "loot_list": "crate_cph2024_promo_de_ancient",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4930,
+      "container_schema_name": "crate_cph2024_promo_de_ancient",
+      "container_name": {
+        "token": "#CSGO_crate_cph2024_promo_de_ancient",
+        "en": "Copenhagen 2024 Ancient Souvenir Package",
+        "zh_hans": "2024年哥本哈根锦标赛远古遗迹纪念包",
+        "zh_hant": "Copenhagen 2024 Ancient 紀念包"
+      }
+    },
+    "406": {
+      "loot_list_id": 406,
+      "loot_list": "crate_cph2024_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4931,
+      "container_schema_name": "crate_cph2024_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_cph2024_promo_de_nuke",
+        "en": "Copenhagen 2024 Nuke Souvenir Package",
+        "zh_hans": "2024年哥本哈根锦标赛核子危机纪念包",
+        "zh_hant": "Copenhagen 2024 Nuke 紀念包"
+      }
+    },
+    "407": {
+      "loot_list_id": 407,
+      "loot_list": "crate_cph2024_promo_de_vertigo",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4932,
+      "container_schema_name": "crate_cph2024_promo_de_vertigo",
+      "container_name": {
+        "token": "#CSGO_crate_cph2024_promo_de_vertigo",
+        "en": "Copenhagen 2024 Vertigo Souvenir Package",
+        "zh_hans": "2024年哥本哈根锦标赛殒命大厦纪念包",
+        "zh_hant": "Copenhagen 2024 Vertigo 紀念包"
+      }
+    },
+    "408": {
+      "loot_list_id": 408,
+      "loot_list": "crate_signature_pack_cph2024_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "409": {
+      "loot_list_id": 409,
+      "loot_list": "crate_signature_pack_cph2024_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "410": {
+      "loot_list_id": 410,
+      "loot_list": "crate_signature_pack_cph2024_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "411": {
+      "loot_list_id": 411,
+      "loot_list": "crate_signature_pack_cph2024_group_players_collection_champions",
+      "exists_in_client_loot_lists": true
+    },
+    "412": {
+      "loot_list_id": 412,
+      "loot_list": "crate_community_34_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "413": {
+      "loot_list_id": 413,
+      "loot_list": "crate_musickit_masterminds2_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "414": {
+      "loot_list_id": 414,
+      "loot_list": "crate_musickit_masterminds2_stattrak_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "415": {
+      "loot_list_id": 415,
+      "loot_list": "crate_sticker_pack_sha2024_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4964,
+      "container_schema_name": "crate_sticker_pack_sha2024_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_sha2024_legends",
+        "en": "Shanghai 2024 Legends Sticker Capsule",
+        "zh_hans": "2024年上海锦标赛传奇组印花胶囊",
+        "zh_hant": "Shanghai 2024 傳奇貼紙轉蛋"
+      }
+    },
+    "416": {
+      "loot_list_id": 416,
+      "loot_list": "crate_sticker_pack_sha2024_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4965,
+      "container_schema_name": "crate_sticker_pack_sha2024_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_sha2024_challengers",
+        "en": "Shanghai 2024 Challengers Sticker Capsule",
+        "zh_hans": "2024年上海锦标赛挑战组印花胶囊",
+        "zh_hant": "Shanghai 2024 挑戰者貼紙轉蛋"
+      }
+    },
+    "417": {
+      "loot_list_id": 417,
+      "loot_list": "crate_sticker_pack_sha2024_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4966,
+      "container_schema_name": "crate_sticker_pack_sha2024_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_sha2024_contenders",
+        "en": "Shanghai 2024 Contenders Sticker Capsule",
+        "zh_hans": "2024年上海锦标赛竞争组印花胶囊",
+        "zh_hant": "Shanghai 2024 競爭者貼紙轉蛋"
+      }
+    },
+    "418": {
+      "loot_list_id": 418,
+      "loot_list": "crate_sha2024_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4967,
+      "container_schema_name": "crate_sha2024_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_sha2024_promo_de_inferno",
+        "en": "Shanghai 2024 Inferno Souvenir Package",
+        "zh_hans": "2024年上海锦标赛炼狱小镇纪念包",
+        "zh_hant": "Shanghai 2024 Inferno 紀念包"
+      }
+    },
+    "419": {
+      "loot_list_id": 419,
+      "loot_list": "crate_sha2024_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4968,
+      "container_schema_name": "crate_sha2024_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_sha2024_promo_de_mirage",
+        "en": "Shanghai 2024 Mirage Souvenir Package",
+        "zh_hans": "2024年上海锦标赛荒漠迷城纪念包",
+        "zh_hant": "Shanghai 2024 Mirage 紀念包"
+      }
+    },
+    "420": {
+      "loot_list_id": 420,
+      "loot_list": "crate_sha2024_promo_de_anubis",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4969,
+      "container_schema_name": "crate_sha2024_promo_de_anubis",
+      "container_name": {
+        "token": "#CSGO_crate_sha2024_promo_de_anubis",
+        "en": "Shanghai 2024 Anubis Souvenir Package",
+        "zh_hans": "2024年上海锦标赛阿努比斯纪念包",
+        "zh_hant": "Shanghai 2024 Anubis 紀念包"
+      }
+    },
+    "421": {
+      "loot_list_id": 421,
+      "loot_list": "crate_sha2024_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4970,
+      "container_schema_name": "crate_sha2024_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_sha2024_promo_de_dust2",
+        "en": "Shanghai 2024 Dust II Souvenir Package",
+        "zh_hans": "2024年上海锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Shanghai 2024 Dust II 紀念包"
+      }
+    },
+    "422": {
+      "loot_list_id": 422,
+      "loot_list": "crate_sha2024_promo_de_ancient",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4971,
+      "container_schema_name": "crate_sha2024_promo_de_ancient",
+      "container_name": {
+        "token": "#CSGO_crate_sha2024_promo_de_ancient",
+        "en": "Shanghai 2024 Ancient Souvenir Package",
+        "zh_hans": "2024年上海锦标赛远古遗迹纪念包",
+        "zh_hant": "Shanghai 2024 Ancient 紀念包"
+      }
+    },
+    "423": {
+      "loot_list_id": 423,
+      "loot_list": "crate_sha2024_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4972,
+      "container_schema_name": "crate_sha2024_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_sha2024_promo_de_nuke",
+        "en": "Shanghai 2024 Nuke Souvenir Package",
+        "zh_hans": "2024年上海锦标赛核子危机纪念包",
+        "zh_hant": "Shanghai 2024 Nuke 紀念包"
+      }
+    },
+    "424": {
+      "loot_list_id": 424,
+      "loot_list": "crate_sha2024_promo_de_vertigo",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 4973,
+      "container_schema_name": "crate_sha2024_promo_de_vertigo",
+      "container_name": {
+        "token": "#CSGO_crate_sha2024_promo_de_vertigo",
+        "en": "Shanghai 2024 Vertigo Souvenir Package",
+        "zh_hans": "2024年上海锦标赛殒命大厦纪念包",
+        "zh_hant": "Shanghai 2024 Vertigo 紀念包"
+      }
+    },
+    "425": {
+      "loot_list_id": 425,
+      "loot_list": "crate_signature_pack_sha2024_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "426": {
+      "loot_list_id": 426,
+      "loot_list": "crate_signature_pack_sha2024_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "427": {
+      "loot_list_id": 427,
+      "loot_list": "crate_signature_pack_sha2024_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "428": {
+      "loot_list_id": 428,
+      "loot_list": "crate_signature_pack_sha2024_group_players_collection_champions",
+      "exists_in_client_loot_lists": true
+    },
+    "430": {
+      "loot_list_id": 430,
+      "loot_list": "crate_community_35_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "431": {
+      "loot_list_id": 431,
+      "loot_list": "crate_sticker_pack_aus2025_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5117,
+      "container_schema_name": "crate_sticker_pack_aus2025_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_aus2025_legends",
+        "en": "Austin 2025 Legends Sticker Capsule",
+        "zh_hans": "2025年奥斯汀锦标赛传奇组印花胶囊",
+        "zh_hant": "Austin 2025 傳奇貼紙轉蛋"
+      }
+    },
+    "432": {
+      "loot_list_id": 432,
+      "loot_list": "crate_sticker_pack_aus2025_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5118,
+      "container_schema_name": "crate_sticker_pack_aus2025_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_aus2025_challengers",
+        "en": "Austin 2025 Challengers Sticker Capsule",
+        "zh_hans": "2025年奥斯汀锦标赛挑战组印花胶囊",
+        "zh_hant": "Austin 2025 挑戰者貼紙轉蛋"
+      }
+    },
+    "433": {
+      "loot_list_id": 433,
+      "loot_list": "crate_sticker_pack_aus2025_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5119,
+      "container_schema_name": "crate_sticker_pack_aus2025_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_aus2025_contenders",
+        "en": "Austin 2025 Contenders Sticker Capsule",
+        "zh_hans": "2025年奥斯汀锦标赛竞争组印花胶囊",
+        "zh_hant": "Austin 2025 競爭者貼紙轉蛋"
+      }
+    },
+    "434": {
+      "loot_list_id": 434,
+      "loot_list": "crate_aus2025_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5120,
+      "container_schema_name": "crate_aus2025_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_aus2025_promo_de_inferno",
+        "en": "Austin 2025 Inferno Souvenir Package",
+        "zh_hans": "2025年奥斯汀锦标赛炼狱小镇纪念包",
+        "zh_hant": "Austin 2025 Inferno 紀念包"
+      }
+    },
+    "435": {
+      "loot_list_id": 435,
+      "loot_list": "crate_aus2025_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5121,
+      "container_schema_name": "crate_aus2025_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_aus2025_promo_de_mirage",
+        "en": "Austin 2025 Mirage Souvenir Package",
+        "zh_hans": "2025年奥斯汀锦标赛荒漠迷城纪念包",
+        "zh_hant": "Austin 2025 Mirage 紀念包"
+      }
+    },
+    "436": {
+      "loot_list_id": 436,
+      "loot_list": "crate_aus2025_promo_de_anubis",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5122,
+      "container_schema_name": "crate_aus2025_promo_de_anubis",
+      "container_name": {
+        "token": "#CSGO_crate_aus2025_promo_de_anubis",
+        "en": "Austin 2025 Anubis Souvenir Package",
+        "zh_hans": "2025年奥斯汀锦标赛阿努比斯纪念包",
+        "zh_hant": "Austin 2025 Anubis 紀念包"
+      }
+    },
+    "437": {
+      "loot_list_id": 437,
+      "loot_list": "crate_aus2025_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5123,
+      "container_schema_name": "crate_aus2025_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_aus2025_promo_de_dust2",
+        "en": "Austin 2025 Dust II Souvenir Package",
+        "zh_hans": "2025年奥斯汀锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Austin 2025 Dust II 紀念包"
+      }
+    },
+    "438": {
+      "loot_list_id": 438,
+      "loot_list": "crate_aus2025_promo_de_ancient",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5124,
+      "container_schema_name": "crate_aus2025_promo_de_ancient",
+      "container_name": {
+        "token": "#CSGO_crate_aus2025_promo_de_ancient",
+        "en": "Austin 2025 Ancient Souvenir Package",
+        "zh_hans": "2025年奥斯汀锦标赛远古遗迹纪念包",
+        "zh_hant": "Austin 2025 Ancient 紀念包"
+      }
+    },
+    "439": {
+      "loot_list_id": 439,
+      "loot_list": "crate_aus2025_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5125,
+      "container_schema_name": "crate_aus2025_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_aus2025_promo_de_nuke",
+        "en": "Austin 2025 Nuke Souvenir Package",
+        "zh_hans": "2025年奥斯汀锦标赛核子危机纪念包",
+        "zh_hant": "Austin 2025 Nuke 紀念包"
+      }
+    },
+    "440": {
+      "loot_list_id": 440,
+      "loot_list": "crate_aus2025_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5126,
+      "container_schema_name": "crate_aus2025_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_aus2025_promo_de_train",
+        "en": "Austin 2025 Train Souvenir Package",
+        "zh_hans": "2025年奥斯汀锦标赛列车停放站纪念包",
+        "zh_hant": "Austin 2025 Train 紀念包"
+      }
+    },
+    "441": {
+      "loot_list_id": 441,
+      "loot_list": "crate_signature_pack_aus2025_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "442": {
+      "loot_list_id": 442,
+      "loot_list": "crate_signature_pack_aus2025_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "443": {
+      "loot_list_id": 443,
+      "loot_list": "crate_signature_pack_aus2025_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "444": {
+      "loot_list_id": 444,
+      "loot_list": "crate_signature_pack_aus2025_group_players_collection_champions",
+      "exists_in_client_loot_lists": true
+    },
+    "446": {
+      "loot_list_id": 446,
+      "loot_list": "crate_sticker_pack_warhammer_traitor_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "447": {
+      "loot_list_id": 447,
+      "loot_list": "crate_sticker_pack_warhammer_adeptus_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "448": {
+      "loot_list_id": 448,
+      "loot_list": "crate_sticker_pack_warhammer_imperium_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "449": {
+      "loot_list_id": 449,
+      "loot_list": "crate_sticker_pack_warhammer_xenos_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "450": {
+      "loot_list_id": 450,
+      "loot_list": "crate_musickit_deluge_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "451": {
+      "loot_list_id": 451,
+      "loot_list": "crate_musickit_deluge_stattrak_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    },
+    "454": {
+      "loot_list_id": 454,
+      "loot_list": "crate_sticker_pack_bud2025_legends",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5216,
+      "container_schema_name": "crate_sticker_pack_bud2025_legends",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_bud2025_legends",
+        "en": "Budapest 2025 Legends Sticker Capsule",
+        "zh_hans": "2025年布达佩斯锦标赛传奇组印花胶囊",
+        "zh_hant": "Budapest 2025 傳奇貼紙轉蛋"
+      }
+    },
+    "455": {
+      "loot_list_id": 455,
+      "loot_list": "crate_sticker_pack_bud2025_challengers",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5217,
+      "container_schema_name": "crate_sticker_pack_bud2025_challengers",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_bud2025_challengers",
+        "en": "Budapest 2025 Challengers Sticker Capsule",
+        "zh_hans": "2025年布达佩斯锦标赛挑战组印花胶囊",
+        "zh_hant": "Budapest 2025 挑戰者貼紙轉蛋"
+      }
+    },
+    "456": {
+      "loot_list_id": 456,
+      "loot_list": "crate_sticker_pack_bud2025_contenders",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5218,
+      "container_schema_name": "crate_sticker_pack_bud2025_contenders",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_bud2025_contenders",
+        "en": "Budapest 2025 Contenders Sticker Capsule",
+        "zh_hans": "2025年布达佩斯锦标赛竞争组印花胶囊",
+        "zh_hant": "Budapest 2025 競爭者貼紙轉蛋"
+      }
+    },
+    "457": {
+      "loot_list_id": 457,
+      "loot_list": "crate_bud2025_promo_de_inferno",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5219,
+      "container_schema_name": "crate_bud2025_promo_de_inferno",
+      "container_name": {
+        "token": "#CSGO_crate_bud2025_promo_de_inferno",
+        "en": "Budapest 2025 Inferno Souvenir Package",
+        "zh_hans": "2025年布达佩斯锦标赛炼狱小镇纪念包",
+        "zh_hant": "Budapest 2025 Inferno 紀念包"
+      }
+    },
+    "458": {
+      "loot_list_id": 458,
+      "loot_list": "crate_bud2025_promo_de_mirage",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5220,
+      "container_schema_name": "crate_bud2025_promo_de_mirage",
+      "container_name": {
+        "token": "#CSGO_crate_bud2025_promo_de_mirage",
+        "en": "Budapest 2025 Mirage Souvenir Package",
+        "zh_hans": "2025年布达佩斯锦标赛荒漠迷城纪念包",
+        "zh_hant": "Budapest 2025 Mirage 紀念包"
+      }
+    },
+    "459": {
+      "loot_list_id": 459,
+      "loot_list": "crate_bud2025_promo_de_overpass",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5221,
+      "container_schema_name": "crate_bud2025_promo_de_overpass",
+      "container_name": {
+        "token": "#CSGO_crate_bud2025_promo_de_overpass",
+        "en": "Budapest 2025 Overpass Souvenir Package",
+        "zh_hans": "2025年布达佩斯锦标赛死亡游乐园纪念包",
+        "zh_hant": "Budapest 2025 Overpass 紀念包"
+      }
+    },
+    "460": {
+      "loot_list_id": 460,
+      "loot_list": "crate_bud2025_promo_de_dust2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5222,
+      "container_schema_name": "crate_bud2025_promo_de_dust2",
+      "container_name": {
+        "token": "#CSGO_crate_bud2025_promo_de_dust2",
+        "en": "Budapest 2025 Dust II Souvenir Package",
+        "zh_hans": "2025年布达佩斯锦标赛炙热沙城 II 纪念包",
+        "zh_hant": "Budapest 2025 Dust II 紀念包"
+      }
+    },
+    "461": {
+      "loot_list_id": 461,
+      "loot_list": "crate_bud2025_promo_de_ancient",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5223,
+      "container_schema_name": "crate_bud2025_promo_de_ancient",
+      "container_name": {
+        "token": "#CSGO_crate_bud2025_promo_de_ancient",
+        "en": "Budapest 2025 Ancient Souvenir Package",
+        "zh_hans": "2025年布达佩斯锦标赛远古遗迹纪念包",
+        "zh_hant": "Budapest 2025 Ancient 紀念包"
+      }
+    },
+    "462": {
+      "loot_list_id": 462,
+      "loot_list": "crate_bud2025_promo_de_nuke",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5224,
+      "container_schema_name": "crate_bud2025_promo_de_nuke",
+      "container_name": {
+        "token": "#CSGO_crate_bud2025_promo_de_nuke",
+        "en": "Budapest 2025 Nuke Souvenir Package",
+        "zh_hans": "2025年布达佩斯锦标赛核子危机纪念包",
+        "zh_hant": "Budapest 2025 Nuke 紀念包"
+      }
+    },
+    "463": {
+      "loot_list_id": 463,
+      "loot_list": "crate_bud2025_promo_de_train",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5225,
+      "container_schema_name": "crate_bud2025_promo_de_train",
+      "container_name": {
+        "token": "#CSGO_crate_bud2025_promo_de_train",
+        "en": "Budapest 2025 Train Souvenir Package",
+        "zh_hans": "2025年布达佩斯锦标赛列车停放站纪念包",
+        "zh_hant": "Budapest 2025 Train 紀念包"
+      }
+    },
+    "464": {
+      "loot_list_id": 464,
+      "loot_list": "crate_signature_pack_bud2025_group_players_collection_legends",
+      "exists_in_client_loot_lists": true
+    },
+    "465": {
+      "loot_list_id": 465,
+      "loot_list": "crate_signature_pack_bud2025_group_players_collection_challengers",
+      "exists_in_client_loot_lists": true
+    },
+    "466": {
+      "loot_list_id": 466,
+      "loot_list": "crate_signature_pack_bud2025_group_players_collection_contenders",
+      "exists_in_client_loot_lists": true
+    },
+    "467": {
+      "loot_list_id": 467,
+      "loot_list": "crate_signature_pack_bud2025_group_players_collection_champions",
+      "exists_in_client_loot_lists": true
+    },
+    "468": {
+      "loot_list_id": 468,
+      "loot_list": "set_community_37",
+      "exists_in_client_loot_lists": true
+    },
+    "469": {
+      "loot_list_id": 469,
+      "loot_list": "crate_sticker_pack_cologne2026_orgs",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5317,
+      "container_schema_name": "crate_sticker_pack_cologne2026_orgs",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cologne2026_orgs",
+        "en": "Cologne 2026 Team Sticker Capsule",
+        "zh_hans": null,
+        "zh_hant": "Cologne 2026 隊伍貼紙轉蛋"
+      }
+    },
+    "470": {
+      "loot_list_id": 470,
+      "loot_list": "crate_signature_pack_cologne2026_group_players",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5318,
+      "container_schema_name": "crate_signature_pack_cologne2026_group_players",
+      "container_name": {
+        "token": "#CSGO_crate_signature_pack_cologne2026_group_players",
+        "en": "Cologne 2026 Autograph Capsule",
+        "zh_hans": null,
+        "zh_hant": "Cologne 2026 簽名轉蛋"
+      }
+    },
+    "471": {
+      "loot_list_id": 471,
+      "loot_list": "crate_sticker_pack_cologne2026_all",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5316,
+      "container_schema_name": "crate_sticker_pack_cologne2026_all",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cologne2026_all",
+        "en": "Cologne 2026 Sticker Capsule",
+        "zh_hans": null,
+        "zh_hant": "Cologne 2026 貼紙轉蛋"
+      }
+    },
+    "472": {
+      "loot_list_id": 472,
+      "loot_list": "crate_highlights_pack_cologne2026_1",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5323,
+      "container_schema_name": "crate_highlights_pack_cologne2026_1",
+      "container_name": {
+        "token": "#keychain_kc_cologne2026",
+        "en": "Cologne 2026 Highlight",
+        "zh_hans": "2026年科隆锦标赛高光时刻",
+        "zh_hant": "Cologne 2026 精彩片段"
+      }
+    },
+    "473": {
+      "loot_list_id": 473,
+      "loot_list": "crate_highlights_pack_cologne2026_2",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5324,
+      "container_schema_name": "crate_highlights_pack_cologne2026_2",
+      "container_name": {
+        "token": "#keychain_kc_cologne2026",
+        "en": "Cologne 2026 Highlight",
+        "zh_hans": "2026年科隆锦标赛高光时刻",
+        "zh_hant": "Cologne 2026 精彩片段"
+      }
+    },
+    "474": {
+      "loot_list_id": 474,
+      "loot_list": "crate_highlights_pack_cologne2026_3",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5325,
+      "container_schema_name": "crate_highlights_pack_cologne2026_3",
+      "container_name": {
+        "token": "#keychain_kc_cologne2026",
+        "en": "Cologne 2026 Highlight",
+        "zh_hans": "2026年科隆锦标赛高光时刻",
+        "zh_hant": "Cologne 2026 精彩片段"
+      }
+    },
+    "475": {
+      "loot_list_id": 475,
+      "loot_list": "crate_highlights_pack_cologne2026_4",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5326,
+      "container_schema_name": "crate_highlights_pack_cologne2026_4",
+      "container_name": {
+        "token": "#keychain_kc_cologne2026",
+        "en": "Cologne 2026 Highlight",
+        "zh_hans": "2026年科隆锦标赛高光时刻",
+        "zh_hant": "Cologne 2026 精彩片段"
+      }
+    },
+    "476": {
+      "loot_list_id": 476,
+      "loot_list": "crate_highlights_pack_cologne2026_5",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5327,
+      "container_schema_name": "crate_highlights_pack_cologne2026_5",
+      "container_name": {
+        "token": "#keychain_kc_cologne2026",
+        "en": "Cologne 2026 Highlight",
+        "zh_hans": "2026年科隆锦标赛高光时刻",
+        "zh_hant": "Cologne 2026 精彩片段"
+      }
+    },
+    "477": {
+      "loot_list_id": 477,
+      "loot_list": "crate_highlights_pack_cologne2026_6",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5328,
+      "container_schema_name": "crate_highlights_pack_cologne2026_6",
+      "container_name": {
+        "token": "#keychain_kc_cologne2026",
+        "en": "Cologne 2026 Highlight",
+        "zh_hans": "2026年科隆锦标赛高光时刻",
+        "zh_hant": "Cologne 2026 精彩片段"
+      }
+    },
+    "478": {
+      "loot_list_id": 478,
+      "loot_list": "crate_sticker_pack_cologne2026_champion",
+      "exists_in_client_loot_lists": true,
+      "container_defidx": 5329,
+      "container_schema_name": "crate_sticker_pack_cologne2026_champion",
+      "container_name": {
+        "token": "#CSGO_crate_sticker_pack_cologne2026_all",
+        "en": "Cologne 2026 Sticker Capsule",
+        "zh_hans": null,
+        "zh_hant": "Cologne 2026 貼紙轉蛋"
+      }
+    },
+    "479": {
+      "loot_list_id": 479,
+      "loot_list": "crate_sticker_pack_jackass_capsule_lootlist",
+      "exists_in_client_loot_lists": true
+    }
+  }
+}

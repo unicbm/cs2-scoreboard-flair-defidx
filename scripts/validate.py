@@ -25,10 +25,14 @@ NUMERIC_DATASETS = {
     "keychains.json": "keychain_id",
     "pro-players.json": "player_id",
     "pro-teams.json": "team_id",
+    "revolving-loot-lists.json": "loot_list_id",
+    "econ-attributes.json": "attribute_id",
 }
 KEYED_DATASETS = {
+    "weapon-skins.json": "key",
     "graffiti-tints.json": "id",
     "item-sets.json": "schema_name",
+    "loot-lists.json": "name",
 }
 
 
@@ -152,6 +156,63 @@ def validate_summary(path: Path, datasets: dict[str, dict[str, Any]]) -> None:
         raise AssertionError("summary sticker_kit_categories do not match sticker-kits.json")
 
 
+def validate_weapon_skins(datasets: dict[str, dict[str, Any]]) -> None:
+    weapon_skins = datasets["weapon-skins.json"]["items"]
+    item_definitions = datasets["item-definitions.json"]["items"]
+    paint_kits = datasets["paint-kits.json"]["items"]
+    for key, item in weapon_skins.items():
+        expected_key = f"{item.get('weapon_schema')}|{item.get('paint_schema')}"
+        if key != expected_key:
+            raise AssertionError(f"weapon-skins:{key}: key mismatch")
+        if item.get("token") != f"[{item.get('paint_schema')}]{item.get('weapon_schema')}":
+            raise AssertionError(f"weapon-skins:{key}: token mismatch")
+        if str(item.get("weapon_defidx")) not in item_definitions:
+            raise AssertionError(f"weapon-skins:{key}: missing weapon defidx")
+        if str(item.get("paint_kit")) not in paint_kits:
+            raise AssertionError(f"weapon-skins:{key}: missing paint kit")
+
+
+def validate_loot_lists(datasets: dict[str, dict[str, Any]]) -> None:
+    loot_lists = datasets["loot-lists.json"]["items"]
+    weapon_skins = datasets["weapon-skins.json"]["items"]
+    item_definitions = datasets["item-definitions.json"]["items"]
+    paint_kits = datasets["paint-kits.json"]["items"]
+    sticker_kits = datasets["sticker-kits.json"]["items"]
+    music_definitions = datasets["music-definitions.json"]["items"]
+
+    for list_name, loot_list in loot_lists.items():
+        entries = loot_list.get("entries")
+        if not isinstance(entries, list):
+            raise AssertionError(f"loot-lists:{list_name}: entries must be a list")
+        if loot_list.get("entry_count") != len(entries):
+            raise AssertionError(f"loot-lists:{list_name}: entry_count mismatch")
+        for entry in entries:
+            if not isinstance(entry, dict):
+                raise AssertionError(f"loot-lists:{list_name}: entry must be an object")
+            entry_type = entry.get("entry_type")
+            if entry_type == "weapon_skin" and entry.get("combo_key") not in weapon_skins:
+                raise AssertionError(f"loot-lists:{list_name}: missing weapon skin combo {entry.get('combo_key')}")
+            if entry_type == "paint_kit" and str(entry.get("paint_kit")) not in paint_kits:
+                raise AssertionError(f"loot-lists:{list_name}: missing paint kit {entry.get('paint_kit')}")
+            if entry_type == "sticker_kit" and str(entry.get("sticker_id")) not in sticker_kits:
+                raise AssertionError(f"loot-lists:{list_name}: missing sticker kit {entry.get('sticker_id')}")
+            if entry_type == "item_definition" and str(entry.get("defidx")) not in item_definitions:
+                raise AssertionError(f"loot-lists:{list_name}: missing item defidx {entry.get('defidx')}")
+            if entry_type == "music_kit" and str(entry.get("music_kit_id")) not in music_definitions:
+                raise AssertionError(f"loot-lists:{list_name}: missing music kit {entry.get('music_kit_id')}")
+            if entry_type == "loot_list" and entry.get("loot_list") not in loot_lists:
+                raise AssertionError(f"loot-lists:{list_name}: missing nested loot list {entry.get('loot_list')}")
+
+    for key, item in datasets["revolving-loot-lists.json"]["items"].items():
+        loot_list = item.get("loot_list")
+        if item.get("exists_in_client_loot_lists") is True and loot_list not in loot_lists:
+            raise AssertionError(f"revolving-loot-lists:{key}: missing client loot list {loot_list}")
+        if item.get("exists_in_client_loot_lists") is False and loot_list in loot_lists:
+            raise AssertionError(f"revolving-loot-lists:{key}: unexpected missing flag for {loot_list}")
+        if "container_defidx" in item and str(item["container_defidx"]) not in item_definitions:
+            raise AssertionError(f"revolving-loot-lists:{key}: missing container defidx")
+
+
 def validate_cross_refs(full_flair: dict[str, Any], item_definitions: dict[str, Any]) -> None:
     flair_keys = set(full_flair["items"])
     item_flair_keys = {
@@ -179,6 +240,8 @@ def main() -> None:
     full_flair = validate_full_flair(args.data_dir / "scoreboard-flair-defidx.json")
     validate_compact(args.data_dir / "scoreboard-flair-defidx.compact.json", full_flair)
     validate_cross_refs(full_flair, datasets["item-definitions.json"])
+    validate_weapon_skins(datasets)
+    validate_loot_lists(datasets)
     validate_summary(args.data_dir / "summary.json", datasets)
 
     total = sum(dataset["count"] for dataset in datasets.values())

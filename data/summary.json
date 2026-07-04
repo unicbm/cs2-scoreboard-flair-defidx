@@ -57,6 +57,7 @@
   },
   "counts": {
     "item_definitions": 2011,
+    "weapon_skins": 1422,
     "paint_kits": 1447,
     "sticker_kits": 11155,
     "music_definitions": 101,
@@ -64,7 +65,10 @@
     "graffiti_tints": 19,
     "pro_players": 646,
     "pro_teams": 144,
-    "item_sets": 95
+    "item_sets": 95,
+    "loot_lists": 2477,
+    "revolving_loot_lists": 470,
+    "econ_attributes": 279
   },
   "item_definition_categories": {
     "agent": 141,

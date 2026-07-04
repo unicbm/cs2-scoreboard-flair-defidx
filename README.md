@@ -8,6 +8,7 @@ This repository started as a scoreboard flair / medal `defidx` map. It now keeps
 
 - [`data/summary.json`](data/summary.json): snapshot metadata, counts, and category summaries.
 - [`data/item-definitions.json`](data/item-definitions.json): item definition indices (`defidx`) for weapons, knives, gloves, agents, containers, tools, collectibles, map tokens, and other schema items.
+- [`data/weapon-skins.json`](data/weapon-skins.json): resolved weapon + paint kit combinations derived from item set and loot list tokens.
 - [`data/paint-kits.json`](data/paint-kits.json): paint kit IDs used by weapon finishes.
 - [`data/sticker-kits.json`](data/sticker-kits.json): sticker, patch, graffiti spray, team sticker, and autograph IDs.
 - [`data/music-definitions.json`](data/music-definitions.json): music kit IDs.
@@ -16,6 +17,9 @@ This repository started as a scoreboard flair / medal `defidx` map. It now keeps
 - [`data/pro-players.json`](data/pro-players.json): tournament pro player IDs.
 - [`data/pro-teams.json`](data/pro-teams.json): tournament team IDs.
 - [`data/item-sets.json`](data/item-sets.json): item set / collection identifiers.
+- [`data/loot-lists.json`](data/loot-lists.json): CS2 client loot lists with parsed references where IDs can be resolved.
+- [`data/revolving-loot-lists.json`](data/revolving-loot-lists.json): revolving loot list IDs mapped to client loot list names.
+- [`data/econ-attributes.json`](data/econ-attributes.json): econ attribute IDs and schema classes.
 - [`data/scoreboard-flair-defidx.json`](data/scoreboard-flair-defidx.json): compatibility table for scoreboard flair values.
 - [`data/scoreboard-flair-defidx.compact.json`](data/scoreboard-flair-defidx.compact.json): compact flair lookup table for UI/tools.
 
@@ -26,6 +30,7 @@ Current counts:
 | File | Count |
 | --- | ---: |
 | `item-definitions.json` | 2011 |
+| `weapon-skins.json` | 1422 |
 | `paint-kits.json` | 1447 |
 | `sticker-kits.json` | 11155 |
 | `music-definitions.json` | 101 |
@@ -34,6 +39,9 @@ Current counts:
 | `pro-players.json` | 646 |
 | `pro-teams.json` | 144 |
 | `item-sets.json` | 95 |
+| `loot-lists.json` | 2477 |
+| `revolving-loot-lists.json` | 470 |
+| `econ-attributes.json` | 279 |
 | `scoreboard-flair-defidx.json` | 621 |
 
 ## ID Spaces
@@ -45,9 +53,11 @@ These values are not one global enum. Treat each file as a separate ID space:
 - `sticker_id` identifies a sticker, patch, graffiti spray, or autograph kit.
 - `music_kit_id` identifies a music kit.
 - `keychain_id` identifies a weapon charm / keychain.
+- `attribute_id` identifies an econ attribute definition.
+- `loot_list_id` identifies a revolving loot list mapping; normal client loot lists are keyed by list name.
 - `player_id` and `team_id` identify tournament metadata used by some sticker/event items.
 
-See [`docs/id-spaces.md`](docs/id-spaces.md) for details.
+Relationship files such as `weapon-skins.json` intentionally combine multiple domains. See [`docs/id-spaces.md`](docs/id-spaces.md) for details.
 
 ## Scoreboard Flair
 
