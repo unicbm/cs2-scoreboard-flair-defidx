@@ -4,6 +4,7 @@
   "snapshot_date": "2026-07-04",
   "source": {
     "game": "Counter-Strike 2",
+    "snapshot_date": "2026-07-04",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -22,6 +23,7 @@
       "VersionDate": "Jul 03 2026",
       "VersionTime": "11:45:52"
     },
+    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted.",
     "entries": {
       "scripts/items/items_game.txt": {
         "archive": 258,
@@ -52,8 +54,7 @@
         "crc32": 3873298885
       }
     },
-    "rule": "Include item definitions whose resolved inv_display_slot, flexible_loadout_slot, or flexible_loadout_category is flair0. Value 0 is reserved as a clear/no-flair sentinel and is not included as an item.",
-    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
+    "rule": "Include item definitions whose resolved inv_display_slot, flexible_loadout_slot, or flexible_loadout_category is flair0. Value 0 is reserved as a clear/no-flair sentinel and is not included as an item."
   },
   "count": 621,
   "id_ranges": [

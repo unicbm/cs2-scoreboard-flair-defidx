@@ -1,0 +1,2576 @@
+{
+  "name": "cs2-econ-id-index/keychains",
+  "description": "CS2 weapon charm / keychain IDs.",
+  "snapshot_date": "2026-07-04",
+  "id_space": "keychain_id",
+  "source": {
+    "game": "Counter-Strike 2",
+    "snapshot_date": "2026-07-04",
+    "vpk_dir": "game/csgo/pak01_dir.vpk",
+    "schema_entry": "scripts/items/items_game.txt",
+    "localization_entries": [
+      "resource/csgo_english.txt",
+      "resource/csgo_schinese.txt",
+      "resource/csgo_tchinese.txt"
+    ],
+    "steam_inf": {
+      "ClientVersion": "2000860",
+      "ServerVersion": "2000860",
+      "PatchVersion": "1.41.6.7",
+      "ProductName": "cs2",
+      "appID": "730",
+      "ServerAppID": "2347773",
+      "SourceRevision": "10797849",
+      "VersionDate": "Jul 03 2026",
+      "VersionTime": "11:45:52"
+    },
+    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
+  },
+  "count": 143,
+  "id_ranges": [
+    [
+      1,
+      33
+    ],
+    [
+      36,
+      145
+    ]
+  ],
+  "items": {
+    "1": {
+      "keychain_id": 1,
+      "schema_name": "kc_missinglink_ava",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_ava",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_ava.vmdl"
+    },
+    "2": {
+      "keychain_id": 2,
+      "schema_name": "kc_missinglink_banana",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_banana",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_banana.vmdl"
+    },
+    "3": {
+      "keychain_id": 3,
+      "schema_name": "kc_missinglink_cat",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_cat",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_cat.vmdl"
+    },
+    "4": {
+      "keychain_id": 4,
+      "schema_name": "kc_missinglink_catbeach",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_catbeach",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_catbeach.vmdl"
+    },
+    "5": {
+      "keychain_id": 5,
+      "schema_name": "kc_missinglink_chicken",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_chicken",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_chicken.vmdl"
+    },
+    "6": {
+      "keychain_id": 6,
+      "schema_name": "kc_missinglink_guerilla",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_guerilla",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_guerilla.vmdl"
+    },
+    "7": {
+      "keychain_id": 7,
+      "schema_name": "kc_missinglink_howl",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_howl",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_howl.vmdl"
+    },
+    "8": {
+      "keychain_id": 8,
+      "schema_name": "kc_missinglink_kev",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_kev",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_kev.vmdl"
+    },
+    "9": {
+      "keychain_id": 9,
+      "schema_name": "kc_missinglink_monster",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_monster",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_monster.vmdl"
+    },
+    "10": {
+      "keychain_id": 10,
+      "schema_name": "kc_missinglink_sam_catchup",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_sam_catchup",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_sam_catchup.vmdl"
+    },
+    "11": {
+      "keychain_id": 11,
+      "schema_name": "kc_missinglink_sam_diamond",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_sam_diamond",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_sam_diamond.vmdl"
+    },
+    "12": {
+      "keychain_id": 12,
+      "schema_name": "kc_missinglink_sam_salty",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_sam_salty",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_sam_salty.vmdl"
+    },
+    "13": {
+      "keychain_id": 13,
+      "schema_name": "kc_missinglink_sam_shape",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_sam_shape",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_sam_shape.vmdl"
+    },
+    "14": {
+      "keychain_id": 14,
+      "schema_name": "kc_missinglink_sam_toile",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_sam_toile",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_sam_toile.vmdl"
+    },
+    "15": {
+      "keychain_id": 15,
+      "schema_name": "kc_missinglink_sas",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_sas",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_sas.vmdl"
+    },
+    "16": {
+      "keychain_id": 16,
+      "schema_name": "kc_missinglink_wurst",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_wurst",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_wurst.vmdl"
+    },
+    "17": {
+      "keychain_id": 17,
+      "schema_name": "kc_wpn_ak_base",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_ak_base",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_ak_base.vmdl"
+    },
+    "18": {
+      "keychain_id": 18,
+      "schema_name": "kc_wpn_ak_jelly",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_ak_jelly",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_ak_jelly.vmdl"
+    },
+    "19": {
+      "keychain_id": 19,
+      "schema_name": "kc_wpn_awp_plastic",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_awp_plastic",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_awp_plastic.vmdl"
+    },
+    "20": {
+      "keychain_id": 20,
+      "schema_name": "kc_wpn_awp_spoon",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_awp_spoon",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_awp_spoon.vmdl"
+    },
+    "21": {
+      "keychain_id": 21,
+      "schema_name": "kc_wpn_ctknife_gold",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_ctknife_gold",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_ctknife_gold.vmdl"
+    },
+    "22": {
+      "keychain_id": 22,
+      "schema_name": "kc_wpn_ctknife_wood",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_ctknife_wood",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_ctknife_wood.vmdl"
+    },
+    "23": {
+      "keychain_id": 23,
+      "schema_name": "kc_wpn_m4a1s_comic",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_m4a1s_comic",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_m4a1s_comic.vmdl"
+    },
+    "24": {
+      "keychain_id": 24,
+      "schema_name": "kc_wpn_m4a1s_ss",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_m4a1s_ss",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_m4a1s_ss.vmdl"
+    },
+    "25": {
+      "keychain_id": 25,
+      "schema_name": "kc_wpn_mac10_glitter",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_mac10_glitter",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_mac10_glitter.vmdl"
+    },
+    "26": {
+      "keychain_id": 26,
+      "schema_name": "kc_wpn_mac10_tile",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_mac10_tile",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_mac10_tile.vmdl"
+    },
+    "27": {
+      "keychain_id": 27,
+      "schema_name": "kc_wpn_tec9_cap",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_tec9_cap",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_tec9_cap.vmdl"
+    },
+    "28": {
+      "keychain_id": 28,
+      "schema_name": "kc_wpn_tec9_magma",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_tec9_magma",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_tec9_magma.vmdl"
+    },
+    "29": {
+      "keychain_id": 29,
+      "schema_name": "kc_wpn_tknife_crystal",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_tknife_crystal",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_tknife_crystal.vmdl"
+    },
+    "30": {
+      "keychain_id": 30,
+      "schema_name": "kc_wpn_tknife_gold",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_tknife_gold",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_tknife_gold.vmdl"
+    },
+    "31": {
+      "keychain_id": 31,
+      "schema_name": "kc_wpn_usp_jewel",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_usp_jewel",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_usp_jewel.vmdl"
+    },
+    "32": {
+      "keychain_id": 32,
+      "schema_name": "kc_wpn_usp_yarn",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/weapon_1/kc_wpn_usp_yarn",
+      "pedestal_display_model": "weapons/keychains/weapon_1/vmdl/kc_wpn_usp_yarn.vmdl"
+    },
+    "33": {
+      "keychain_id": 33,
+      "schema_name": "kc_missinglink_bigfoot",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink/kc_missinglink_bigfoot",
+      "pedestal_display_model": "weapons/keychains/missinglink/vmdl/kc_missinglink_bigfoot.vmdl"
+    },
+    "36": {
+      "keychain_id": 36,
+      "schema_name": "kc_aus2025",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/aus2025/kc_aus2025",
+      "pedestal_display_model": "weapons/keychains/aus2025/kc_aus2025.vmdl"
+    },
+    "37": {
+      "keychain_id": 37,
+      "schema_name": "kc_sticker_display_case",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "common",
+      "image_inventory": "econ/keychains/sticker_display_case/kc_sticker_display_case",
+      "pedestal_display_model": "weapons/keychains/sticker_display_case/kc_sticker_display_case.vmdl"
+    },
+    "38": {
+      "keychain_id": 38,
+      "schema_name": "kc_missinglink_ancientcurse",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_ancientcurse",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "39": {
+      "keychain_id": 39,
+      "schema_name": "kc_missinglink_babyserpent",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_babyserpent",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "40": {
+      "keychain_id": 40,
+      "schema_name": "kc_missinglink_basketball",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_basketball",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "41": {
+      "keychain_id": 41,
+      "schema_name": "kc_missinglink_bodybag",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_bodybag",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "42": {
+      "keychain_id": 42,
+      "schema_name": "kc_missinglink_cactus",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_cactus",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "43": {
+      "keychain_id": 43,
+      "schema_name": "kc_missinglink_charmburger",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_charmburger",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "44": {
+      "keychain_id": 44,
+      "schema_name": "kc_missinglink_cigar",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_cigar",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "45": {
+      "keychain_id": 45,
+      "schema_name": "kc_missinglink_cthulhu",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_cthulhu",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "46": {
+      "keychain_id": 46,
+      "schema_name": "kc_missinglink_happy",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_happy",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "47": {
+      "keychain_id": 47,
+      "schema_name": "kc_missinglink_lilhothead",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_lilhothead",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "48": {
+      "keychain_id": 48,
+      "schema_name": "kc_missinglink_lillol",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_lillol",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "49": {
+      "keychain_id": 49,
+      "schema_name": "kc_missinglink_melted",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_melted",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "50": {
+      "keychain_id": 50,
+      "schema_name": "kc_missinglink_pencil",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_pencil",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "51": {
+      "keychain_id": 51,
+      "schema_name": "kc_missinglink_pinata",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_pinata",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "52": {
+      "keychain_id": 52,
+      "schema_name": "kc_missinglink_popsicle",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_popsicle",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "53": {
+      "keychain_id": 53,
+      "schema_name": "kc_missinglink_sentai",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_sentai",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "54": {
+      "keychain_id": 54,
+      "schema_name": "kc_missinglink_sillyelephant",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_sillyelephant",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "55": {
+      "keychain_id": 55,
+      "schema_name": "kc_missinglink_slime",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_slime",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "56": {
+      "keychain_id": 56,
+      "schema_name": "kc_missinglink_surfsup",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_surfsup",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "57": {
+      "keychain_id": 57,
+      "schema_name": "kc_missinglink_winemaker",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_winemaker",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "58": {
+      "keychain_id": 58,
+      "schema_name": "kc_missinglink_retrovision",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_retrovision",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "59": {
+      "keychain_id": 59,
+      "schema_name": "kc_missinglink_muteghost",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_muteghost",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "60": {
+      "keychain_id": 60,
+      "schema_name": "kc_missinglink_lilhatchling",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/missinglink_community_01/kc_missinglink_lilhatchling",
+      "pedestal_display_model": "weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl"
+    },
+    "61": {
+      "keychain_id": 61,
+      "schema_name": "kc_db_200iq",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/drboom/kc_db_200iq",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_200iq.vmdl"
+    },
+    "62": {
+      "keychain_id": 62,
+      "schema_name": "kc_db_biomech",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/drboom/kc_db_biomech",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_biomech.vmdl"
+    },
+    "63": {
+      "keychain_id": 63,
+      "schema_name": "kc_db_hellcat",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/drboom/kc_db_hellcat",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_hellcat.vmdl"
+    },
+    "64": {
+      "keychain_id": 64,
+      "schema_name": "kc_db_terror",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/drboom/kc_db_terror",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_terror.vmdl"
+    },
+    "65": {
+      "keychain_id": 65,
+      "schema_name": "kc_db_ugly",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/drboom/kc_db_ugly",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_ugly.vmdl"
+    },
+    "66": {
+      "keychain_id": 66,
+      "schema_name": "kc_db_wood",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/drboom/kc_db_wood",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_wood.vmdl"
+    },
+    "67": {
+      "keychain_id": 67,
+      "schema_name": "kc_db_yinyang",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/drboom/kc_db_yinyang",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_yinyang.vmdl"
+    },
+    "68": {
+      "keychain_id": 68,
+      "schema_name": "kc_db_aztec",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/drboom/kc_db_aztec",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_aztec.vmdl"
+    },
+    "69": {
+      "keychain_id": 69,
+      "schema_name": "kc_db_bombacat",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/drboom/kc_db_bombacat",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_bombacat.vmdl"
+    },
+    "70": {
+      "keychain_id": 70,
+      "schema_name": "kc_db_clown",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/drboom/kc_db_clown",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_clown.vmdl"
+    },
+    "71": {
+      "keychain_id": 71,
+      "schema_name": "kc_db_dimsum",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/drboom/kc_db_dimsum",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_dimsum.vmdl"
+    },
+    "72": {
+      "keychain_id": 72,
+      "schema_name": "kc_db_eviscerate",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/drboom/kc_db_eviscerate",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_eviscerate.vmdl"
+    },
+    "73": {
+      "keychain_id": 73,
+      "schema_name": "kc_db_dripfade",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/drboom/kc_db_dripfade",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_dripfade.vmdl"
+    },
+    "74": {
+      "keychain_id": 74,
+      "schema_name": "kc_db_eco",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/drboom/kc_db_eco",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_eco.vmdl"
+    },
+    "75": {
+      "keychain_id": 75,
+      "schema_name": "kc_db_eyecritter",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/drboom/kc_db_eyecritter",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_eyecritter.vmdl"
+    },
+    "76": {
+      "keychain_id": 76,
+      "schema_name": "kc_db_occult",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/drboom/kc_db_occult",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_occult.vmdl"
+    },
+    "77": {
+      "keychain_id": 77,
+      "schema_name": "kc_db_yeti",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/drboom/kc_db_yeti",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_yeti.vmdl"
+    },
+    "78": {
+      "keychain_id": 78,
+      "schema_name": "kc_db_8ball",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/drboom/kc_db_8ball",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_8ball.vmdl"
+    },
+    "79": {
+      "keychain_id": 79,
+      "schema_name": "kc_db_flash",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary",
+      "image_inventory": "econ/keychains/drboom/kc_db_flash",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_flash.vmdl"
+    },
+    "80": {
+      "keychain_id": 80,
+      "schema_name": "kc_db_incendiary",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/drboom/kc_db_incendiary",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_incendiary.vmdl"
+    },
+    "81": {
+      "keychain_id": 81,
+      "schema_name": "kc_db_lighter",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient",
+      "image_inventory": "econ/keychains/drboom/kc_db_lighter",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_lighter.vmdl"
+    },
+    "82": {
+      "keychain_id": 82,
+      "schema_name": "kc_db_drbrian",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical",
+      "image_inventory": "econ/keychains/drboom/kc_db_drbrian",
+      "pedestal_display_model": "weapons/keychains/drboom/vmdl/kc_db_drbrian.vmdl"
+    },
+    "83": {
+      "keychain_id": 83,
+      "schema_name": "kc_bud2025",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/bud2025/kc_bud2025",
+      "pedestal_display_model": "weapons/keychains/bud2025/kc_bud2025.vmdl"
+    },
+    "84": {
+      "keychain_id": 84,
+      "schema_name": "kc_cologne2026",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare",
+      "image_inventory": "econ/keychains/cologne2026/kc_cologne2026",
+      "pedestal_display_model": "weapons/keychains/cologne2026/kc_cologne2026.vmdl"
+    },
+    "85": {
+      "keychain_id": 85,
+      "schema_name": "kc_cologne2026_st1ultimatenukejumpkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "86": {
+      "keychain_id": 86,
+      "schema_name": "kc_cologne2026_st1tabsenmirage1v2clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "87": {
+      "keychain_id": 87,
+      "schema_name": "kc_cologne2026_st1koalainfernoace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "88": {
+      "keychain_id": 88,
+      "schema_name": "kc_cologne2026_st1starryancientquadkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "89": {
+      "keychain_id": 89,
+      "schema_name": "kc_cologne2026_st1asapinfernoace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "90": {
+      "keychain_id": 90,
+      "schema_name": "kc_cologne2026_st1hypexinfernosmokekill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "91": {
+      "keychain_id": 91,
+      "schema_name": "kc_cologne2026_st1suspinferno1v3clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "92": {
+      "keychain_id": 92,
+      "schema_name": "kc_cologne2026_st1beastikancientquadkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "93": {
+      "keychain_id": 93,
+      "schema_name": "kc_cologne2026_st1s1zziinferno1v3clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "94": {
+      "keychain_id": 94,
+      "schema_name": "kc_cologne2026_st1magnojezdust21v3clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "95": {
+      "keychain_id": 95,
+      "schema_name": "kc_cologne2026_st2nertzinfernoace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "96": {
+      "keychain_id": 96,
+      "schema_name": "kc_cologne2026_st2gizmymirageknifekill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "97": {
+      "keychain_id": 97,
+      "schema_name": "kc_cologne2026_st2matysmirageace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "98": {
+      "keychain_id": 98,
+      "schema_name": "kc_cologne2026_st2saffeenuketriplekill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "99": {
+      "keychain_id": 99,
+      "schema_name": "kc_cologne2026_st2gr1ksancient1v3awpclutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "100": {
+      "keychain_id": 100,
+      "schema_name": "kc_cologne2026_st2kensizordust2acetoadvance",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "101": {
+      "keychain_id": 101,
+      "schema_name": "kc_cologne2026_st2s1zzioverpassace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "102": {
+      "keychain_id": 102,
+      "schema_name": "kc_cologne2026_st2venomzeramirage1v3clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "103": {
+      "keychain_id": 103,
+      "schema_name": "kc_cologne2026_st2donknuke4kwithonetaps",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "104": {
+      "keychain_id": 104,
+      "schema_name": "kc_cologne2026_st2azuwudust2deagleace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "105": {
+      "keychain_id": 105,
+      "schema_name": "kc_cologne2026_st3w0nderfuldust22hp1v4clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "106": {
+      "keychain_id": 106,
+      "schema_name": "kc_cologne2026_st3sh1rodust24kwith1v2clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "107": {
+      "keychain_id": 107,
+      "schema_name": "kc_cologne2026_st3magixxanubismultiweaponace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "108": {
+      "keychain_id": 108,
+      "schema_name": "kc_cologne2026_st3ksceratoinferno1v3clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "109": {
+      "keychain_id": 109,
+      "schema_name": "kc_cologne2026_st3yekindarmiragetriplekill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "110": {
+      "keychain_id": 110,
+      "schema_name": "kc_cologne2026_st3zywoooverpassacewith1v3clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "111": {
+      "keychain_id": 111,
+      "schema_name": "kc_cologne2026_st3dgtoverpasspistolace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "112": {
+      "keychain_id": 112,
+      "schema_name": "kc_cologne2026_st3woxicdust21v4clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "113": {
+      "keychain_id": 113,
+      "schema_name": "kc_cologne2026_st3nikomiragequadkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "114": {
+      "keychain_id": 114,
+      "schema_name": "kc_cologne2026_st3krabenimirageace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "115": {
+      "keychain_id": 115,
+      "schema_name": "kc_cologne2026_qfboombl4nuke1v3clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "116": {
+      "keychain_id": 116,
+      "schema_name": "kc_cologne2026_qfsoulflynuke1v2clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "117": {
+      "keychain_id": 117,
+      "schema_name": "kc_cologne2026_qfsh1romirageace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "118": {
+      "keychain_id": 118,
+      "schema_name": "kc_cologne2026_qfmagixxmirage1v4clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "119": {
+      "keychain_id": 119,
+      "schema_name": "kc_cologne2026_qfdonkdust21v2clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "120": {
+      "keychain_id": 120,
+      "schema_name": "kc_cologne2026_qfkyousukeanubis3kills",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "121": {
+      "keychain_id": 121,
+      "schema_name": "kc_cologne2026_qfmeziidust2molotovkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "122": {
+      "keychain_id": 122,
+      "schema_name": "kc_cologne2026_qfyuurihmirage1v4clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "123": {
+      "keychain_id": 123,
+      "schema_name": "kc_cologne2026_qfhuasopeekoverpassace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "124": {
+      "keychain_id": 124,
+      "schema_name": "kc_cologne2026_qfmaxdust21v2clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "125": {
+      "keychain_id": 125,
+      "schema_name": "kc_cologne2026_sfsoulflydust23kills",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "126": {
+      "keychain_id": 126,
+      "schema_name": "kc_cologne2026_sfksceratodust2ace",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "127": {
+      "keychain_id": 127,
+      "schema_name": "kc_cologne2026_sfyekindardust22kills",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "128": {
+      "keychain_id": 128,
+      "schema_name": "kc_cologne2026_sfyekindarnuketriplekill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "129": {
+      "keychain_id": 129,
+      "schema_name": "kc_cologne2026_sfksceratonukequadkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "130": {
+      "keychain_id": 130,
+      "schema_name": "kc_cologne2026_sfkyousukeanubistriplekill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "131": {
+      "keychain_id": 131,
+      "schema_name": "kc_cologne2026_sfsh1roanubisquadkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "132": {
+      "keychain_id": 132,
+      "schema_name": "kc_cologne2026_sftesesdust21v2clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "133": {
+      "keychain_id": 133,
+      "schema_name": "kc_cologne2026_sfkarriganmirage4kills",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "134": {
+      "keychain_id": 134,
+      "schema_name": "kc_cologne2026_sfmagixxmirage4kills",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "135": {
+      "keychain_id": 135,
+      "schema_name": "kc_cologne2026_gffalconsteamentrance",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "136": {
+      "keychain_id": 136,
+      "schema_name": "kc_cologne2026_gffuriateamentrance",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "137": {
+      "keychain_id": 137,
+      "schema_name": "kc_cologne2026_gffallenmiragequadkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "138": {
+      "keychain_id": 138,
+      "schema_name": "kc_cologne2026_gfm0nesyanubis4kills",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "139": {
+      "keychain_id": 139,
+      "schema_name": "kc_cologne2026_gfm0nesyanubis3killswith1v2clutch",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "140": {
+      "keychain_id": 140,
+      "schema_name": "kc_cologne2026_gfkyousukeinferno4kills",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "141": {
+      "keychain_id": 141,
+      "schema_name": "kc_cologne2026_gfkarriganinferno3kills",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "142": {
+      "keychain_id": 142,
+      "schema_name": "kc_cologne2026_gfnikoinfernotriplekill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "143": {
+      "keychain_id": 143,
+      "schema_name": "kc_cologne2026_gfkarriganinfernodoublekill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "144": {
+      "keychain_id": 144,
+      "schema_name": "kc_cologne2026_gfm0nesyinfernomajorwinningkill",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    },
+    "145": {
+      "keychain_id": 145,
+      "schema_name": "kc_cologne2026_gffalconstrophyliftingmoment",
+      "name": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      }
+    }
+  }
+}

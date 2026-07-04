@@ -1,0 +1,127 @@
+{
+  "name": "cs2-econ-id-index/graffiti-tints",
+  "description": "CS2 graffiti tint identifiers and colors.",
+  "snapshot_date": "2026-07-04",
+  "id_space": "graffiti_tint",
+  "source": {
+    "game": "Counter-Strike 2",
+    "snapshot_date": "2026-07-04",
+    "vpk_dir": "game/csgo/pak01_dir.vpk",
+    "schema_entry": "scripts/items/items_game.txt",
+    "localization_entries": [
+      "resource/csgo_english.txt",
+      "resource/csgo_schinese.txt",
+      "resource/csgo_tchinese.txt"
+    ],
+    "steam_inf": {
+      "ClientVersion": "2000860",
+      "ServerVersion": "2000860",
+      "PatchVersion": "1.41.6.7",
+      "ProductName": "cs2",
+      "appID": "730",
+      "ServerAppID": "2347773",
+      "SourceRevision": "10797849",
+      "VersionDate": "Jul 03 2026",
+      "VersionTime": "11:45:52"
+    },
+    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
+  },
+  "count": 19,
+  "items": {
+    "battle_green": {
+      "id": "battle_green",
+      "hex_color": "#789d53",
+      "schema_id": 7
+    },
+    "bazooka_pink": {
+      "id": "bazooka_pink",
+      "hex_color": "#ba68b2",
+      "schema_id": 16
+    },
+    "blood_red": {
+      "id": "blood_red",
+      "hex_color": "#b14d4d",
+      "schema_id": 2
+    },
+    "brick_red": {
+      "id": "brick_red",
+      "hex_color": "#874444",
+      "schema_id": 1
+    },
+    "cash_green": {
+      "id": "cash_green",
+      "hex_color": "#a6c4a5",
+      "schema_id": 10
+    },
+    "desert_amber": {
+      "id": "desert_amber",
+      "hex_color": "#ae833d",
+      "schema_id": 5
+    },
+    "dust_brown": {
+      "id": "dust_brown",
+      "hex_color": "#8f7d5d",
+      "schema_id": 4
+    },
+    "frog_green": {
+      "id": "frog_green",
+      "hex_color": "#488f80",
+      "schema_id": 9
+    },
+    "jungle_green": {
+      "id": "jungle_green",
+      "hex_color": "#417a4a",
+      "schema_id": 8
+    },
+    "monarch_blue": {
+      "id": "monarch_blue",
+      "hex_color": "#4e7fa9",
+      "schema_id": 12
+    },
+    "monster_purple": {
+      "id": "monster_purple",
+      "hex_color": "#6e4f9f",
+      "schema_id": 15
+    },
+    "princess_pink": {
+      "id": "princess_pink",
+      "hex_color": "#9d567a",
+      "schema_id": 17
+    },
+    "shark_white": {
+      "id": "shark_white",
+      "hex_color": "#c1c1c1",
+      "schema_id": 19
+    },
+    "swat_blue": {
+      "id": "swat_blue",
+      "hex_color": "#4c5b98",
+      "schema_id": 13
+    },
+    "tiger_orange": {
+      "id": "tiger_orange",
+      "hex_color": "#b87148",
+      "schema_id": 3
+    },
+    "tracer_yellow": {
+      "id": "tracer_yellow",
+      "hex_color": "#d4c95b",
+      "schema_id": 6
+    },
+    "violent_violet": {
+      "id": "violent_violet",
+      "hex_color": "#af92df",
+      "schema_id": 14
+    },
+    "war_pig_pink": {
+      "id": "war_pig_pink",
+      "hex_color": "#e4ccd5",
+      "schema_id": 18
+    },
+    "wire_blue": {
+      "id": "wire_blue",
+      "hex_color": "#6ba5b2",
+      "schema_id": 11
+    }
+  }
+}

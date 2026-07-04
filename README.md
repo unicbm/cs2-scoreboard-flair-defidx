@@ -1,56 +1,61 @@
-# CS2 Scoreboard Flair Defidx
+# CS2 Econ ID Index
 
-Unofficial Counter-Strike 2 scoreboard flair item definition index map.
+Unofficial Counter-Strike 2 econ ID reference generated from `items_game.txt`.
 
-This repository maps CS2 scoreboard flair / medal display values to item definition indices (`defidx`). It is intended for plugin and tooling authors who need to understand values written to `CCSPlayerController_InventoryServices.m_rank`.
+This repository started as a scoreboard flair / medal `defidx` map. It now keeps that data and adds split reference tables for the CS2 econ ID spaces most useful to plugin, demo, replay, and inventory tooling authors.
 
 ## Data
 
-- [`data/scoreboard-flair-defidx.json`](data/scoreboard-flair-defidx.json): full schema-derived table with prefab, token, class, slot-source, and localized names.
-- [`data/scoreboard-flair-defidx.compact.json`](data/scoreboard-flair-defidx.compact.json): small lookup table for UI/tools.
-- [`schema/scoreboard-flair-defidx.schema.json`](schema/scoreboard-flair-defidx.schema.json): JSON Schema for the full table.
-- [`schema/scoreboard-flair-defidx.compact.schema.json`](schema/scoreboard-flair-defidx.compact.schema.json): JSON Schema for the compact table.
-- Snapshot date: `2026-07-04`
-- Item count: `621`
-- Value `0` is reserved as a clear / no-flair sentinel and is not included as an item.
+- [`data/summary.json`](data/summary.json): snapshot metadata, counts, and category summaries.
+- [`data/item-definitions.json`](data/item-definitions.json): item definition indices (`defidx`) for weapons, knives, gloves, agents, containers, tools, collectibles, map tokens, and other schema items.
+- [`data/paint-kits.json`](data/paint-kits.json): paint kit IDs used by weapon finishes.
+- [`data/sticker-kits.json`](data/sticker-kits.json): sticker, patch, graffiti spray, team sticker, and autograph IDs.
+- [`data/music-definitions.json`](data/music-definitions.json): music kit IDs.
+- [`data/keychains.json`](data/keychains.json): weapon charm / keychain IDs.
+- [`data/graffiti-tints.json`](data/graffiti-tints.json): graffiti tint identifiers and colors.
+- [`data/pro-players.json`](data/pro-players.json): tournament pro player IDs.
+- [`data/pro-teams.json`](data/pro-teams.json): tournament team IDs.
+- [`data/item-sets.json`](data/item-sets.json): item set / collection identifiers.
+- [`data/scoreboard-flair-defidx.json`](data/scoreboard-flair-defidx.json): compatibility table for scoreboard flair values.
+- [`data/scoreboard-flair-defidx.compact.json`](data/scoreboard-flair-defidx.compact.json): compact flair lookup table for UI/tools.
 
-The map was generated from a CS2 VPK snapshot by resolving item definitions whose `inv_display_slot`, `flexible_loadout_slot`, or `flexible_loadout_category` is `flair0`.
+Snapshot date: `2026-07-04`
 
-## Format
+Current counts:
 
-Each full entry is keyed by the item definition index:
+| File | Count |
+| --- | ---: |
+| `item-definitions.json` | 2011 |
+| `paint-kits.json` | 1447 |
+| `sticker-kits.json` | 11155 |
+| `music-definitions.json` | 101 |
+| `keychains.json` | 143 |
+| `graffiti-tints.json` | 19 |
+| `pro-players.json` | 646 |
+| `pro-teams.json` | 144 |
+| `item-sets.json` | 95 |
+| `scoreboard-flair-defidx.json` | 621 |
 
-```json
-{
-  "874": {
-    "defidx": 874,
-    "schema_name": "Five Year Service Coin",
-    "item_name_token": "#CSGO_CollectibleCoin_FiveYearService",
-    "english": "5 Year Veteran Coin",
-    "schinese": "5 年老兵硬币",
-    "tchinese": "5 年老兵硬幣",
-    "item_class": "collectible_item",
-    "item_type_name": "#CSGO_Type_Collectible",
-    "prefab": "collectible_untradable_coin",
-    "prefab_chain": ["collectible_untradable_coin", "collectible_untradable", "collectible"],
-    "slot_sources": ["inv_display_slot", "flexible_loadout_slot", "flexible_loadout_category"],
-    "hidden": null
-  }
-}
-```
+## ID Spaces
 
-The compact file keeps only display names:
+These values are not one global enum. Treat each file as a separate ID space:
 
-```json
-{
-  "874": {
-    "name": "5 Year Veteran Coin",
-    "en": "5 Year Veteran Coin",
-    "zh_hans": "5 年老兵硬币",
-    "zh_hant": "5 年老兵硬幣"
-  }
-}
-```
+- `defidx` identifies an item definition.
+- `paint_kit` identifies a weapon finish.
+- `sticker_id` identifies a sticker, patch, graffiti spray, or autograph kit.
+- `music_kit_id` identifies a music kit.
+- `keychain_id` identifies a weapon charm / keychain.
+- `player_id` and `team_id` identify tournament metadata used by some sticker/event items.
+
+See [`docs/id-spaces.md`](docs/id-spaces.md) for details.
+
+## Scoreboard Flair
+
+`CCSPlayerController_InventoryServices.m_rank` is commonly exposed as a `MedalRank_t` array by generated CS2 schema bindings. In observed CS2 demo and scoreboard behavior, the displayed flair values are item definition indices such as `874`, `4974`, `5313`, and `6132`, not only the small `MedalRank_t` enum values `0..4`.
+
+Value `0` is reserved as clear / no flair. Valid non-zero flair values are a sparse schema-derived allowlist, not a continuous numeric range. The current allowlist contains `621` entries and is generated by resolving item definitions whose `inv_display_slot`, `flexible_loadout_slot`, or `flexible_loadout_category` is `flair0`.
+
+See [`docs/counterstrikesharp.md`](docs/counterstrikesharp.md) for a minimal CounterStrikeSharp write example and safety notes.
 
 ## Regenerate
 
@@ -63,11 +68,14 @@ python scripts/validate.py
 
 Generated JSON intentionally omits local filesystem paths.
 
-## CounterStrikeSharp
+## Schema
 
-`CCSPlayerController_InventoryServices.m_rank` is commonly exposed as a `MedalRank_t` array by generated CS2 schema bindings. In observed CS2 demo and scoreboard behavior, the displayed flair values are item definition indices such as `874`, `4974`, `5313`, and `6132`, not only the small `MedalRank_t` enum values `0..4`.
+The repository currently ships JSON Schema files for the backwards-compatible scoreboard flair tables:
 
-See [`docs/counterstrikesharp.md`](docs/counterstrikesharp.md) for a minimal write example and safety notes.
+- [`schema/scoreboard-flair-defidx.schema.json`](schema/scoreboard-flair-defidx.schema.json)
+- [`schema/scoreboard-flair-defidx.compact.schema.json`](schema/scoreboard-flair-defidx.compact.schema.json)
+
+The broader econ files are intentionally simple keyed JSON objects and are validated by [`scripts/validate.py`](scripts/validate.py).
 
 ## Ownership And License
 

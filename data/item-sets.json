@@ -1,0 +1,1647 @@
+{
+  "name": "cs2-econ-id-index/item-sets",
+  "description": "CS2 item set and collection identifiers.",
+  "snapshot_date": "2026-07-04",
+  "id_space": "item_set",
+  "source": {
+    "game": "Counter-Strike 2",
+    "snapshot_date": "2026-07-04",
+    "vpk_dir": "game/csgo/pak01_dir.vpk",
+    "schema_entry": "scripts/items/items_game.txt",
+    "localization_entries": [
+      "resource/csgo_english.txt",
+      "resource/csgo_schinese.txt",
+      "resource/csgo_tchinese.txt"
+    ],
+    "steam_inf": {
+      "ClientVersion": "2000860",
+      "ServerVersion": "2000860",
+      "PatchVersion": "1.41.6.7",
+      "ProductName": "cs2",
+      "appID": "730",
+      "ServerAppID": "2347773",
+      "SourceRevision": "10797849",
+      "VersionDate": "Jul 03 2026",
+      "VersionTime": "11:45:52"
+    },
+    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
+  },
+  "count": 95,
+  "items": {
+    "set_anubis": {
+      "schema_name": "set_anubis",
+      "name": {
+        "token": "#CSGO_set_anubis",
+        "en": "The Anubis Collection",
+        "zh_hans": "阿努比斯收藏品",
+        "zh_hant": "Anubis 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 19
+    },
+    "set_assault": {
+      "schema_name": "set_assault",
+      "name": {
+        "token": "#CSGO_set_assault",
+        "en": "The Assault Collection",
+        "zh_hans": "仓库突击收藏品",
+        "zh_hant": "Assault 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 7
+    },
+    "set_aztec": {
+      "schema_name": "set_aztec",
+      "name": {
+        "token": "#CSGO_set_aztec",
+        "en": "The Aztec Collection",
+        "zh_hans": "雨林遗迹收藏品",
+        "zh_hant": "Aztec 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 6
+    },
+    "set_baggage": {
+      "schema_name": "set_baggage",
+      "name": {
+        "token": "#CSGO_set_baggage",
+        "en": "The Baggage Collection",
+        "zh_hans": "行李仓库收藏品",
+        "zh_hant": "Baggage 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_bank": {
+      "schema_name": "set_bank",
+      "name": {
+        "token": "#CSGO_set_bank",
+        "en": "The Bank Collection",
+        "zh_hans": "金库危机收藏品",
+        "zh_hant": "Bank 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_blacksite": {
+      "schema_name": "set_blacksite",
+      "name": {
+        "token": "#CSGO_set_blacksite",
+        "en": "The Blacksite Collection",
+        "zh_hans": "神秘小镇收藏品",
+        "zh_hant": "Blacksite 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 1
+    },
+    "set_bravo_i": {
+      "schema_name": "set_bravo_i",
+      "name": {
+        "token": "#CSGO_set_bravo_i",
+        "en": "The Bravo Collection",
+        "zh_hans": "英勇收藏品",
+        "zh_hant": "Bravo 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_bravo_ii": {
+      "schema_name": "set_bravo_ii",
+      "name": {
+        "token": "#CSGO_set_bravo_ii",
+        "en": "The Alpha Collection",
+        "zh_hans": "无畏收藏品",
+        "zh_hant": "Alpha 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_cache": {
+      "schema_name": "set_cache",
+      "name": {
+        "token": "#CSGO_set_cache",
+        "en": "The Cache Collection",
+        "zh_hans": "死城之谜收藏品",
+        "zh_hant": "Cache 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 13
+    },
+    "set_canals": {
+      "schema_name": "set_canals",
+      "name": {
+        "token": "#CSGO_set_canals",
+        "en": "The Canals Collection",
+        "zh_hans": "运河水城收藏品",
+        "zh_hant": "Canals 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 18
+    },
+    "set_chopshop": {
+      "schema_name": "set_chopshop",
+      "name": {
+        "token": "#CSGO_set_chopshop",
+        "en": "The Chop Shop Collection",
+        "zh_hans": "解体厂收藏品",
+        "zh_hant": "肢解場收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_cobblestone": {
+      "schema_name": "set_cobblestone",
+      "name": {
+        "token": "#CSGO_set_cobblestone",
+        "en": "The Cobblestone Collection",
+        "zh_hans": "古堡激战收藏品",
+        "zh_hant": "Cobblestone 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_community_1": {
+      "schema_name": "set_community_1",
+      "name": {
+        "token": "#CSGO_set_community_1",
+        "en": "The Winter Offensive Collection",
+        "zh_hans": "冬季攻势收藏品",
+        "zh_hant": "冬季攻勢收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 13
+    },
+    "set_community_10": {
+      "schema_name": "set_community_10",
+      "name": {
+        "token": "#CSGO_set_community_10",
+        "en": "The Revolver Case Collection",
+        "zh_hans": "左轮武器箱收藏品",
+        "zh_hant": "左輪武器箱收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_11": {
+      "schema_name": "set_community_11",
+      "name": {
+        "token": "#CSGO_set_community_11",
+        "en": "The Wildfire Collection",
+        "zh_hans": "野火收藏品",
+        "zh_hant": "野火收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_community_12": {
+      "schema_name": "set_community_12",
+      "name": {
+        "token": "#CSGO_set_community_12",
+        "en": "The Chroma 3 Collection",
+        "zh_hans": "幻彩 3 号收藏品",
+        "zh_hant": "炫彩 3 號收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_13": {
+      "schema_name": "set_community_13",
+      "name": {
+        "token": "#CSGO_set_community_13",
+        "en": "The Gamma Collection",
+        "zh_hans": "伽玛收藏品",
+        "zh_hant": "伽傌收藏系列"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_15": {
+      "schema_name": "set_community_15",
+      "name": {
+        "token": "#CSGO_set_community_15",
+        "en": "The Glove Collection",
+        "zh_hans": "手套收藏品",
+        "zh_hant": "手套收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_16": {
+      "schema_name": "set_community_16",
+      "name": {
+        "token": "#CSGO_set_community_16",
+        "en": "The Spectrum Collection",
+        "zh_hans": "光谱收藏品",
+        "zh_hant": "光譜收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_17": {
+      "schema_name": "set_community_17",
+      "name": {
+        "token": "#CSGO_set_community_17",
+        "en": "The Operation Hydra Collection",
+        "zh_hans": "“九头蛇大行动”收藏品",
+        "zh_hant": "九頭蛇收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_18": {
+      "schema_name": "set_community_18",
+      "name": {
+        "token": "#CSGO_set_community_18",
+        "en": "The Spectrum 2 Collection",
+        "zh_hans": "光谱 2 号收藏品",
+        "zh_hant": "光譜武器箱 2 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_19": {
+      "schema_name": "set_community_19",
+      "name": {
+        "token": "#CSGO_set_community_19",
+        "en": "The Clutch Collection",
+        "zh_hans": "命悬一线收藏品",
+        "zh_hant": "鷹爪收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_2": {
+      "schema_name": "set_community_2",
+      "name": {
+        "token": "#CSGO_set_community_2",
+        "en": "The Phoenix Collection",
+        "zh_hans": "凤凰收藏品",
+        "zh_hant": "Phoenix 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 13
+    },
+    "set_community_20": {
+      "schema_name": "set_community_20",
+      "name": {
+        "token": "#CSGO_set_community_20",
+        "en": "The Horizon Collection",
+        "zh_hans": "地平线收藏品",
+        "zh_hant": "天涯收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_21": {
+      "schema_name": "set_community_21",
+      "name": {
+        "token": "#CSGO_set_community_21",
+        "en": "The Danger Zone Collection",
+        "zh_hans": "头号特训收藏品",
+        "zh_hant": "危險區域收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_22": {
+      "schema_name": "set_community_22",
+      "name": {
+        "token": "#CSGO_set_community_22",
+        "en": "The Prisma Collection",
+        "zh_hans": "棱彩收藏品",
+        "zh_hant": "稜鏡收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_23": {
+      "schema_name": "set_community_23",
+      "name": {
+        "token": "#CSGO_set_community_23",
+        "en": "The Shattered Web Collection",
+        "zh_hans": "“裂网大行动”收藏品",
+        "zh_hant": "《裂網行動》收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_24": {
+      "schema_name": "set_community_24",
+      "name": {
+        "token": "#CSGO_set_community_24",
+        "en": "The CS20 Collection",
+        "zh_hans": "反恐精英20周年收藏品",
+        "zh_hant": "CS20 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_25": {
+      "schema_name": "set_community_25",
+      "name": {
+        "token": "#CSGO_set_community_25",
+        "en": "The Prisma 2 Collection",
+        "zh_hans": "棱彩2号收藏品",
+        "zh_hant": "稜鏡 2 號收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_26": {
+      "schema_name": "set_community_26",
+      "name": {
+        "token": "#CSGO_set_community_26",
+        "en": "The Fracture Collection",
+        "zh_hans": "裂空武器箱收藏品",
+        "zh_hant": "裂片收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_27": {
+      "schema_name": "set_community_27",
+      "name": {
+        "token": "#CSGO_set_community_27",
+        "en": "The Operation Broken Fang Collection",
+        "zh_hans": "“狂牙大行动”收藏品",
+        "zh_hant": "《狂牙行動》收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_28": {
+      "schema_name": "set_community_28",
+      "name": {
+        "token": "#CSGO_set_community_28",
+        "en": "The Snakebite Collection",
+        "zh_hans": "蛇噬收藏品",
+        "zh_hant": "蛇吻收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_29": {
+      "schema_name": "set_community_29",
+      "name": {
+        "token": "#CSGO_set_community_29",
+        "en": "The Operation Riptide Collection",
+        "zh_hans": "“激流大行动”收藏品",
+        "zh_hant": "《猛潮行動》收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_3": {
+      "schema_name": "set_community_3",
+      "name": {
+        "token": "#CSGO_set_community_3",
+        "en": "The Huntsman Collection",
+        "zh_hans": "猎杀者收藏品",
+        "zh_hant": "獵人收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 20
+    },
+    "set_community_30": {
+      "schema_name": "set_community_30",
+      "name": {
+        "token": "#CSGO_set_community_30",
+        "en": "The Dreams & Nightmares Collection",
+        "zh_hans": "梦魇收藏品",
+        "zh_hant": "夢境與夢魘收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_31": {
+      "schema_name": "set_community_31",
+      "name": {
+        "token": "#CSGO_set_community_31",
+        "en": "The Recoil Collection",
+        "zh_hans": "反冲收藏品",
+        "zh_hant": "迅猛反擊收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_32": {
+      "schema_name": "set_community_32",
+      "name": {
+        "token": "#CSGO_set_community_32",
+        "en": "The Revolution Collection",
+        "zh_hans": "变革收藏品",
+        "zh_hant": "革命收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_33": {
+      "schema_name": "set_community_33",
+      "name": {
+        "token": "#CSGO_set_community_33",
+        "en": "The Kilowatt Collection",
+        "zh_hans": "千瓦收藏品",
+        "zh_hant": "千瓦收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_34": {
+      "schema_name": "set_community_34",
+      "name": {
+        "token": "#CSGO_set_community_34",
+        "en": "The Gallery Collection",
+        "zh_hans": "画廊收藏品",
+        "zh_hant": "展品收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_35": {
+      "schema_name": "set_community_35",
+      "name": {
+        "token": "#CSGO_set_community_35",
+        "en": "The Fever Collection",
+        "zh_hans": "热潮收藏品",
+        "zh_hant": "狂熱收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_36": {
+      "schema_name": "set_community_36",
+      "name": {
+        "token": "#CSGO_set_community_36",
+        "en": "The Genesis Collection",
+        "zh_hans": "创世纪收藏品",
+        "zh_hant": "創世收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_37": {
+      "schema_name": "set_community_37",
+      "name": {
+        "token": "#CSGO_set_community_37",
+        "en": "The Dead Hand Collection",
+        "zh_hans": "毁灭之手终端机",
+        "zh_hant": "死亡之手收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_community_4": {
+      "schema_name": "set_community_4",
+      "name": {
+        "token": "#CSGO_set_community_4",
+        "en": "The Breakout Collection",
+        "zh_hans": "突围收藏品",
+        "zh_hant": "突圍收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 14
+    },
+    "set_community_5": {
+      "schema_name": "set_community_5",
+      "name": {
+        "token": "#CSGO_set_community_5",
+        "en": "The Vanguard Collection",
+        "zh_hans": "先锋收藏品",
+        "zh_hant": "先鋒收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 14
+    },
+    "set_community_6": {
+      "schema_name": "set_community_6",
+      "name": {
+        "token": "#CSGO_set_community_6",
+        "en": "The Chroma Collection",
+        "zh_hans": "幻彩收藏品",
+        "zh_hant": "炫彩收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 14
+    },
+    "set_community_7": {
+      "schema_name": "set_community_7",
+      "name": {
+        "token": "#CSGO_set_community_7",
+        "en": "The Chroma 2 Collection",
+        "zh_hans": "幻彩 2 号收藏品",
+        "zh_hant": "炫彩 2 號收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_community_8": {
+      "schema_name": "set_community_8",
+      "name": {
+        "token": "#CSGO_set_community_8",
+        "en": "The Falchion Collection",
+        "zh_hans": "弯曲猎手收藏品",
+        "zh_hant": "大彎刀收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_community_9": {
+      "schema_name": "set_community_9",
+      "name": {
+        "token": "#CSGO_set_community_9",
+        "en": "The Shadow Collection",
+        "zh_hans": "暗影收藏品",
+        "zh_hant": "暗影收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_dust": {
+      "schema_name": "set_dust",
+      "name": {
+        "token": "#CSGO_set_dust",
+        "en": "The Dust Collection",
+        "zh_hans": "炙热沙城收藏品",
+        "zh_hant": "Dust 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 9
+    },
+    "set_dust_2": {
+      "schema_name": "set_dust_2",
+      "name": {
+        "token": "#CSGO_set_dust_2",
+        "en": "The Dust 2 Collection",
+        "zh_hans": "炙热沙城 II 收藏品",
+        "zh_hant": "Dust 2 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_dust_2_2021": {
+      "schema_name": "set_dust_2_2021",
+      "name": {
+        "token": "#CSGO_set_dust_2_2021",
+        "en": "The 2021 Dust 2 Collection",
+        "zh_hans": "2021 炙热沙城 II 收藏品",
+        "zh_hant": "2021 Dust 2 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 19
+    },
+    "set_esports": {
+      "schema_name": "set_esports",
+      "name": {
+        "token": "#CSGO_set_esports",
+        "en": "The eSports 2013 Collection",
+        "zh_hans": "电竞 2013 收藏品",
+        "zh_hant": "2013 年電子競技收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 9
+    },
+    "set_esports_ii": {
+      "schema_name": "set_esports_ii",
+      "name": {
+        "token": "#CSGO_set_esports_ii",
+        "en": "The eSports 2013 Winter Collection",
+        "zh_hans": "电竞 2013 冬季收藏品",
+        "zh_hant": "2013 年冬季電子競技收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 12
+    },
+    "set_esports_iii": {
+      "schema_name": "set_esports_iii",
+      "name": {
+        "token": "#CSGO_set_esports_iii",
+        "en": "The eSports 2014 Summer Collection",
+        "zh_hans": "电竞 2014 夏季收藏品",
+        "zh_hant": "2014 年夏季電子競技收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_gamma_2": {
+      "schema_name": "set_gamma_2",
+      "name": {
+        "token": "#CSGO_set_gamma_2",
+        "en": "The Gamma 2 Collection",
+        "zh_hans": "伽玛 2 号收藏品",
+        "zh_hant": "伽傌 2 號收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 17
+    },
+    "set_gods_and_monsters": {
+      "schema_name": "set_gods_and_monsters",
+      "name": {
+        "token": "#CSGO_set_gods_and_monsters",
+        "en": "The Gods and Monsters Collection",
+        "zh_hans": "神魔收藏品",
+        "zh_hant": "神獸收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 14
+    },
+    "set_graphic_design": {
+      "schema_name": "set_graphic_design",
+      "name": {
+        "token": "#CSGO_set_graphic_design",
+        "en": "The Graphic Design Collection",
+        "zh_hans": "平面设计收藏品",
+        "zh_hant": "圖樣設計收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_inferno": {
+      "schema_name": "set_inferno",
+      "name": {
+        "token": "#CSGO_set_inferno",
+        "en": "The Inferno Collection",
+        "zh_hans": "炼狱小镇收藏品",
+        "zh_hant": "Inferno 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 6
+    },
+    "set_inferno_2": {
+      "schema_name": "set_inferno_2",
+      "name": {
+        "token": "#CSGO_set_inferno_2",
+        "en": "The 2018 Inferno Collection",
+        "zh_hans": "2018 炼狱小镇收藏品",
+        "zh_hant": "2018 Inferno 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 18
+    },
+    "set_italy": {
+      "schema_name": "set_italy",
+      "name": {
+        "token": "#CSGO_set_italy",
+        "en": "The Italy Collection",
+        "zh_hans": "意大利小镇收藏品",
+        "zh_hant": "Italy 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_kimono": {
+      "schema_name": "set_kimono",
+      "name": {
+        "token": "#CSGO_set_kimono",
+        "en": "The Rising Sun Collection",
+        "zh_hans": "旭日收藏品",
+        "zh_hant": "旭日收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_lake": {
+      "schema_name": "set_lake",
+      "name": {
+        "token": "#CSGO_set_lake",
+        "en": "The Lake Collection",
+        "zh_hans": "湖畔激战收藏品",
+        "zh_hant": "Lake 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_militia": {
+      "schema_name": "set_militia",
+      "name": {
+        "token": "#CSGO_set_militia",
+        "en": "The Militia Collection",
+        "zh_hans": "佣兵训练营收藏品",
+        "zh_hant": "Militia 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 11
+    },
+    "set_mirage": {
+      "schema_name": "set_mirage",
+      "name": {
+        "token": "#CSGO_set_mirage",
+        "en": "The Mirage Collection",
+        "zh_hans": "荒漠迷城收藏品",
+        "zh_hant": "Mirage 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_mirage_2021": {
+      "schema_name": "set_mirage_2021",
+      "name": {
+        "token": "#CSGO_set_mirage_2021",
+        "en": "The 2021 Mirage Collection",
+        "zh_hans": "2021 荒漠迷城收藏品",
+        "zh_hant": "2021 Mirage 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 19
+    },
+    "set_norse": {
+      "schema_name": "set_norse",
+      "name": {
+        "token": "#CSGO_set_norse",
+        "en": "The Norse Collection",
+        "zh_hans": "挪威人收藏品",
+        "zh_hant": "北歐收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 18
+    },
+    "set_nuke": {
+      "schema_name": "set_nuke",
+      "name": {
+        "token": "#CSGO_set_nuke",
+        "en": "The Nuke Collection",
+        "zh_hans": "核子危机收藏品",
+        "zh_hant": "Nuke 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 9
+    },
+    "set_nuke_2": {
+      "schema_name": "set_nuke_2",
+      "name": {
+        "token": "#CSGO_set_nuke_2",
+        "en": "The 2018 Nuke Collection",
+        "zh_hans": "2018 核子危机收藏品",
+        "zh_hant": "2018 Nuke 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 18
+    },
+    "set_office": {
+      "schema_name": "set_office",
+      "name": {
+        "token": "#CSGO_set_office",
+        "en": "The Office Collection",
+        "zh_hans": "办公室收藏品",
+        "zh_hant": "Office 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 6
+    },
+    "set_op10_ancient": {
+      "schema_name": "set_op10_ancient",
+      "name": {
+        "token": "#CSGO_set_op10_ancient",
+        "en": "The Ancient Collection",
+        "zh_hans": "远古收藏品",
+        "zh_hant": "遠古收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 19
+    },
+    "set_op10_characters": {
+      "schema_name": "set_op10_characters",
+      "name": {
+        "token": "#CSGO_set_op10_characters",
+        "en": "Broken Fang Agents",
+        "zh_hans": "“狂牙大行动”探员",
+        "zh_hant": "《狂牙行動》幹員"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 20
+    },
+    "set_op10_ct": {
+      "schema_name": "set_op10_ct",
+      "name": {
+        "token": "#CSGO_set_op10_ct",
+        "en": "The Control Collection",
+        "zh_hans": "控制收藏品",
+        "zh_hant": "控制收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 19
+    },
+    "set_op10_t": {
+      "schema_name": "set_op10_t",
+      "name": {
+        "token": "#CSGO_set_op10_t",
+        "en": "The Havoc Collection",
+        "zh_hans": "浩劫收藏品",
+        "zh_hant": "浩劫收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 19
+    },
+    "set_op11_characters": {
+      "schema_name": "set_op11_characters",
+      "name": {
+        "token": "#CSGO_set_op11_characters",
+        "en": "Operation Riptide Agents",
+        "zh_hans": "“激流大行动”探员",
+        "zh_hant": "《猛潮行動》幹員"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 21
+    },
+    "set_op9_characters": {
+      "schema_name": "set_op9_characters",
+      "name": {
+        "token": "#CSGO_set_op9_characters",
+        "en": "Shattered Web Agents",
+        "zh_hans": "“裂网大行动”探员",
+        "zh_hant": "《先鋒行動》幹員"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 22
+    },
+    "set_overpass": {
+      "schema_name": "set_overpass",
+      "name": {
+        "token": "#CSGO_set_overpass",
+        "en": "The Overpass Collection",
+        "zh_hans": "死亡游乐园收藏品",
+        "zh_hant": "Overpass 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_overpass_2024": {
+      "schema_name": "set_overpass_2024",
+      "name": {
+        "token": "#CSGO_set_overpass_2024",
+        "en": "The Overpass 2024 Collection",
+        "zh_hans": "2024 死亡游乐园收藏品",
+        "zh_hant": "Overpass 2024 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_realism_camo": {
+      "schema_name": "set_realism_camo",
+      "name": {
+        "token": "#CSGO_set_realism_camo",
+        "en": "The Sport & Field Collection",
+        "zh_hans": "狩猎运动收藏品",
+        "zh_hant": "戰地實裝收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_safehouse": {
+      "schema_name": "set_safehouse",
+      "name": {
+        "token": "#CSGO_set_safehouse",
+        "en": "The Safehouse Collection",
+        "zh_hans": "安全处所收藏品",
+        "zh_hant": "Safehouse 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_stmarc": {
+      "schema_name": "set_stmarc",
+      "name": {
+        "token": "#CSGO_set_stmarc",
+        "en": "The St. Marc Collection",
+        "zh_hans": "圣马克镇收藏品",
+        "zh_hant": "St. Marc 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 18
+    },
+    "set_timed_drops_achroma": {
+      "schema_name": "set_timed_drops_achroma",
+      "name": {
+        "token": "#CSGO_set_timed_drops_achroma",
+        "en": "The Achroma Collection",
+        "zh_hans": "墨彩收藏品",
+        "zh_hant": "無色收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 20
+    },
+    "set_timed_drops_cool": {
+      "schema_name": "set_timed_drops_cool",
+      "name": {
+        "token": "#CSGO_set_timed_drops_cool",
+        "en": "The Ascent Collection",
+        "zh_hans": "攀升收藏品",
+        "zh_hant": "上升收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 28
+    },
+    "set_timed_drops_exuberant": {
+      "schema_name": "set_timed_drops_exuberant",
+      "name": {
+        "token": "#CSGO_set_timed_drops_exuberant",
+        "en": "The Harlequin Collection",
+        "zh_hans": "哈乐昆收藏品",
+        "zh_hant": "丑角收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 19
+    },
+    "set_timed_drops_neutral": {
+      "schema_name": "set_timed_drops_neutral",
+      "name": {
+        "token": "#CSGO_set_timed_drops_neutral",
+        "en": "The Boreal Collection",
+        "zh_hans": "寒带收藏品",
+        "zh_hant": "北地收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 29
+    },
+    "set_timed_drops_warm": {
+      "schema_name": "set_timed_drops_warm",
+      "name": {
+        "token": "#CSGO_set_timed_drops_warm",
+        "en": "The Radiant Collection",
+        "zh_hans": "热辐射收藏品",
+        "zh_hant": "光耀收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 28
+    },
+    "set_train": {
+      "schema_name": "set_train",
+      "name": {
+        "token": "#CSGO_set_train",
+        "en": "The Train Collection",
+        "zh_hans": "列车停放站收藏品",
+        "zh_hant": "Train 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 15
+    },
+    "set_train_2021": {
+      "schema_name": "set_train_2021",
+      "name": {
+        "token": "#CSGO_set_train_2021",
+        "en": "The 2021 Train Collection",
+        "zh_hans": "2021 列车停放站收藏品",
+        "zh_hant": "2021 Train 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 21
+    },
+    "set_train_2025": {
+      "schema_name": "set_train_2025",
+      "name": {
+        "token": "#CSGO_set_train_2025",
+        "en": "The Train 2025 Collection",
+        "zh_hans": "2025 列车停放站收藏品",
+        "zh_hant": "Train 2025 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 16
+    },
+    "set_vertigo": {
+      "schema_name": "set_vertigo",
+      "name": {
+        "token": "#CSGO_set_vertigo",
+        "en": "The Vertigo Collection",
+        "zh_hans": "殒命大厦收藏品",
+        "zh_hant": "Vertigo 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 6
+    },
+    "set_vertigo_2021": {
+      "schema_name": "set_vertigo_2021",
+      "name": {
+        "token": "#CSGO_set_vertigo_2021",
+        "en": "The 2021 Vertigo Collection",
+        "zh_hans": "2021 殒命大厦收藏品",
+        "zh_hant": "2021 Vertigo 收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 19
+    },
+    "set_weapons_i": {
+      "schema_name": "set_weapons_i",
+      "name": {
+        "token": "#CSGO_set_weapons_i",
+        "en": "The Arms Deal Collection",
+        "zh_hans": "军火交易收藏品",
+        "zh_hant": "軍火交易收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 9
+    },
+    "set_weapons_ii": {
+      "schema_name": "set_weapons_ii",
+      "name": {
+        "token": "#CSGO_set_weapons_ii",
+        "en": "The Arms Deal 2 Collection",
+        "zh_hans": "军火交易 2 号收藏品",
+        "zh_hant": "軍火交易收藏 2"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 12
+    },
+    "set_weapons_iii": {
+      "schema_name": "set_weapons_iii",
+      "name": {
+        "token": "#CSGO_set_weapons_iii",
+        "en": "The Arms Deal 3 Collection",
+        "zh_hans": "军火交易 3 号收藏品",
+        "zh_hant": "軍火交易收藏 3"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 12
+    },
+    "set_xpshop_wpn_01": {
+      "schema_name": "set_xpshop_wpn_01",
+      "name": {
+        "token": "#CSGO_set_xpshop_wpn_01",
+        "en": "Limited Edition Item",
+        "zh_hans": "限定物品",
+        "zh_hant": "限量版商品"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 4
+    },
+    "set_xraymachine": {
+      "schema_name": "set_xraymachine",
+      "name": {
+        "token": "#CSGO_set_xraymachine",
+        "en": "The X-Ray Collection",
+        "zh_hans": "X 射线收藏品",
+        "zh_hant": "X 射線收藏"
+      },
+      "description": {
+        "token": null,
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "is_collection": 1,
+      "item_count": 1
+    }
+  }
+}

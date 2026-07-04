@@ -1,0 +1,1864 @@
+{
+  "name": "cs2-econ-id-index/music-definitions",
+  "description": "CS2 music kit IDs.",
+  "snapshot_date": "2026-07-04",
+  "id_space": "music_kit_id",
+  "source": {
+    "game": "Counter-Strike 2",
+    "snapshot_date": "2026-07-04",
+    "vpk_dir": "game/csgo/pak01_dir.vpk",
+    "schema_entry": "scripts/items/items_game.txt",
+    "localization_entries": [
+      "resource/csgo_english.txt",
+      "resource/csgo_schinese.txt",
+      "resource/csgo_tchinese.txt"
+    ],
+    "steam_inf": {
+      "ClientVersion": "2000860",
+      "ServerVersion": "2000860",
+      "PatchVersion": "1.41.6.7",
+      "ProductName": "cs2",
+      "appID": "730",
+      "ServerAppID": "2347773",
+      "SourceRevision": "10797849",
+      "VersionDate": "Jul 03 2026",
+      "VersionTime": "11:45:52"
+    },
+    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
+  },
+  "count": 101,
+  "id_ranges": [
+    [
+      1,
+      76
+    ],
+    [
+      78,
+      96
+    ],
+    [
+      98,
+      103
+    ]
+  ],
+  "items": {
+    "1": {
+      "music_kit_id": 1,
+      "schema_name": "valve_cs2_01",
+      "name": {
+        "token": "#musickit_valve_cs2_01",
+        "en": "Valve, Counter-Strike 2",
+        "zh_hans": "Valve，反恐精英",
+        "zh_hant": "Valve - 《絕對武力 2》"
+      },
+      "description": {
+        "token": "#musickit_valve_cs2_01_desc",
+        "en": "The official music kit of Counter-Strike 2.",
+        "zh_hans": "反恐精英 官方音乐盒。",
+        "zh_hant": "絕對武力 2 的官方音樂包。"
+      },
+      "image_inventory": "econ/music_kits/valve_cs2_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_valve_cs2_01.vmdl"
+    },
+    "2": {
+      "music_kit_id": 2,
+      "schema_name": "valve_02",
+      "name": {
+        "token": "#musickit_valve_csgo_02",
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "description": {
+        "token": "#musickit_valve_csgo_02_desc",
+        "en": null,
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "image_inventory": "econ/music_kits/valve_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_valve_02.vmdl"
+    },
+    "3": {
+      "music_kit_id": 3,
+      "schema_name": "danielsadowski_01",
+      "name": {
+        "token": "#musickit_danielsadowski_01",
+        "en": "Daniel Sadowski, Crimson Assault",
+        "zh_hans": "Daniel Sadowski - 深红突击",
+        "zh_hant": "Daniel Sadowski - Crimson Assault"
+      },
+      "description": {
+        "token": "#musickit_danielsadowski_01_desc",
+        "en": "Video Game Composer Daniel Sadowski delivers Edgy Action mixed with CRAZY FAT beats in this pulsating, exhilarating Music Pack.",
+        "zh_hans": "在这个充满节奏感且令人振奋的音乐包中，电子游戏作曲家 Daniel Sadowski 将结合极度疯狂的打击感，带来激情四射的演奏。",
+        "zh_hant": "遊戲音樂作曲家 Daniel Sadowski 為音樂包創作了狂熱旋律，既前衛又激昂，讓人激奮不已。"
+      },
+      "image_inventory": "econ/music_kits/danielsadowski_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_danielsadowski_01.vmdl"
+    },
+    "4": {
+      "music_kit_id": 4,
+      "schema_name": "noisia_01",
+      "name": {
+        "token": "#musickit_noisia_01",
+        "en": "Noisia, Sharpened",
+        "zh_hans": "Noisia - 尖峰时刻",
+        "zh_hant": "Noisia - Sharpened"
+      },
+      "description": {
+        "token": "#musickit_noisia_01_desc",
+        "en": "Dutch Electronic Trio Noisia brings a tough, cinematic feel with a unique blend of tradition and progression.",
+        "zh_hans": "荷兰电子音乐家 Trio Noisia 独特地融合了传统与创新，将带来如同欣赏硬派电影大片的感觉。",
+        "zh_hant": "荷蘭電子樂三人組 Noisia 帶來的音樂強悍有電影感，以獨特的方式融合了傳統與創新。"
+      },
+      "image_inventory": "econ/music_kits/noisia_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_noisia_01.vmdl"
+    },
+    "5": {
+      "music_kit_id": 5,
+      "schema_name": "robertallaire_01",
+      "name": {
+        "token": "#musickit_robertallaire_01",
+        "en": "Robert Allaire, Insurgency",
+        "zh_hans": "Robert Allaire - 叛乱",
+        "zh_hant": "Robert Allaire - Insurgency"
+      },
+      "description": {
+        "token": "#musickit_robertallaire_01_desc",
+        "en": "Music to crush your enemies see them driven before you from award winning composer Robert Allaire.",
+        "zh_hans": "由屡获殊荣的作曲家 Robert Allaire 创作，让音乐碾碎你的敌人，看着他们先你一步而去吧。",
+        "zh_hant": "用音樂碾碎您的敵人。讓他們因獲獎作曲家 Robert Allaire 比你先走一步吧。"
+      },
+      "image_inventory": "econ/music_kits/robertallaire_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_robertallaire_01.vmdl"
+    },
+    "6": {
+      "music_kit_id": 6,
+      "schema_name": "seanmurray_01",
+      "name": {
+        "token": "#musickit_seanmurray_01",
+        "en": "Sean Murray, A*D*8",
+        "zh_hans": "Sean Murray - A*D*8",
+        "zh_hant": "Sean Murray - A*D*8"
+      },
+      "description": {
+        "token": "#musickit_seanmurray_01_desc",
+        "en": "From the composer of two of the world's biggest war games, comes a sonic loadout that will bring your enemies to Hell's Gate!!",
+        "zh_hans": "由世界上最大的两款战争游戏的作曲家倾情演绎，用音速武装全身，把你的敌人送上地狱之路吧！！",
+        "zh_hant": "由世上最大兩款戰爭遊戲的作曲家，以音波武裝將您的敵人送入地獄之門！！"
+      },
+      "image_inventory": "econ/music_kits/seanmurray_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_seanmurray_01.vmdl"
+    },
+    "7": {
+      "music_kit_id": 7,
+      "schema_name": "feedme_01",
+      "name": {
+        "token": "#musickit_feedme_01",
+        "en": "Feed Me, High Noon",
+        "zh_hans": "Feed Me - 如日中天",
+        "zh_hant": "Feed Me - High Noon"
+      },
+      "description": {
+        "token": "#musickit_feedme_01_desc",
+        "en": "Renowned elecronic musician Feed Me, brings a western corral showdown into a modern electronic space.",
+        "zh_hans": "大名鼎鼎的电音制作人 Feed Me 倾情呈现，让西部牛仔对决见识见识现代电子空间吧。",
+        "zh_hant": "知名電子音樂人 Feed Me 所呈現的是現代電子空間中的西部拓荒大秀。"
+      },
+      "image_inventory": "econ/music_kits/feedme_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_feedme_01.vmdl"
+    },
+    "8": {
+      "music_kit_id": 8,
+      "schema_name": "dren_01",
+      "name": {
+        "token": "#musickit_dren_01",
+        "en": "Dren, Death's Head Demolition",
+        "zh_hans": "Dren - 骷髅爆破",
+        "zh_hant": "Dren - Death's Head Demolition"
+      },
+      "description": {
+        "token": "#musickit_dren_01_desc",
+        "en": "From game music composer Dren, this cinematic, superhero-metal inspired music pack puts the 'ill' into KILL!",
+        "zh_hans": "由游戏音乐作曲家 Dren 制作，这个受超级英雄金属乐启发的大片级音乐包将让你从菜鸟变成大杀特杀的狂魔！",
+        "zh_hant": "由遊戲音樂作曲家 Dren 製作，這電影超級英雄金屬風的音樂包將使菜雞蛻變成大殺器！"
+      },
+      "image_inventory": "econ/music_kits/dren_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_dren_01.vmdl"
+    },
+    "9": {
+      "music_kit_id": 9,
+      "schema_name": "austinwintory_01",
+      "name": {
+        "token": "#musickit_austinwintory_01",
+        "en": "Austin Wintory, Desert Fire",
+        "zh_hans": "Austin Wintory - 沙漠之焰",
+        "zh_hant": "Austin Wintory - Desert Fire"
+      },
+      "description": {
+        "token": "#musickit_austinwintory_01_desc",
+        "en": "Grammy nominated game composer Austin Wintory asks, why bother hunting your enemies when you can lure them in with a deadly, admittedly insane, tango?",
+        "zh_hans": "格莱美提名的游戏作曲家 Austin Wintory 大感不解地问道：“当你可以用致命而又无比疯狂的探戈舞曲蛊惑你的敌人时，你何必还要那么急着去猎杀他们呢？”",
+        "zh_hant": "獲葛萊美獎提名的遊戲配樂作曲人 Austin Wintory 提問了，如果能用一個致命的瘋狂探戈把敵人引誘過來，又何必那麼麻煩的追著他們跑？"
+      },
+      "image_inventory": "econ/music_kits/austinwintory_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_austinwintory_01.vmdl"
+    },
+    "10": {
+      "music_kit_id": 10,
+      "schema_name": "sasha_01",
+      "name": {
+        "token": "#musickit_sasha_01",
+        "en": "Sasha, LNOE",
+        "zh_hans": "Sasha - 地球末夜",
+        "zh_hant": "Sasha - LNOE"
+      },
+      "description": {
+        "token": "#musickit_sasha_01_desc",
+        "en": "Immerse yourself in this cinematic soundtrack full of soaring strings, pulsating melodies and driving drums from the world renowned DJ / Producer Sasha",
+        "zh_hans": "由世界著名的 DJ / 音乐制作人 Sasha 制作的大片级配乐，使自己沉浸于这高昂的弦乐、富有节奏感的旋律和醉人的鼓声之中吧。",
+        "zh_hant": "讓自己沉浸在這支電影般的原聲帶中，滿滿的飛揚弦樂、動人旋律還有鼓聲震動，全都出自舉世知名的 DJ 兼製作人 Sasha 之手。"
+      },
+      "image_inventory": "econ/music_kits/sasha_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_sasha_01.vmdl"
+    },
+    "11": {
+      "music_kit_id": 11,
+      "schema_name": "skog_01",
+      "name": {
+        "token": "#musickit_skog_01",
+        "en": "Skog, Metal",
+        "zh_hans": "Skog - 金属",
+        "zh_hant": "Skog - Metal"
+      },
+      "description": {
+        "token": "#musickit_skog_01_desc",
+        "en": "A lesson in aggression from Metal producer, Skog.",
+        "zh_hans": "金属乐制作人 Skog 让你知道什么才叫侵略性。",
+        "zh_hant": "讓金屬樂創作者 Skog 教教您什麼才是煞氣。"
+      },
+      "image_inventory": "econ/music_kits/skog_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_skog_01.vmdl"
+    },
+    "12": {
+      "music_kit_id": 12,
+      "schema_name": "midnightriders_01",
+      "name": {
+        "token": "#musickit_midnightriders_01",
+        "en": "Midnight Riders, All I Want for Christmas",
+        "zh_hans": "Midnight Riders - 圣诞之欲",
+        "zh_hant": "Midnight Riders - All I Want for Christmas"
+      },
+      "description": {
+        "token": "#musickit_midnightriders_01_desc",
+        "en": "\"HAPPY HOLIDAYS, ****ERS!\"n    -Midnight Riders",
+        "zh_hans": "“节日快乐，*蛋们！”n -Midnight Riders",
+        "zh_hant": "「佳節快樂，**蛋們！」n  -Midnight Riders"
+      },
+      "image_inventory": "econ/music_kits/midnightriders_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_midnight_riders_01.vmdl"
+    },
+    "13": {
+      "music_kit_id": 13,
+      "schema_name": "mattlange_01",
+      "name": {
+        "token": "#musickit_mattlange_01",
+        "en": "Matt Lange, IsoRhythm",
+        "zh_hans": "Matt Lange - 同型节奏",
+        "zh_hant": "Matt Lange - IsoRhythm"
+      },
+      "description": {
+        "token": "#musickit_mattlange_01_desc",
+        "en": "Indulge your aural senses in a collection of cinematic, glitchy atmospheres and hard-hitting throbbing rhythms by electronic producer and innovator Matt Lange.",
+        "zh_hans": "让耳朵沉浸在大片级毛刺音乐的氛围中，随着电子音乐制作人和革新者 Matt Lange 带来的刚健有力的节奏一起脉动吧。",
+        "zh_hant": "來場聽覺饗宴，這是一個具電影感、干擾氛圍和強力搏動韻律的組曲，由電子樂製作人兼創新人士 Matt Lange 製做。"
+      },
+      "image_inventory": "econ/music_kits/mattlange_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_mattlange_01.vmdl"
+    },
+    "14": {
+      "music_kit_id": 14,
+      "schema_name": "mateomessina_01",
+      "name": {
+        "token": "#musickit_mateomessina_01",
+        "en": "Mateo Messina, For No Mankind",
+        "zh_hans": "Mateo Messina - 无人之境",
+        "zh_hant": "Mateo Messina - For No Mankind"
+      },
+      "description": {
+        "token": "#musickit_mateomessina_01_desc",
+        "en": "Own your enemies. Pure intensity by Grammy winning composer, Mateo Messina.",
+        "zh_hans": "征服你的敌人吧。格莱美大奖得主、作曲家 Mateo Messina 将带来摄人心魄的强音。",
+        "zh_hant": "玩弄敵人於掌心。由葛萊美得獎作曲家 Mateo Messina 獻上的純粹震撼力。"
+      },
+      "image_inventory": "econ/music_kits/mateomessina_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_mateomessina_01.vmdl"
+    },
+    "15": {
+      "music_kit_id": 15,
+      "schema_name": "hotlinemiami_01",
+      "name": {
+        "token": "#musickit_hotlinemiami_01",
+        "en": "Various Artists, Hotline Miami",
+        "zh_hans": "多名作曲家 - 迈阿密热线",
+        "zh_hant": "Various Artists - Hotline Miami"
+      },
+      "description": {
+        "token": "#musickit_hotlinemiami_01_desc",
+        "en": "A multitude of electronic artists deliver brutal beats in this exhilarating Music Pack from the iconic Hotline Miami.",
+        "zh_hans": "众多电子音乐艺术家将在这个振奋人心的《迈阿密热线》形象音乐包中释放残暴的打击。",
+        "zh_hant": "由風格各異的電子音樂人共同出手，在指標性遊戲《Hotline Miami》這個振奮人心的音樂包中帶來殘暴的節奏打擊。"
+      },
+      "image_inventory": "econ/music_kits/hotlinemiami_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_hotlinemiami_01.vmdl"
+    },
+    "16": {
+      "music_kit_id": 16,
+      "schema_name": "danielsadowski_02",
+      "name": {
+        "token": "#musickit_danielsadowski_02",
+        "en": "Daniel Sadowski, Total Domination",
+        "zh_hans": "Daniel Sadowski - 绝对统御",
+        "zh_hant": "Daniel Sadowski - Total Domination"
+      },
+      "description": {
+        "token": "#musickit_danielsadowski_02_desc",
+        "en": "Composer Daniel Sadowski raises the bar with aggressive electronic beats, creative sound fx and an exhilerating, driving, futuristic vibe. \"Warning: Will cause a rise in adrenaline!\"",
+        "zh_hans": "作曲家 Daniel Sadowski 将用他那强烈的打击感、创造性的声音效果和催人奋进、动力十足、充满未来主义的氛围让电子音乐登峰造极。“警告：肾上腺素飙升！”",
+        "zh_hant": "作曲家 Daniel Sadowski 把整個門檻都提高了，這組作品充滿激進的電子樂節奏、創意音效和一種令人興奮又有未來感的氛圍。「小心：腎上腺素即將飆高！」"
+      },
+      "image_inventory": "econ/music_kits/danielsadowski_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_danielsadowski_02.vmdl"
+    },
+    "17": {
+      "music_kit_id": 17,
+      "schema_name": "damjanmravunac_01",
+      "name": {
+        "token": "#musickit_damjanmravunac_01",
+        "en": "Damjan Mravunac, The Talos Principle",
+        "zh_hans": "Damjan Mravunac - 塔罗斯的法则",
+        "zh_hant": "Damjan Mravunac - The Talos Principle"
+      },
+      "description": {
+        "token": "#musickit_damjanmravunac_01_desc",
+        "en": "Composer Damjan Mravunac blends energetic cinematic grooves with epic choirs in this music pack featuring music from Croteam's critically acclaimed title \"The Talos Principle\".",
+        "zh_hans": "作曲家 Damjan Mravunac 将富有张力的大片级配乐与恢弘的唱诗班歌声融合于这一音乐包中，精选了由 Croteam 制作的广受好评的游戏作品《塔罗斯的法则》中的音乐。",
+        "zh_hant": "作曲家 Damjan Mravunac 所創作的音樂包混合了電影般的能量動感與史詩般的合唱於一身，擷取了 Croteam 出品、極富盛名的作品《The Talos Principle》的音樂精華。"
+      },
+      "image_inventory": "econ/music_kits/damjanmravunac_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_damjanmravunac_01.vmdl"
+    },
+    "18": {
+      "music_kit_id": 18,
+      "schema_name": "proxy_01",
+      "name": {
+        "token": "#musickit_proxy_01",
+        "en": "Proxy, Battlepack",
+        "zh_hans": "Proxy - 万夫莫敌包",
+        "zh_hant": "Proxy - Battlepack"
+      },
+      "description": {
+        "token": "#musickit_proxy_01_desc",
+        "en": "Russian Heavy Electronica Artist PROXY brings his own Unique heavy artillery to Counter Strike. Hybrid audio Weaponry fused with the finest studio technology makes this pack unique.",
+        "zh_hans": "俄罗斯重型电子乐作曲家 PROXY 为《反恐精英》带来了他自己独特的重音炮。混音武器与最棒的录音棚技术使这个音乐专辑变得独一无二。",
+        "zh_hant": "俄式重度電音藝術家 PROXY 為絕對武力帶來了他自己獨特的重砲。合成武器音效與最精細的混音室技術交迸出的火花創造了這份獨一無二的音樂包。"
+      },
+      "image_inventory": "econ/music_kits/proxy_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_proxy_01.vmdl"
+    },
+    "19": {
+      "music_kit_id": 19,
+      "schema_name": "kitheory_01",
+      "name": {
+        "token": "#musickit_kitheory_01",
+        "en": "Ki:Theory, MOLOTOV",
+        "zh_hans": "Ki:Theory - 莫洛托夫烈火",
+        "zh_hant": "Ki:Theory - MOLOTOV"
+      },
+      "description": {
+        "token": "#musickit_kitheory_01_desc",
+        "en": "Recording artist and DOTA TI4 performer, Ki:Theory drops BOMBS with this searing set of razor edge dark electronic rock.",
+        "zh_hans": "身为唱片艺术家和 DOTA TI4 的音乐表演者，Ki:Theory 融刀锋的炙热和黑暗的电子摇滚乐为一体，投下了“重磅炸弹”。",
+        "zh_hant": "錄音藝術家兼 Dota 第 4 屆國際錦標賽上的表演者 Ki:Theory 投下重磅巨彈！帶來這組燙手的銳利電子黑暗搖滾音樂包。"
+      },
+      "image_inventory": "econ/music_kits/kitheory_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_kitheory_01.vmdl"
+    },
+    "20": {
+      "music_kit_id": 20,
+      "schema_name": "troelsfolmann_01",
+      "name": {
+        "token": "#musickit_troelsfolmann_01",
+        "en": "Troels Folmann, Uber Blasto Phone",
+        "zh_hans": "Troels Folmann - 超爆话筒",
+        "zh_hant": "Troels Folmann - Uber Blasto Phone"
+      },
+      "description": {
+        "token": "#musickit_troelsfolmann_01_desc",
+        "en": "Triumphant Blastophones combine with contemporary Uberpulse in this explosive collection by ultra award winning composer Troels Folmann.",
+        "zh_hans": "诉说胜利的超爆话筒与现代超级脉冲相结合，这就是屡获殊荣的作曲家 Troels Folmann 带来的劲爆专辑。",
+        "zh_hant": "勝利號角般的樂聲結合現代性的脈動創造出這套炸裂全場的組曲，創作者為贏得無數獎項的得獎作曲家 Troels Folmann。"
+      },
+      "image_inventory": "econ/music_kits/troelsfolmann_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_troelsfolmann_01.vmdl"
+    },
+    "21": {
+      "music_kit_id": 21,
+      "schema_name": "kellybailey_01",
+      "name": {
+        "token": "#musickit_kellybailey_01",
+        "en": "Kelly Bailey, Hazardous Environments",
+        "zh_hans": "Kelly Bailey - 有害物质环境",
+        "zh_hant": "Kelly Bailey - Hazardous Environments"
+      },
+      "description": {
+        "token": "#musickit_kellybailey_01_desc",
+        "en": "Kelly Bailey, composer of Valve's Half-Life series, creates an arsenal of apocalyptic new music inspired by the darker side of the Half-Life universe.",
+        "zh_hans": "Kelly Bailey，Valve《半条命》系列的作曲家，受《半条命》游戏世界的阴暗面启发，创作出一套全新的核灾变式音乐。",
+        "zh_hant": "Kelly Bailey，Valve《戰慄時空》系列的作曲家，創作出一組了受《戰慄時空》宇宙的黑暗面啟發的全新末世風音樂。"
+      },
+      "image_inventory": "econ/music_kits/kellybailey_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_kellybailey_01.vmdl"
+    },
+    "22": {
+      "music_kit_id": 22,
+      "schema_name": "skog_02",
+      "name": {
+        "token": "#musickit_skog_02",
+        "en": "Skog, II-Headshot",
+        "zh_hans": "Skog - II-爆头",
+        "zh_hant": "Skog - II-Headshot"
+      },
+      "description": {
+        "token": "#musickit_skog_02_desc",
+        "en": "Metal composer and producer Jocke Skog returns with an all new, hard hitting metal kit, turning the rest of the CS:GO Music Kits into something cute, warm and fuzzy. Now go become MVP so everyone can hear your awesomeness!",
+        "zh_hans": "金属乐作曲家和制作人 Jocke Skog 携着全新的强力金属音乐盒回来了，他让CS:GO余下的音乐盒变得可爱、温暖人心和模糊。现在赶紧成为 MVP，让所有人都能听到您那令人敬畏的声音吧！",
+        "zh_hant": "金屬樂作曲家兼製作人 Jocke Skog 帶著全新的強力重擊金屬音樂包回歸。此組曲一出，其它 CS:GO 音樂包都成了可愛溫馨舒適小曲。現在就去贏得 MVP 讓每個人都聽見您有多厲害！"
+      },
+      "image_inventory": "econ/music_kits/skog_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_skog_02.vmdl"
+    },
+    "23": {
+      "music_kit_id": 23,
+      "schema_name": "danielsadowski_03",
+      "name": {
+        "token": "#musickit_danielsadowski_03",
+        "en": "Daniel Sadowski, The 8-Bit Kit",
+        "zh_hans": "Daniel Sadowski - 8 位音乐盒",
+        "zh_hant": "Daniel Sadowski - The 8-Bit Kit"
+      },
+      "description": {
+        "token": "#musickit_danielsadowski_03_desc",
+        "en": "Daniel Sadowski creates the first ever 8-bit Music Kit for Counter-Strike complete with authentic 8-bit sounds.",
+        "zh_hans": "Daniel Sadowski 首次用纯正的 8 位音效为 反恐精英 创作出了 8 位音乐盒。",
+        "zh_hant": "Daniel Sadowski 使用純正的 8 位元音效為絕對武力創作了首個 8 位元音樂包。"
+      },
+      "image_inventory": "econ/music_kits/danielsadowski_03",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_danielsadowski_03.vmdl"
+    },
+    "24": {
+      "music_kit_id": 24,
+      "schema_name": "awolnation_01",
+      "name": {
+        "token": "#musickit_awolnation_01",
+        "en": "AWOLNATION, I Am",
+        "zh_hans": "AWOLNATION - 就是我",
+        "zh_hant": "AWOLNATION - I Am"
+      },
+      "description": {
+        "token": "#musickit_awolnation_01_desc",
+        "en": "AWOLNATION Alternative Rocker AWOLNATION brings you a music kit for the ages. This kit is jam-packed with an eclectic selection of tunes and includes cuts from singles 'I Am' and multi-platinum hit 'Sail'.",
+        "zh_hans": "AWOLNATION 另类摇滚乐手 AWOLNATION 为您带来划时代的音乐盒。这个音乐盒充满着不同类型的音调，包括来自单曲“就是我”和多白金摇滚乐“启航”的剪辑。",
+        "zh_hant": "AWOLNATION 另類搖滾樂團 AWOLNATION 為您帶來值得永久珍藏的音樂包。此音樂包收錄了多首曲風迥異的金曲，以及單曲\"I Am\"和多白金銷量的熱門歌曲\"Sail\"片段。"
+      },
+      "image_inventory": "econ/music_kits/awolnation_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_awolnation_01.vmdl"
+    },
+    "25": {
+      "music_kit_id": 25,
+      "schema_name": "mordfustang_01",
+      "name": {
+        "token": "#musickit_mordfustang_01",
+        "en": "Mord Fustang, Diamonds",
+        "zh_hans": "Mord Fustang - 永恒之钻",
+        "zh_hant": "Mord Fustang - Diamonds"
+      },
+      "description": {
+        "token": "#musickit_mordfustang_01_desc",
+        "en": "Diamonds. They are forever. Dive into the arpeggiotron of Mord Fustang with this fresh set of grooves and atmospheres.",
+        "zh_hans": "钻石。它们是永恒的。随着这部充满清新旋律和气氛的专辑深入 Mord Fustang 的电子琶音吧。",
+        "zh_hant": "鑽石恆久遠，一顆永流傳。投入 Mord Fustang 的快速電子琶音之中，享受這一組全新的律動與氛圍。"
+      },
+      "image_inventory": "econ/music_kits/mordfustang_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_mordfustang_01.vmdl"
+    },
+    "26": {
+      "music_kit_id": 26,
+      "schema_name": "michaelbross_01",
+      "name": {
+        "token": "#musickit_michaelbross_01",
+        "en": "Michael Bross, Invasion!",
+        "zh_hans": "Michael Bross - 大举入侵！",
+        "zh_hant": "Michael Bross - Invasion!"
+      },
+      "description": {
+        "token": "#musickit_michaelbross_01_desc",
+        "en": "Michael Bross conjures epic / cinematic techno-grunge to make you feel like a true badass in battle.",
+        "zh_hans": "Michael Bross 奏响的史诗/电影级技术邋遢摇滚会让你感觉自己成为了战斗中真正的王者。",
+        "zh_hant": "Michael Bross 結合了史詩與電影在鐵克諾加頹廢搖滾的樂音之中，讓您在戰鬥中充滿身為狠角色的感受。"
+      },
+      "image_inventory": "econ/music_kits/michaelbross_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_michaelbross_01.vmdl"
+    },
+    "27": {
+      "music_kit_id": 27,
+      "schema_name": "ianhultquist_01",
+      "name": {
+        "token": "#musickit_ianhultquist_01",
+        "en": "Ian Hultquist, Lion's Mouth",
+        "zh_hans": "Ian Hultquist - 雄狮之口",
+        "zh_hant": "Ian Hultquist - Lion's Mouth"
+      },
+      "description": {
+        "token": "#musickit_ianhultquist_01_desc",
+        "en": "Mixing pulsating strings and synths with pounding war drums, prepare yourself for battle with this thunderous soundtrack from composer Ian Hultquist.",
+        "zh_hans": "以敲打战鼓的方式将脉动的音符与合成乐相结合，准备好与作曲家 Ian Hultquist 创作的这部雷鸣般的配乐一起战斗吧。",
+        "zh_hant": "混合了讓人悸動的弦樂與合成樂，再加上隆隆的戰鼓聲，作曲家 Ian Hultquist 帶來的強有力原聲帶讓您準備好上戰場一較高下。"
+      },
+      "image_inventory": "econ/music_kits/ianhultquist_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_ianhultquist_01.vmdl"
+    },
+    "28": {
+      "music_kit_id": 28,
+      "schema_name": "newbeatfund_01",
+      "name": {
+        "token": "#musickit_newbeatfund_01",
+        "en": "New Beat Fund, Sponge Fingerz",
+        "zh_hans": "New Beat Fund - 海绵手指",
+        "zh_hant": "New Beat Fund - Sponge Fingerz"
+      },
+      "description": {
+        "token": "#musickit_newbeatfund_01_desc",
+        "en": "Sunny surf rock with elements of hip-hop, punk and garage pop. Keep it real and get headshots.",
+        "zh_hans": "阳光的冲浪摇滚搭配着嘻哈乐、朋克风和车库流行乐。相信自己，把敌人的脑袋统统爆掉。",
+        "zh_hant": "陽光衝浪搖滾加上嘻哈、龐克與車庫流行元素。放手一戰，爆頭擊殺。"
+      },
+      "image_inventory": "econ/music_kits/newbeatfund_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_newbeatfund_01.vmdl"
+    },
+    "29": {
+      "music_kit_id": 29,
+      "schema_name": "beartooth_01",
+      "name": {
+        "token": "#musickit_beartooth_01",
+        "en": "Beartooth, Disgusting",
+        "zh_hans": "Beartooth - 令人发指",
+        "zh_hant": "Beartooth - Disgusting"
+      },
+      "description": {
+        "token": "#musickit_beartooth_01_desc",
+        "en": "Beartooth brings an agressive back-to-basics hardcore stomp that gets crowds moving and breaking stuff. A perfect soundtrack for your no-scope scout frags. Rock 'till you're dead.",
+        "zh_hans": "Beartooth 带来了充满侵略性的本格硬核践踏式音乐，能让观众变得狂躁不安。非常适合你们这群用鸟狙不开镜的狙击狂魔。用力摇滚，至死方休。",
+        "zh_hant": "Beartooth 帶來能讓觀眾燥動起來、氣勢洶洶的返璞歸真重硬核節奏。最適合在用 Scout 不用開鏡擊殺敵人時聆聽。盡情搖滾，至死方休！"
+      },
+      "image_inventory": "econ/music_kits/beartooth_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_beartooth_01.vmdl"
+    },
+    "30": {
+      "music_kit_id": 30,
+      "schema_name": "lenniemoore_01",
+      "name": {
+        "token": "#musickit_lenniemoore_01",
+        "en": "Lennie Moore, Java Havana Funkaloo",
+        "zh_hans": "Lennie Moore - 爪哇哈瓦那放克乐",
+        "zh_hant": "Lennie Moore - Java Havana Funkaloo"
+      },
+      "description": {
+        "token": "#musickit_lenniemoore_01_desc",
+        "en": "Game Composer Lennie Moore serves an aromatic, spicy blend of Jazzy Funk. Delicious when served cold, like the corpses of your enemies after you're done with them.",
+        "zh_hans": "游戏作曲家 Lennie Moore 为您献上一部芬芳与辛辣相混合的爵士放克乐。冷冻时风味最佳，就和那些被您干掉的敌人的尸体一样。",
+        "zh_hant": "遊戲作曲家 Lennie Moore 獻上一道芳香又辛辣的爵士放克。冷冷地聽也對味，正像被您火爆了結後的敵人屍體一樣。"
+      },
+      "image_inventory": "econ/music_kits/lenniemoore_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_lenniemoore_01.vmdl"
+    },
+    "31": {
+      "music_kit_id": 31,
+      "schema_name": "darude_01",
+      "name": {
+        "token": "#musickit_darude_01",
+        "en": "Darude, Moments CSGO",
+        "zh_hans": "Darude - CSGO 精彩时刻",
+        "zh_hant": "Darude - Moments CSGO"
+      },
+      "description": {
+        "token": "#musickit_darude_01_desc",
+        "en": "Yield freely in the soundscapes of Finnish producer Darude's familiar musical flavours and tones. Enriching yourself with access to a heavy fusion of progressive overtones and scores of tingling melodic structure from the sounds banks of one of dance music's most renowned pioneers.",
+        "zh_hans": "向芬兰制作人 Darude 创作的音景中熟悉的音乐旋律和音调献上膝盖。由最负盛名的先驱创作，让自己畅游在渐进式的泛音和音库中激动人心的旋律结构的重度结合之中吧。",
+        "zh_hant": "放心屈服於充滿芬蘭創作者 Darude 音樂風味與格調的音景之中吧。 來自一位著名的舞曲先驅的音樂作品集，讓自己沈浸於具革新泛音及刺激旋律結構的重節奏混合音樂。"
+      },
+      "image_inventory": "econ/music_kits/darude_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_darude_01.vmdl"
+    },
+    "32": {
+      "music_kit_id": 32,
+      "schema_name": "beartooth_02",
+      "name": {
+        "token": "#musickit_beartooth_02",
+        "en": "Beartooth, Aggressive",
+        "zh_hans": "Beartooth - 咄咄逼人",
+        "zh_hant": "Beartooth - Aggressive"
+      },
+      "description": {
+        "token": "#musickit_beartooth_02_desc",
+        "en": "Beartooth is back for round two. This new music kit hits harder and is even more aggressive. We've also made the MVP anthem extra heavy so your opponents feel really bad after they've lost to you.",
+        "zh_hans": "Beartooth 再次回归，展开了第二轮音乐攻势。这个新的音乐盒节奏更加强劲，并且比以往都要咄咄逼人。我们也让 MVP 凯歌变得异常“沉重”，这样你的对手就会在被你击败后感到糟糕透顶。",
+        "zh_hant": "Beartooth 再次回歸。這全新的音樂包比上回的節奏更強烈，更氣勢洶洶。而且我們再三加強了 MVP 主題曲的節奏，這樣您的對手在落敗的時候情緒便會更加低落。"
+      },
+      "image_inventory": "econ/music_kits/beartooth_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_beartooth_02.vmdl"
+    },
+    "33": {
+      "music_kit_id": 33,
+      "schema_name": "blitzkids_01",
+      "name": {
+        "token": "#musickit_blitzkids_01",
+        "en": "Blitz Kids, The Good Youth",
+        "zh_hans": "Blitz Kids - 有为青年",
+        "zh_hant": "Blitz Kids - The Good Youth"
+      },
+      "description": {
+        "token": "#musickit_blitzkids_01_desc",
+        "en": "British Pop/Punk band Blitz Kids brings you the perfect music kit for rushing B while thinking about those night drives you had with your friends in High School. This kit is for going fast and feeling young.",
+        "zh_hans": "英国流行乐/朋克乐队 Blitz Kids 为你带来一边突击 B 区，一边思考你高中时与好友深夜飙车美好时光的完美音乐盒。这个音乐盒节奏明快，充满年轻人的活力。",
+        "zh_hant": "英式搖滾 / 龐克樂團 Blitz Kids 為大家帶來能讓您在突擊 B 點的路上，回想起高中時期與好友深夜飆車美好時光的音樂包。飆速疾走與感受青春時這個音樂包再適合不過。"
+      },
+      "image_inventory": "econ/music_kits/blitzkids_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_blitzkids_01.vmdl"
+    },
+    "34": {
+      "music_kit_id": 34,
+      "schema_name": "hundredth_01",
+      "name": {
+        "token": "#musickit_hundredth_01",
+        "en": "Hundredth, FREE",
+        "zh_hans": "Hundredth - 冲破藩篱",
+        "zh_hant": "Hundredth - FREE"
+      },
+      "description": {
+        "token": "#musickit_hundredth_01_desc",
+        "en": "Hundredth is bringing heavy to the world with their unique take on melodic hardcore. Break free or return to Dust with this perfect soundtrack for fragging the unworthy.",
+        "zh_hans": "Hundredth 用他们对旋律硬核的独到见解将重音乐带到了这个世界。听着这完美的配乐，冲破藩篱，回到炙热沙城，粉碎那些恶徒吧。",
+        "zh_hant": "Hundredth 以他們對旋律硬核獨特的見解把重金屬帶到這個世界。聽著這絕配的音樂逃離束縛（《Break Free》）或回到 Dust 炸爆那些不值一提的人吧。"
+      },
+      "image_inventory": "econ/music_kits/hundredth_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_hundredth_01.vmdl"
+    },
+    "35": {
+      "music_kit_id": 35,
+      "schema_name": "neckdeep_01",
+      "name": {
+        "token": "#musickit_neckdeep_01",
+        "en": "Neck Deep, Life's Not Out To Get You",
+        "zh_hans": "Neck Deep - 人生何处不青山",
+        "zh_hant": "Neck Deep - Life's Not Out To Get You"
+      },
+      "description": {
+        "token": "#musickit_neckdeep_01_desc",
+        "en": "Sometimes you just need some Pop Punk to get you through the day. Whether it is dealing with campers or losing a massive kill streak, Neck Deep is here to prove that Life's Not Out To Get You, but the other team still is.",
+        "zh_hans": "有时候，你真的只需要听些流行朋克乐来帮你度过一整天。无论是在对付蹲坑汉还是陷入疯狂的大杀特杀，Neck Deep 都将在此为你带来“人生何处不青山”，不过另外一支队伍可留不得青山了。",
+        "zh_hant": "有時候就是要聽著流行龐克渡過艱苦的一天。不論是被蹲點狙擊手為難，還是被斷掉超高的連殺，Neck Deep 在此向大家證明人生並沒有故意要針對您（《Life's Not Out To Get You》），但敵方隊伍絕對有意。"
+      },
+      "image_inventory": "econ/music_kits/neckdeep_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_neckdeep_01.vmdl"
+    },
+    "36": {
+      "music_kit_id": 36,
+      "schema_name": "roam_01",
+      "name": {
+        "token": "#musickit_roam_01",
+        "en": "Roam, Backbone",
+        "zh_hans": "Roam - 决心",
+        "zh_hant": "Roam - Backbone"
+      },
+      "description": {
+        "token": "#musickit_roam_01_desc",
+        "en": "Roam delivers fast, straight-forward Pop Punk that gets crowd and players alike moving. Prove you have a Backbone with this perfect soundtrack for rushing in and obliterating the other team before they even realize they're deadweight.",
+        "zh_hans": "Roam 为你带来快节拍且直截了当的流行朋克乐，好让观众和玩家都动起来。 搭配这完美的配乐，在另一支队伍还没反应到自己有多渣前突击并歼灭他们，证明你的决心吧。",
+        "zh_hant": "Roam 為大家帶來快節奏且直接了當的流行龐克，無論是觀眾還是玩家都會跟著音樂動起來。帶著這個音樂包突襲敵人，在對方還未搞清楚狀況之前將其隊伍殲滅，證明自己是個有「Backbone」（骨氣）的人吧。"
+      },
+      "image_inventory": "econ/music_kits/roam_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_roam_01.vmdl"
+    },
+    "37": {
+      "music_kit_id": 37,
+      "schema_name": "twinatlantic_01",
+      "name": {
+        "token": "#musickit_twinatlantic_01",
+        "en": "Twin Atlantic, GLA",
+        "zh_hans": "Twin Atlantic - GLA",
+        "zh_hant": "Twin Atlantic - GLA"
+      },
+      "description": {
+        "token": "#musickit_twinatlantic_01_desc",
+        "en": "Heavier, rowdier, and louder than ever, Twin Atlantic comes to CS:GO ready to help you melt the faces with the firepower of Scottish rock.",
+        "zh_hans": "比以往都要沉重、喧闹和响亮，Twin Atlantic 降临到CS:GO，准备好用苏格兰摇滚的火力来助你对敌人造成心灵震爆。",
+        "zh_hant": "Twin Atlantic 為 CS:GO 帶來比以往更重節奏、更喧鬧和更大聲的音樂，以蘇格蘭搖滾的火力助大家震懾敵人。"
+      },
+      "image_inventory": "econ/music_kits/twinatlantic_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_twinatlantic_01.vmdl"
+    },
+    "38": {
+      "music_kit_id": 38,
+      "schema_name": "skog_03",
+      "name": {
+        "token": "#musickit_skog_03",
+        "en": "Skog, III-Arena",
+        "zh_hans": "Skog - III-竞技场",
+        "zh_hant": "Skog - III-Arena"
+      },
+      "description": {
+        "token": "#musickit_skog_03_desc",
+        "en": "Skog is back with a third crushing metal kit. This time with an electro-organic twist to the music, combining massive guitar riffs with equally massive drops, loop elements and drones.",
+        "zh_hans": "Skog 带着第三部碾压金属音乐盒回来了。这一次他们将为音乐带来有机电的转变，结合大量的吉他乐段，配以等量巨大的摔落、循环元素和低鸣。",
+        "zh_hant": "Skog 帶著第三部粉碎重金屬音樂包再次到來。這次的音樂添加了活潑的電子風，在大量的吉他重覆樂段中結合了同樣多的高潮樂段、循環元素以及持續音。"
+      },
+      "image_inventory": "econ/music_kits/skog_03",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_skog_03.vmdl"
+    },
+    "39": {
+      "music_kit_id": 39,
+      "schema_name": "theverkkars_01",
+      "name": {
+        "token": "#musickit_theverkkars_01",
+        "en": "The Verkkars, EZ4ENCE",
+        "zh_hans": "The Verkkars - EZ4ENCE",
+        "zh_hant": "The Verkkars - EZ4ENCE"
+      },
+      "description": {
+        "token": "#musickit_theverkkars_01_desc",
+        "en": "The Verkkars rise through the Finnish charts with a heart-pounding tribute to ENCE. Can it really be so EZ?",
+        "zh_hans": "The Verkkars 凭借这首向 ENCE 致敬的动人心弦之曲在芬兰排行榜上崭露头角。要不要这么 EZ ？",
+        "zh_hant": "The Verkkars 憑著這首向 ENCE 致敬的震撼心靈之作登上芬蘭音樂排行榜。真的有那麼 EZ 嗎？"
+      },
+      "image_inventory": "econ/music_kits/theverkkars_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_theverkkars_01.vmdl"
+    },
+    "40": {
+      "music_kit_id": 40,
+      "schema_name": "halo_01",
+      "name": {
+        "token": "#musickit_halo_01",
+        "en": "Halo, The Master Chief Collection",
+        "zh_hans": "《光环：士官长合集》",
+        "zh_hant": "Halo - The Master Chief Collection"
+      },
+      "description": {
+        "token": "#musickit_halo_01_desc",
+        "en": "Give your Counter Strike auditory experience a legendary makeover with the Master Chief Collection Music Pack, featuring iconic musical moments from the Halo universe. © 2019 343 Industries. All rights reserved. Used with permission from 343 Industries. Halo: The Master Chief Collection and the Halo logo are trademarks of the Microsoft group of companies.",
+        "zh_hans": "士官长合集音乐盒包含来自《光环》宇宙的标志性音乐时刻，会使你在反恐精英游戏中的听觉体验获得一个传奇般的改变。© 2019 343 Industries.所有权利保留。由© 2019 343 Industries.授权。《光环：士官长合集》与《光环》图标为微软集团的注册商标。",
+        "zh_hant": "以由 Halo 宇宙中象徵性的音樂時刻組成的《Master Chief Collection》音樂包，為自己的絕對武力音訊體驗帶來傳奇改造。© 2019 343 Industries。版權所有。由 343 Industries 授權使用。《Halo: The Master Chief Collection》和 Halo 標誌均為 Microsoft 公司集團的商標。"
+      },
+      "image_inventory": "econ/music_kits/halo_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_halo_01.vmdl"
+    },
+    "41": {
+      "music_kit_id": 41,
+      "schema_name": "scarlxrd_01",
+      "name": {
+        "token": "#musickit_scarlxrd_01",
+        "en": "Scarlxrd: King, Scar",
+        "zh_hans": "Scarlxrd: 疤王",
+        "zh_hant": "Scarlxrd: King - Scar"
+      },
+      "description": {
+        "token": "#musickit_scarlxrd_01_desc",
+        "en": "Scarlxrd blends heavy trap beats with a flow and delivery that creates his own unique subgenre. With this exciting blend his live shows capture the attention of everyone in the crowd.",
+        "zh_hans": "Scarlxrd 将重金属节拍与创造出他独有流派的律动和表演风格结合。通过这种令人激动的融合，他的现场表演吸引了所有人的注意。",
+        "zh_hant": "Scarlxrd 將重陷阱拍子融入自己的表演風格，製造出屬於他獨特的音樂子流派。如他在現場表演此令人興奮的混合音樂總能抓住所有觀眾的注意力。"
+      },
+      "image_inventory": "econ/music_kits/scarlxrd_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_scarlxrd_01.vmdl"
+    },
+    "42": {
+      "music_kit_id": 42,
+      "schema_name": "hlalyx_01",
+      "name": {
+        "token": "#musickit_hlalyx_01",
+        "en": "Half-Life: Alyx, Anti-Citizen",
+        "zh_hans": "《半衰期：爱莉克斯》，反叛者",
+        "zh_hant": "《戰慄時空：艾莉克絲》- 反公民"
+      },
+      "description": {
+        "token": "#musickit_hlalyx_01_desc",
+        "en": "This music kit commemorates Half-Life: Alyx, Valve's VR return to the Half-Life series. You are humanity's only chance for survival, and your immersive environmental interactions continue in Counter-Strike: Global Offensive.",
+        "zh_hans": "这是纪念《半衰期：爱莉克斯》的音乐盒，代表了Valve利用虚拟现实技术让《半衰期》系列得以回归。你是人类生存的唯一机会, 并且你的沉浸式环境互动会在《反恐精英：全球攻势》中得以延续。",
+        "zh_hant": "本音樂包旨在紀念 Valve 重返《戰慄時空》系列的 VR 大作：《戰慄時空：艾莉克絲》。 您是人類存活下去的最後一絲希望，您的沉浸式環境互動體驗也將在《絕對武力：全球攻勢》延續下去。"
+      },
+      "image_inventory": "econ/music_kits/hlalyx_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_hlalyx_01.vmdl"
+    },
+    "43": {
+      "music_kit_id": 43,
+      "schema_name": "austinwintory_02",
+      "name": {
+        "token": "#musickit_austinwintory_02",
+        "en": "Austin Wintory, Bachram",
+        "zh_hans": "Austin Wintory - 巴克拉姆",
+        "zh_hant": "Austin Wintory - Bachram"
+      },
+      "description": {
+        "token": "#musickit_austinwintory_02_desc",
+        "en": "Austin Wintory mixes Celtic fantasy with sizzling electronics and a generous helping of Peter Hollens' vocals in this genre-bending Music Kit.",
+        "zh_hans": "Austin Wintory将凯尔特幻想风的音乐与低沉的电子音混合在一起，并通过Peter Hollens的人声进行调和，形成了这一类型糅合的音乐盒。",
+        "zh_hant": "Austin Wintory 混合了賽爾提克神話與熱燒的電子樂，再加上大份量的 Peter Hollens 嗓音，調製了這份跨曲風的音樂包。"
+      },
+      "image_inventory": "econ/music_kits/austinwintory_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_austinwintory_02.vmdl"
+    },
+    "44": {
+      "music_kit_id": 44,
+      "schema_name": "dren_02",
+      "name": {
+        "token": "#musickit_dren_02",
+        "en": "Dren, Gunman Taco Truck",
+        "zh_hans": "Dren - 枪炮卷饼卡车",
+        "zh_hant": "Dren - Gunman Taco Truck"
+      },
+      "description": {
+        "token": "#musickit_dren_02_desc",
+        "en": "The apocalyptic mariachi soundtrack from the indie game hit, Gunman Taco Truck, comes to CS:GO with intense Mexican flavored tunes like Pollo Diablo and Persecución de Helltain!",
+        "zh_hans": "来自独立游戏大作《枪手的卷饼卡车》中的末日流浪乐队，为CS:GO带来了具有浓烈的墨西哥风味的原声音乐，例如《魔鬼鸡》和《地狱追逐》！",
+        "zh_hant": "這組末世風墨西哥街頭樂原為熱門獨立遊戲《Gunman Taco Truck》的原聲帶，現在為 CS:GO 帶來墨西哥風味強烈的的曲調，包括 Pollo Diablo 還有 Persecución de Helltain！"
+      },
+      "image_inventory": "econ/music_kits/dren_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_dren_02.vmdl"
+    },
+    "45": {
+      "music_kit_id": 45,
+      "schema_name": "danielsadowski_04",
+      "name": {
+        "token": "#musickit_danielsadowski_04",
+        "en": "Daniel Sadowski, Eye of the Dragon",
+        "zh_hans": "Daniel Sadowski - 巨龙之眼",
+        "zh_hant": "Daniel Sadowski - Eye of the Dragon"
+      },
+      "description": {
+        "token": "#musickit_danielsadowski_04_desc",
+        "en": "From the composer who brought you \"Total Domination\", \"The 8-Bit Kit\" and \"Crimson Assault\", comes \"Eye Of The Dragon\". Music composer Daniel Sadowski mixes Ninjas + Guns + Hip-Hop + Techno to create an action-packed Music Kit. <i>Ninjas are known for their fast and precise attacks, yet they can be invisible to their enemy.</i>",
+        "zh_hans": "曾创作出《绝对统御》、《8 位音乐盒》和《深红突击》的作曲家带来的全新作品——《巨龙之眼》。作曲家Daniel Sadowski融合了忍者，枪声，嘻哈和科技感，从而创造出了这个动感十足的音乐盒。 <i>忍者们以快速精确的攻击而闻名，但是敌人根本看不见他们。</i>",
+        "zh_hant": "曾為您帶來音樂包《Total Domination》、《The 8-Bit Kit》和《Crimson Assault》的作曲家 Daniel Sadowski 這回獻上《Eye Of The Dragon》。音樂人 Daniel Sadowski 混合了忍者、槍枝、嘻哈和鐵克諾，創造了一個動作緊湊的音樂包。<b>忍者最為人所知的是其快速精準的攻擊手法，而且敵人完全無法捉摸其行蹤。</b>"
+      },
+      "image_inventory": "econ/music_kits/danielsadowski_04",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_danielsadowski_04.vmdl"
+    },
+    "46": {
+      "music_kit_id": 46,
+      "schema_name": "treeadams_benbromfield_01",
+      "name": {
+        "token": "#musickit_treeadams_benbromfield_01",
+        "en": "Tree Adams and Ben Bromfield, M.U.D.D. FORCE",
+        "zh_hans": "Tree Adams 和 Ben Bromfield - M.U.D.D. 军团",
+        "zh_hant": "Tree Adams 與 Ben Bromfield - M.U.D.D. FORCE"
+      },
+      "description": {
+        "token": "#musickit_treeadams_benbromfield_01_desc",
+        "en": "Alchemists of a powerful chaos that is M.U.D.D. FORCE - composers Tree Adams and Ben Bromfield weld epic battle motifs and grinding synths into a Maelstrom of full throttle destruction.",
+        "zh_hans": "M.U.D.D. 军团是一群拥有着强大的混沌之力的炼金术士——作曲家Tree Adams和Ben Bromfield将史诗级的战斗画面和无休止的电子合成音焊入了一场马力全开的破坏漩涡之中。",
+        "zh_hant": "M.U.D.D. FORCE 由操縱強大混沌之力的煉金術士組成——作曲家 Tree Adams 和 Ben Bromfield 將史詩式戰鬥主題與嚴苛的合成器音效結合，煉成一股擁有巨大破壞力的漩渦。"
+      },
+      "image_inventory": "econ/music_kits/treeadams_benbromfield_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_treeadams_benbromfield_01.vmdl"
+    },
+    "47": {
+      "music_kit_id": 47,
+      "schema_name": "timhuling_01",
+      "name": {
+        "token": "#musickit_timhuling_01",
+        "en": "Tim Huling, Neo Noir",
+        "zh_hans": "Tim Huling - 新黑色电影",
+        "zh_hant": "Tim Huling - Neo Noir"
+      },
+      "description": {
+        "token": "#musickit_timhuling_01_desc",
+        "en": "Composer Tim Huling delivers classic film-noir style tracks blended with contemporary grooves and beats.",
+        "zh_hans": "作曲家Tim Huling提供了经典的黑色电影风格的曲目，其中又融合了现代的节奏和节拍。",
+        "zh_hant": "作曲家 Tim Huling 為大家帶來融合當代韻律與節拍的經典黑色電影風格樂曲。"
+      },
+      "image_inventory": "econ/music_kits/timhuling_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_timhuling_01.vmdl"
+    },
+    "48": {
+      "music_kit_id": 48,
+      "schema_name": "sammarshall_01",
+      "name": {
+        "token": "#musickit_sammarshall_01",
+        "en": "Sam Marshall, Bodacious",
+        "zh_hans": "Sam Marshall - 大胆尝试",
+        "zh_hant": "Sam Marshall - Bodacious"
+      },
+      "description": {
+        "token": "#musickit_sammarshall_01_desc",
+        "en": "Inspired by the funky video game music of the early 90s, composer Sam Marshall cooks up some classic game nostalgia with a spicy modern sauce.",
+        "zh_hans": "作曲家Sam Marshall受到90年代初期时髦的电子游戏音乐的启发，以刺激的现代调料烹饪出一些经典的游戏怀旧情调。",
+        "zh_hant": "受 90 年代初的放克電子遊戲音樂啟發，作曲家 Sam Marshall 編寫了幾首有現代趣味的經典遊戲懷舊風樂曲。"
+      },
+      "image_inventory": "econ/music_kits/sammarshall_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_sammarshall_01.vmdl"
+    },
+    "49": {
+      "music_kit_id": 49,
+      "schema_name": "mattlevine_01",
+      "name": {
+        "token": "#musickit_mattlevine_01",
+        "en": "Matt Levine, Drifter",
+        "zh_hans": "Matt Levine - 漂泊者",
+        "zh_hant": "Matt Levine - Drifter"
+      },
+      "description": {
+        "token": "#musickit_mattlevine_01_desc",
+        "en": "Composer Matt Levine delivers raw swagger in this gritty homage to the Spaghetti Western. It has never felt better to say, \"go ahead, make my day...\"",
+        "zh_hans": "作曲家Matt Levine在这首曲子中向意大利西部片致以不加掩饰的敬意。“有种你就放马过来，看我怎么收拾你...”没有比说出这话更爽的了。",
+        "zh_hant": "作曲家 Matt Levine 以大搖大擺的曲風向義大利式西部片表示不加掩飾的敬意。「儘管動手，我求之不得…」聽著此音樂說出這話實在太爽了。"
+      },
+      "image_inventory": "econ/music_kits/mattlevine_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_mattlevine_01.vmdl"
+    },
+    "50": {
+      "music_kit_id": 50,
+      "schema_name": "amontobin_01",
+      "name": {
+        "token": "#musickit_amontobin_01",
+        "en": "Amon Tobin, All for Dust",
+        "zh_hans": "Amon Tobin - 尘归尘",
+        "zh_hant": "Amon Tobin - All for Dust"
+      },
+      "description": {
+        "token": "#musickit_amontobin_01_desc",
+        "en": "Legendary producer Amon Tobin lends his unique aesthetic to CS:GO. This time through tube amplifiers.",
+        "zh_hans": "传奇制作人 Amon Tobin 这次把他对音乐的独到理解融入到《反恐精英：全球攻势》中，借助电子管放大器放送音乐。",
+        "zh_hant": "傳奇製作人 Amon Tobin 這次透過真空管放大器將他獨特的音樂美學帶給 CS:GO。"
+      },
+      "image_inventory": "econ/music_kits/amontobin_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_amontobin_01.vmdl"
+    },
+    "51": {
+      "music_kit_id": 51,
+      "schema_name": "hades_01",
+      "name": {
+        "token": "#musickit_hades_01",
+        "en": "Darren Korb, Hades Music Kit",
+        "zh_hans": "Darren Korb，黑帝斯音乐盒",
+        "zh_hant": "Darren Kor -《Hades》音樂包"
+      },
+      "description": {
+        "token": "#musickit_hades_01_desc",
+        "en": "Sure, you might miss a shot from time to time, but what never misses is this blood-pumping Music Kit straight from the Underworld of Hades, Supergiant's rogue-like dungeon crawler.",
+        "zh_hans": "在游戏里，你可能会时不时错失良机，但最好不要错过这款令人热血沸腾的音乐盒，它来自于Supergiant的Rogue-like游戏《黑帝斯》。",
+        "zh_hant": "沒錯，時不時是會錯過扣下板機的時機，但絕對不容錯過的是這份令人熱血沸騰、出自 Supergiant 的類 Rogue 迷宮探索作品《Hades》中冥界的音樂包。"
+      },
+      "image_inventory": "econ/music_kits/hades_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_hades_01.vmdl"
+    },
+    "52": {
+      "music_kit_id": 52,
+      "schema_name": "neckdeep_02",
+      "name": {
+        "token": "#musickit_neckdeep_02",
+        "en": "Neck Deep, The Lowlife Pack",
+        "zh_hans": "Neck Deep - 躺平青年",
+        "zh_hant": "Neck Deep - The Lowlife Pack"
+      },
+      "description": {
+        "token": "#musickit_neckdeep_02_desc",
+        "en": "Prove you are not a normie (and better than everyone else on the map) with Neck Deep's new music kit, which includes songs from the band's album All Distortions Are Intentional.",
+        "zh_hans": "用Neck Deep的全新音乐盒来证明，你不是一个趋于平凡的人（要做到比地图上的其他人更好），其中包括乐队专辑《All Distortions Are Intentional》中的歌曲。",
+        "zh_hant": "以 Neck Deep 全新的音樂包，來證明自己並非凡夫俗子（比地圖上所有人優越），當中包含樂團專輯《All Distortions Are Intentional》中的曲目。"
+      },
+      "image_inventory": "econ/music_kits/neckdeep_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_neckdeep_02.vmdl"
+    },
+    "53": {
+      "music_kit_id": 53,
+      "schema_name": "scarlxrd_02",
+      "name": {
+        "token": "#musickit_scarlxrd_02",
+        "en": "Scarlxrd, CHAIN$AW.LXADXUT.",
+        "zh_hans": "Scarlxrd - 电锯·追命",
+        "zh_hant": "Scarlxrd - CHAIN$AW.LXADXUT"
+      },
+      "description": {
+        "token": "#musickit_scarlxrd_02_desc",
+        "en": "CHAIN$AW BRINGS SCARLXRD AT HIS UNPRECENDENTED BEST WITH A RAW FLOW AND A HEAVY TRACK TO MATCH.",
+        "zh_hans": "在《电锯·追命》中，将展现SCARLXRD其无与伦比的最佳状态，并带来一种原始的个人风格以及沉重的节奏。",
+        "zh_hant": "SCARLXRD 在 CHAIN$AW 中以粗獷的演唱配合拍子強烈的音樂，展現了前所未有的最佳狀態。"
+      },
+      "image_inventory": "econ/music_kits/scarlxrd_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_scarlxrd_02.vmdl"
+    },
+    "54": {
+      "music_kit_id": 54,
+      "schema_name": "austinwintory_03",
+      "name": {
+        "token": "#musickit_austinwintory_03",
+        "en": "Austin Wintory, Mocha Petal",
+        "zh_hans": "Austin Wintory - 咖啡拉花",
+        "zh_hant": "Austin Wintory - Mocha Petal"
+      },
+      "description": {
+        "token": "#musickit_austinwintory_03_desc",
+        "en": "Austin Wintory answers the question humanity has asked for ages: what happens if you merge beer garden accordion polka music with grungy heavy metal?",
+        "zh_hans": "Austin Wintory 回答了人类长久以来的问题：如果你把啤酒花园的手风琴波尔卡音乐和邋遢的重金属音乐混合在一起会发生什么？",
+        "zh_hant": "Austin Wintory 解答了人類好奇很久的問題：如果將露天啤酒屋的手風琴波爾卡音樂與頹廢風的重金屬混在一起，會有什麼效果呢？"
+      },
+      "image_inventory": "econ/music_kits/austinwintory_03",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_austinwintory_03.vmdl"
+    },
+    "55": {
+      "music_kit_id": 55,
+      "schema_name": "chipzel_01",
+      "name": {
+        "token": "#musickit_chipzel_01",
+        "en": "Chipzel, ~Yellow Magic~",
+        "zh_hans": "Chipzel - 黄色魔法",
+        "zh_hant": "Chipzel - ~Yellow Magic~"
+      },
+      "description": {
+        "token": "#musickit_chipzel_01_desc",
+        "en": "Video game composer and chiptune legend Chipzel brings a glitchy Speak & Spell inspired mashup of hybrid styles packed with fun, funk and flavour.",
+        "zh_hans": "电子游戏作曲家，合成电子乐传奇人物 Chipzel 带来了灵感来自“言出法随”的混合格调音乐，充满了乐趣、放克和风味。",
+        "zh_hant": "身為遊戲音樂作曲家的晶片音樂傳奇人物 Chipzel，帶來了受充滿雜訊的「Speak & Spell」玩具語音所啟發，且充滿趣味、放克元素和風味的混合音樂。"
+      },
+      "image_inventory": "econ/music_kits/chipzel_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_chipzel_01.vmdl"
+    },
+    "56": {
+      "music_kit_id": 56,
+      "schema_name": "freakydna_01",
+      "name": {
+        "token": "#musickit_freakydna_01",
+        "en": "Freaky DNA, Vici",
+        "zh_hans": "Freaky DNA - 征服",
+        "zh_hant": "Freaky DNA - Vici"
+      },
+      "description": {
+        "token": "#musickit_freakydna_01_desc",
+        "en": "Opera. 8-bit sounds. Analogue synths. What's not to love? Chiptune specialist Freaky DNA and soprano Leanne Koch team up for some heavy beats and good times!",
+        "zh_hans": "歌剧。8 位芯片音乐。模拟合成器。有什么理由不爱呢？合成电子乐专家 Freaky DNA 与女高音 Leanne Koch 精诚合作，通过强有力的节拍让听众度过美好时光！",
+        "zh_hant": "歌劇、8 位元音效、類比合成器。有什麼可挑剔的嗎？晶片音樂專家 Freaky DNA 與女高音 Leanne Koch 合作，帶來強勁節奏和歡樂時光！"
+      },
+      "image_inventory": "econ/music_kits/freakydna_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_freakydna_01.vmdl"
+    },
+    "57": {
+      "music_kit_id": 57,
+      "schema_name": "jesseharlin_01",
+      "name": {
+        "token": "#musickit_jesseharlin_01",
+        "en": "Jesse Harlin, Astro Bellum",
+        "zh_hans": "Jesse Harlin - 战火星空",
+        "zh_hant": "Jesse Harlin - Astro Bellum"
+      },
+      "description": {
+        "token": "#musickit_jesseharlin_01_desc",
+        "en": "Composer Jesse Harlin delivers bombastic space opera drama inspired by classic sci-fi of the 70s, 80s, and beyond.",
+        "zh_hans": "作曲家 Jesse Harlin 灵感来自于70年代、80年代及以后的经典科幻作品，呈现了一部爆炸式的太空歌剧。",
+        "zh_hant": "受到 70 與 80 年代以及更新的經典科幻作品啟發，作曲家 Jesse Harlin 為大家帶來浮誇的外太空歌劇。"
+      },
+      "image_inventory": "econ/music_kits/jesseharlin_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_jesseharlin_01.vmdl"
+    },
+    "58": {
+      "music_kit_id": 58,
+      "schema_name": "laurashigihara_01",
+      "name": {
+        "token": "#musickit_laurashigihara_01",
+        "en": "Laura Shigihara: Work Hard, Play Hard",
+        "zh_hans": "Laura Shigihara - 好好干，好好活",
+        "zh_hant": "Laura Shigihara - Work Hard, Play Hard"
+      },
+      "description": {
+        "token": "#musickit_laurashigihara_01_desc",
+        "en": "Video game composer and developer Laura Shigihara will help you tell everyone loudly and proudly that you're the MVP. Have fun with this unique blend of 90s dance, retro video game synth, and just a hint of Plants vs. Zombies.",
+        "zh_hans": "电子游戏作曲家兼开发者 Laura Shigihara 将帮助你大声而自豪地告诉大家，你就是 MVP。这首音乐中融合了独特的90年代舞曲，复古电子游戏合成器以及《植物大战僵尸》彩蛋，希望你能从中获得乐趣。",
+        "zh_hant": "遊戲音樂作曲家和開發者 Laura Shigihara 會大聲又自豪地為您向全世界宣揚您是 MVP 的消息。希望您享受這融合了 90 年代舞曲、復古電子遊戲合成器和一點點《植物大戰殭屍》元素的獨特混合音樂。"
+      },
+      "image_inventory": "econ/music_kits/laurashigihara_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_laurashigihara_01.vmdl"
+    },
+    "59": {
+      "music_kit_id": 59,
+      "schema_name": "sarahschachner_01",
+      "name": {
+        "token": "#musickit_sarahschachner_01",
+        "en": "Sarah Schachner, KOLIBRI",
+        "zh_hans": "Sarah Schachner - 蜂鸟",
+        "zh_hant": "Sarah Schachner - KOLIBRI"
+      },
+      "description": {
+        "token": "#musickit_sarahschachner_01_desc",
+        "en": "Brought to you by Sarah Schachner, a dystopian goth choir of self-aware, Scandinavian robots decide that humanity must be eliminated.",
+        "zh_hans": "具有自知之明的反乌托邦式哥特摇滚乐团音乐，他们想要表达斯堪的纳维亚的机器人裁定，人类必须被消灭。由 Sarah Schachner 为你倾情呈现。",
+        "zh_hant": "Sarah Schachner 為大家呈獻，由具有自我意識的北歐機械人組成的反烏托邦哥德搖滾合唱團，獻上音樂並帶出必須要毀滅人類的決定。"
+      },
+      "image_inventory": "econ/music_kits/sarahschachner_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_sarahschachner_01.vmdl"
+    },
+    "60": {
+      "music_kit_id": 60,
+      "schema_name": "bbnos_01",
+      "name": {
+        "token": "#musickit_bbnos_01",
+        "en": "bbno$, u mad!",
+        "zh_hans": "bbno$ - 你急了！",
+        "zh_hant": "bbno$ - u mad!"
+      },
+      "description": {
+        "token": "#musickit_bbnos_01_desc",
+        "en": "bbno$ formulates 'the' toxic gamer anthem, u mad! Are u mad? LOL get good scrub. Research shows if you play with this Music Kit equipped you'll immediately go from Silver to Global.",
+        "zh_hans": "bbno$专门为重度玩家倾情打造的曲子“你急了！”所以，你是急了吗？哈哈，来洗洗耳朵吧！调查显示，如果配备了这款音乐盒体验游戏，你将有机会立马从白银直升全球精英哦！",
+        "zh_hant": "bbno$ 專為惡毒玩家打造的代表歌曲《u mad!》！你惱羞喔？笑死，多練練再來吧。研究顯示帶著這個音樂包進行遊戲，馬上就能從銀牌上地球。"
+      },
+      "image_inventory": "econ/music_kits/bbnos_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_bbnos_01.vmdl"
+    },
+    "61": {
+      "music_kit_id": 61,
+      "schema_name": "theverkkars_02",
+      "name": {
+        "token": "#musickit_theverkkars_02",
+        "en": "The Verkkars & n0thing, Flashbang Dance",
+        "zh_hans": "The Verkkars & n0thing - 闪光舞",
+        "zh_hant": "The Verkkars & n0thing - Flashbang Dance"
+      },
+      "description": {
+        "token": "#musickit_theverkkars_02_desc",
+        "en": "From sunny California to frigid Lapland, Counter-Strike legend n0thing and The Verkkars combine powers to create the smash hit, Flashbang Dance! 3, 2, 1 you’re blind!",
+        "zh_hans": "从阳光四射的加州到冰冷严寒的拉普兰，由反恐精英传奇选手 n0thing 联合 The Verkkars 共同打造，带来的畅销单曲《闪光舞》！倒数321，亮瞎你的眼！",
+        "zh_hant": "從陽光四射的加州到冰冷嚴寒的拉普蘭，由絕對武力傳奇選手 n0thing 聯合 The Verkkars 合力打造，帶來暢銷單曲《Flashbang Dance》！3，2，1，眼被亮瞎了！"
+      },
+      "image_inventory": "econ/music_kits/theverkkars_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_theverkkars_02.vmdl"
+    },
+    "62": {
+      "music_kit_id": 62,
+      "schema_name": "3kliksphilip_01",
+      "name": {
+        "token": "#musickit_3kliksphilip_01",
+        "en": "3kliksphilip, Heading for the Source",
+        "zh_hans": "3kliksphilip - 追溯起源",
+        "zh_hant": "3kliksphilip - Heading for the Source"
+      },
+      "description": {
+        "token": "#musickit_3kliksphilip_01_desc",
+        "en": "On a quest to go pro, or unintentionally going low? Let this kit’s 80’s synths and dreamy melodies take you back. Back, back, back... to the good old days.",
+        "zh_hans": "职业路径向上探索，或不经意间状态低迷？通过这款音乐盒把你带回1980年代，在那如梦似幻般的旋律中，去追忆过往的美好时光吧。",
+        "zh_hant": "在邁向職業選手的路上？還是無意中落入谷底？讓這音樂包中的 80 年代合成器音樂與夢幻的旋律帶大家回到過去，慢慢回想起昔日美好的時光。"
+      },
+      "image_inventory": "econ/music_kits/3kliksphilip_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_3kliksphilip_01.vmdl"
+    },
+    "63": {
+      "music_kit_id": 63,
+      "schema_name": "hlb_01",
+      "name": {
+        "token": "#musickit_hlb_01",
+        "en": "Humanity's Last Breath, Void",
+        "zh_hans": "Humanity's Last Breath - 虚空",
+        "zh_hant": "Humanity's Last Breath - Void"
+      },
+      "description": {
+        "token": "#musickit_hlb_01_desc",
+        "en": "Swedish Band Humanity's Last Breath drops in heavy with their Void Music Kit. Pounding drums, colossal riffs and an atmosphere to send shivers up your spine.",
+        "zh_hans": "这款“虚空”音乐盒由瑞典乐队Humanity's Last Breath打造，伴随着猛烈的鼓点，通过大量的重金属乐段，呈现一种不寒而栗的气氛。",
+        "zh_hant": "瑞典樂團 Humanity's Last Breath 沉重有力地為大家帶來他們的 Void 音樂包。震撼的鼓聲和大量的重覆樂段，營造毛骨悚然的氛圍。"
+      },
+      "image_inventory": "econ/music_kits/hlb_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_hlb_01.vmdl"
+    },
+    "64": {
+      "music_kit_id": 64,
+      "schema_name": "juelz_01",
+      "name": {
+        "token": "#musickit_juelz_01",
+        "en": "Juelz, Shooters",
+        "zh_hans": "Juelz - 神枪手",
+        "zh_hant": "Juelz - Shooters"
+      },
+      "description": {
+        "token": "#musickit_juelz_01_desc",
+        "en": "Neo trap synths, gritty 808s, an epic piano riff, and a plethora of gunfire sound effects. The OG trap anthem \"Shooters\" by Juelz makes for a truly elite Music Kit. Suitable for MVPs only.",
+        "zh_hans": "在这首新嘻哈音乐中，您能听到粗犷沉重的808鼓，史诗般的钢琴乐段以及大量的枪声音效。由Juelz创作的这款元老级嘻哈凯歌“神枪手”，使这个音乐盒集如虎添翼。仅适用于MVP选手。",
+        "zh_hant": "新陷阱風合成器、粗獷的 808 鼓機、史詩式的鋼琴重覆樂段再配上大量槍聲音效。這首來自 Juelz 的元老級陷阱代表歌曲《Shooters》造就了這款出類拔萃的音樂包，僅適合 MVP 玩家使用。"
+      },
+      "image_inventory": "econ/music_kits/juelz_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_juelz_01.vmdl"
+    },
+    "65": {
+      "music_kit_id": 65,
+      "schema_name": "knock2_01",
+      "name": {
+        "token": "#musickit_knock2_01",
+        "en": "Knock2, dashstar*",
+        "zh_hans": "Knock2 - 冲击星*",
+        "zh_hant": "Knock2 - dashstar*"
+      },
+      "description": {
+        "token": "#musickit_knock2_01_desc",
+        "en": "dashstar*, the iconic bass house anthem from Knock2, provides non-stop energy that captures the young San Diego native’s mantra, \"no limit\".",
+        "zh_hans": "来自Knock2的“冲击星*”是一首标志性的贝斯浩室凯歌，可为您提供源源不断的能量。配乐中引用了圣地亚哥年轻一代的口头禅“海阔凭鱼跃”。",
+        "zh_hant": "《dashstar*》是 Knock2 象徵性的低音浩室代表歌曲，充分展現了這位來自聖地牙哥的年輕人的口號——「永無界限」，為大家帶來源源不絕的能量。"
+      },
+      "image_inventory": "econ/music_kits/knock2_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_knock2_01.vmdl"
+    },
+    "66": {
+      "music_kit_id": 66,
+      "schema_name": "meechydarko_01",
+      "name": {
+        "token": "#musickit_meechydarko_01",
+        "en": "Meechy Darko, Gothic Luxury",
+        "zh_hans": "Meechy Darko - 哥特浮华",
+        "zh_hant": "Meechy Darko - Gothic Luxury"
+      },
+      "description": {
+        "token": "#musickit_meechydarko_01_desc",
+        "en": "Grab a Glock and equip this music kit to be transported to the center of New York's underground hip-hop scene.",
+        "zh_hans": "拿上一把格洛克手枪，并装备这款音乐盒，就可被传送到纽约地下嘻哈圈的中心。",
+        "zh_hant": "拿起一把格洛克手槍並裝備這個音樂包，瞬間猶如處身紐約充斥地下嘻哈的現場中心。"
+      },
+      "image_inventory": "econ/music_kits/meechydarko_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_meechydarko_01.vmdl"
+    },
+    "67": {
+      "music_kit_id": 67,
+      "schema_name": "sullivanking_01",
+      "name": {
+        "token": "#musickit_sullivanking_01",
+        "en": "Sullivan King, Lock Me Up",
+        "zh_hans": "Sullivan King - 困兽",
+        "zh_hant": "Sullivan King - Lock Me Up"
+      },
+      "description": {
+        "token": "#musickit_sullivanking_01_desc",
+        "en": "Love the chase? Love the hunt? Hard rock, metal, and dubstep collide in Sullivan King's soundtrack for becoming unstoppable.",
+        "zh_hans": "喜欢追逐吗？喜欢狩猎吗？在Sullivan King的这首配乐中，硬摇滚、金属乐和回响贝斯之间擦出火花，形成了一股不可阻挡之势。",
+        "zh_hant": "喜歡追捕與狩獵嗎？Sullivan King 的歌曲中結合了重搖滾、金屬和迴響貝斯，勢不可擋！"
+      },
+      "image_inventory": "econ/music_kits/sullivanking_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_sullivanking_01.vmdl"
+    },
+    "68": {
+      "music_kit_id": 68,
+      "schema_name": "perfectworld_01",
+      "name": {
+        "token": "#musickit_perfectworld_01",
+        "en": "Perfect World, 花脸 Hua Lian (Painted Face)",
+        "zh_hans": "完美世界 - 花脸",
+        "zh_hant": "完美世界 - 花臉"
+      },
+      "description": {
+        "token": "#musickit_perfectworld_01_desc",
+        "en": "Celebrate the 5th anniversary of CS:GO's release in China with a one of a kind music kit, 花脸 Hua Lian (Painted Face). This kit combines folk Qinqiang opera (the earliest Chinese style Rock 'n' Roll) and modern Rock 'n' Roll. Whether you are engulfed in smoke or blinded by a flashbang, don't get lost!",
+        "zh_hans": "为了庆祝CS:GO国服五周年纪念日，上线了一款别具一格的音乐盒，名为“花脸”。这款音乐盒以中国最古老戏曲之一的“秦腔”融合了现代摇滚。无论您是被烟雾弹环绕还是被闪光弹致盲，都不要迷失方向！",
+        "zh_hant": "以獨特的花臉音樂包歡慶 CS:GO 於中國推出滿 5 週年。此音樂包混合了民間戲曲「秦腔」（最早期的中國風搖滾）和現代搖滾。不論是被包圍在煙霧之中，還是被閃光彈閃瞎，都不要迷失方向！"
+      },
+      "image_inventory": "econ/music_kits/perfectworld_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_perfectworld_01.vmdl"
+    },
+    "69": {
+      "music_kit_id": 69,
+      "schema_name": "denzelcurry_01",
+      "name": {
+        "token": "#musickit_denzelcurry_01",
+        "en": "Denzel Curry, ULTIMATE",
+        "zh_hans": "Denzel Curry - 终极",
+        "zh_hant": "Denzel Curry - ULTIMATE"
+      },
+      "description": {
+        "token": "#musickit_denzelcurry_01_desc",
+        "en": "Denzel brings his signature energy to CS:GO as he traverses trap, jazz, and drum and bass beats. This kit features Denzel's hits \"Walkin\", \"ULTIMATE\", and more, so break out the nickel-plated chrome Berettas and crank up the intensity with the ULTIMATE music kit.",
+        "zh_hans": "Denzel 将他独具特色的街头嘻哈、爵士和鼓打贝斯的能量带到了 CS:GO 中。这个音乐盒包含 Denzel 的歌曲《Walkin》、《ULTIMATE》以及更多内容。那么来《终极》音乐盒聆听：“break out the nickel-plated chrome Berettas”，燥起来吧！",
+        "zh_hant": "Denzel 將他橫跨陷阱音樂、爵士樂、鼓與低音節拍的代表性能量帶到 CS:GO。此音樂包內含 Denzel 的熱門歌曲《Walkin》、《ULTIMATE》，以及更多樂曲。快來「break out nickel-plated chrome Berettas」，用 ULTIMATE 音樂包將熱度再提升！"
+      },
+      "image_inventory": "econ/music_kits/denzelcurry_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_denzelcurry_01.vmdl"
+    },
+    "70": {
+      "music_kit_id": 70,
+      "schema_name": "valve_01",
+      "name": {
+        "token": "#musickit_valve_csgo_01",
+        "en": "Valve, CS:GO",
+        "zh_hans": "Valve，反恐精英：全球攻势",
+        "zh_hant": "Valve - 《CS:GO》"
+      },
+      "description": {
+        "token": "#musickit_valve_csgo_01_desc",
+        "en": "The default CS:GO music kit, introduced with the launch of CS:GO in 2012.",
+        "zh_hans": "默认的《反恐精英：全球攻势》音乐盒，随 2012 年《反恐精英：全球攻势》发布而推出。",
+        "zh_hant": "預設的 CS:GO 音樂包，在 CS:GO 於 2012 年發行時推出。"
+      },
+      "image_inventory": "econ/music_kits/valve_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_valve_01.vmdl"
+    },
+    "71": {
+      "music_kit_id": 71,
+      "schema_name": "dryden_01",
+      "name": {
+        "token": "#musickit_dryden_01",
+        "en": "DRYDEN, Feel The Power",
+        "zh_hans": "DRYDEN - 触摸能量",
+        "zh_hant": "DRYDEN - Feel The Power"
+      },
+      "description": {
+        "token": "#musickit_dryden_01_desc",
+        "en": "What else needs to be said? Feel The Power. Lock in with this high-energy electro Music Kit from DRYDEN.",
+        "zh_hans": "闭嘴，触摸能量！用DRYDEN的这款高能电子音乐盒锁定氛围。",
+        "zh_hant": "還需要補充什麼嗎？感受那股力量。快鎖定這出自 DRYDEN 的高能電子音樂包。"
+      },
+      "image_inventory": "econ/music_kits/dryden_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_dryden_01.vmdl"
+    },
+    "72": {
+      "music_kit_id": 72,
+      "schema_name": "isoxo_01",
+      "name": {
+        "token": "#musickit_isoxo_01",
+        "en": "ISOxo, inhuman",
+        "zh_hans": "ISOxo - 非人类",
+        "zh_hant": "ISOxo - inhuman"
+      },
+      "description": {
+        "token": "#musickit_isoxo_01_desc",
+        "en": "Made especially for those games when you feel... <i>different</i>. Haunt your enemies round after round with the \"inhuman\" Music Kit from ISOxo.",
+        "zh_hans": "专为那些让你感觉... <i>与众不同</i>的游戏制作。使用来自ISOxo的“非人类”音乐盒，将敌人困囿于你一轮又一轮的胜利号角中。",
+        "zh_hant": "專為那些讓您感到……<b>有所不同</b>的比賽所製作。帶上 ISOxo 的「inhuman」音樂包不斷追擊敵人吧。"
+      },
+      "image_inventory": "econ/music_kits/isoxo_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_isoxo_01.vmdl"
+    },
+    "73": {
+      "music_kit_id": 73,
+      "schema_name": "killscript_01",
+      "name": {
+        "token": "#musickit_killscript_01",
+        "en": "KILL SCRIPT, All Night",
+        "zh_hans": "KILL SCRIPT - 通宵达旦",
+        "zh_hant": "KILL SCRIPT - All Night"
+      },
+      "description": {
+        "token": "#musickit_killscript_01_desc",
+        "en": "Are you a lover or a fighter? Perhaps both? Let the entire lobby know with the \"All Night\" Music Kit from KILL SCRIPT.",
+        "zh_hans": "你是博爱之人还是好斗之徒？或者两者都是？让整个大厅都响起来自KILL SCRIPT的“通宵达旦”音乐盒吧。",
+        "zh_hant": "你是戀人或是戰士？或許兩者皆是？用 KILL SCIPRT 的「All Night」音樂包讓整個大廳都知道吧。"
+      },
+      "image_inventory": "econ/music_kits/killscript_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_killscript_01.vmdl"
+    },
+    "74": {
+      "music_kit_id": 74,
+      "schema_name": "knock2_02",
+      "name": {
+        "token": "#musickit_knock2_02",
+        "en": "Knock2, Make U SWEAT!",
+        "zh_hans": "Knock2 - 燥起来！",
+        "zh_hant": "Knock2 - Make U SWEAT!"
+      },
+      "description": {
+        "token": "#musickit_knock2_02_desc",
+        "en": "For players who treat every game like it's a Major Grand Final, even when there's only a few hundred CSR on the line. Bring the energy and the wins with Knock2's second Music Kit, \"Make U SWEAT!\".",
+        "zh_hans": "对于将每场比赛都当做Major决赛来打的玩家，即使CS综合得分只有几百也会全力以赴。Knock2的第二个音乐盒“燥起来！”将为你带来能量和胜利。",
+        "zh_hant": "為將每場遊戲都當成特級錦標賽總決賽認真對待的玩家所準備，即使賽果只會影響幾百 CS 評分也是如此。帶上 Knock2 第二個推出的音樂包「Make U SWEAT!」迎來衝勁和勝利。"
+      },
+      "image_inventory": "econ/music_kits/knock2_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_knock2_02.vmdl"
+    },
+    "75": {
+      "music_kit_id": 75,
+      "schema_name": "radcat_01",
+      "name": {
+        "token": "#musickit_radcat_01",
+        "en": "Rad Cat, Reason",
+        "zh_hans": "Rad Cat - 理由",
+        "zh_hant": "Rad Cat - Reason"
+      },
+      "description": {
+        "token": "#musickit_radcat_01_desc",
+        "en": "Sometimes defusing the bomb is enough to be the round MVP. Celebrate every moment—big or small—with the \"Reason\" Music Kit from Rad Cat.",
+        "zh_hans": "有时候拆除炸弹就足以成为回合MVP。使用Rad Cat的音乐盒“理由”庆祝每一个时刻，无论大小。",
+        "zh_hant": "有時成功拆除炸彈足以能當上回合 MVP。用 Red Cat 的「Reason」音樂包來慶祝每個時刻——不論是多麼重大還是微不足道的場面。"
+      },
+      "image_inventory": "econ/music_kits/radcat_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_radcat_01.vmdl"
+    },
+    "76": {
+      "music_kit_id": 76,
+      "schema_name": "twerl_01",
+      "name": {
+        "token": "#musickit_twerl_01",
+        "en": "TWERL and Ekko & Sidetrack, Under Bright Lights",
+        "zh_hans": "TWERL 和 Ekko & Sidetrack - 万众瞩目",
+        "zh_hant": "TWERL 和 Ekko & Sidetrack - Under Bright Lights"
+      },
+      "description": {
+        "token": "#musickit_twerl_01_desc",
+        "en": "There's no better time to come alive than when in the spotlight. Let the drum and bass anthem \"Under Bright Lights\" by TWERL and Ekko & Sidetrack carry you and your team to new heights.",
+        "zh_hans": "聚光灯就位，动起来。让TWERL和Ekko & Sidetrack的电音舞曲“万众瞩目”带领你和你的队伍冲向新高度。",
+        "zh_hant": "沒有比在聚光燈下大展身手更好的時刻了。讓來自 TWERL 和 Ekko & Sidetrack 充滿鼓與低音的歌曲「Under Bright Lights」將自己和隊伍帶上新高度。"
+      },
+      "image_inventory": "econ/music_kits/twerl_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_twerl_01.vmdl"
+    },
+    "78": {
+      "music_kit_id": 78,
+      "schema_name": "austinwintory_04",
+      "name": {
+        "token": "#MusicKit_austinwintory_04",
+        "en": "Austin Wintory, The Devil Went Clubbing in Georgia",
+        "zh_hans": "Austin Wintory，恶魔舞厅",
+        "zh_hant": "Austin Wintory - The Devil Went Clubbing in Georgia"
+      },
+      "description": {
+        "token": "#MusicKit_austinwintory_04_desc",
+        "en": "Austin Wintory makes a deal with Satan, smashing together devilish fiddle music with full-on EDM club vibes.",
+        "zh_hans": "Austin Wintory 和撒旦做了笔交易，将恶魔般的小提琴音乐与火力全开的电子舞曲碰撞融合在一起。",
+        "zh_hant": "Austin Wintory 與撒旦做了筆交易，將狂熱的電子舞曲派對氣氛與惡魔般的小提琴音樂融合在一起。"
+      },
+      "image_inventory": "econ/music_kits/austinwintory_04",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_austinwintory_04.vmdl"
+    },
+    "79": {
+      "music_kit_id": 79,
+      "schema_name": "benbromfield_01",
+      "name": {
+        "token": "#MusicKit_benbromfield_01",
+        "en": "Ben Bromfield, Rabbit Hole",
+        "zh_hans": "Ben Bromfield，兔子洞",
+        "zh_hant": "Ben Bromfield - Rabbit Hole"
+      },
+      "description": {
+        "token": "#MusicKit_benbromfield_01_desc",
+        "en": "You've been double-crossed! Experience this high-stakes, broodingly tense, jazz-inspired soundtrack from film & TV composer Ben Bromfield as you uncover just how deep this rabbit hole goes...",
+        "zh_hans": "你被耍了！体验惊险刺激、灵感来自爵士音乐的配乐，由电影和电视作曲家Ben Bromfield创作，兔子洞到底有多深，等你来揭晓...",
+        "zh_hant": "你被背叛了！體驗來自電影和電視劇作曲家 Ben Bromfield 帶來凝重又緊張刺激、受爵士樂啟發的原聲帶，一探這兔子洞到底有多深……"
+      },
+      "image_inventory": "econ/music_kits/benbromfield_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_benbromfield_01.vmdl"
+    },
+    "80": {
+      "music_kit_id": 80,
+      "schema_name": "danielsadowski_05",
+      "name": {
+        "token": "#MusicKit_danielsadowski_05",
+        "en": "Daniel Sadowski, Dead Shot",
+        "zh_hans": "Daniel Sadowski，致命一击",
+        "zh_hant": "Daniel Sadowski - Dead Shot"
+      },
+      "description": {
+        "token": "#MusicKit_danielsadowski_05_desc",
+        "en": "Daniel Sadowski invites players to enter the world of \"Dead Shot\", a hybrid blend of action, hip-hop, orchestral, electronic, retro, emotion, and sound design. Avoid the Head Rot!",
+        "zh_hans": "Daniel Sadowski 邀请玩家进入《致命一击》的世界，这是一首融合动作、嘻哈、管弦乐、电子、复古、情绪和音效设计的大杂烩。别听上头了！",
+        "zh_hant": "Daniel Sadowski 邀請玩家進入《Dead Shot》的世界，一首融合動作、嘻哈、管弦樂、電子、復古、情感和音樂設計的混合音樂。小心不要被爆頭！"
+      },
+      "image_inventory": "econ/music_kits/danielsadowski_05",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_danielsadowski_05.vmdl"
+    },
+    "81": {
+      "music_kit_id": 81,
+      "schema_name": "dren_03",
+      "name": {
+        "token": "#MusicKit_dren_03",
+        "en": "Dren McDonald, Coffee! Kofe! Kahveh!",
+        "zh_hans": "Dren McDonald，咖啡！加非！磕肥！",
+        "zh_hant": "Dren McDonald - Coffee! Kofe! Kahveh!"
+      },
+      "description": {
+        "token": "#MusicKit_dren_03_desc",
+        "en": "Caffeine is your friend. It's everybody's friend, except for your enemy! \"Coffee! Kofe! Kahveh!\" is BalkanBalkanBalkan! street party brass music from Dren Mcdonald (\"Gunman Taco Truck\" and \"Death’s Head Demolition\") recorded live in Balkancisco!",
+        "zh_hans": "除了你的敌人之外，咖啡因可以是任何人的朋友，当然也包括你！《咖啡！加非！磕肥！》是《枪炮卷饼卡车》和《骷髅爆破》的作者Dren Mcdonald创作的巴尔干街头派对铜管音乐，这可是在旧金山湾区巴尔干西斯科现场录制的！",
+        "zh_hant": "咖啡因是你的朋友。是每個人的朋友，除了你的敵人！《Coffee! Kofe! Kahveh!》是來自 Dren McDonald（《Gunman Taco Truck》和《Death’s Head Demolition》的作者）在 Balkancisco 現場錄製的巴爾幹巴爾幹巴爾幹街頭派對銅管樂！"
+      },
+      "image_inventory": "econ/music_kits/dren_03",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_dren_03.vmdl"
+    },
+    "82": {
+      "music_kit_id": 82,
+      "schema_name": "mattlevine_02",
+      "name": {
+        "token": "#MusicKit_mattlevine_02",
+        "en": "Matt Levine, Agency",
+        "zh_hans": "Matt Levine，特工",
+        "zh_hant": "Matt Levine - Agency"
+      },
+      "description": {
+        "token": "#MusicKit_mattlevine_02_desc",
+        "en": "Enter the dangerous world of espionage with the \"Agency\" music kit from composer Matt Levine.",
+        "zh_hans": "跟随作曲家Matt Levine，进入危险的间谍世界，体验《特工》音乐盒的魅力。",
+        "zh_hant": "聽著來自作曲家 Matt Levine 的《Agency》音樂包進入危險的間諜世界。"
+      },
+      "image_inventory": "econ/music_kits/mattlevine_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_mattlevine_02.vmdl"
+    },
+    "83": {
+      "music_kit_id": 83,
+      "schema_name": "sammarshall_02",
+      "name": {
+        "token": "#MusicKit_sammarshall_02",
+        "en": "Sam Marshall, Clutch",
+        "zh_hans": "Sam Marshall，危在旦夕",
+        "zh_hant": "Sam Marshall - Clutch"
+      },
+      "description": {
+        "token": "#MusicKit_sammarshall_02_desc",
+        "en": "\"Clutch\", the unsanctioned sequel to \"Bodacious\", is a cyber-funk, fever dream abomination reanimated by Sam Marshall through alchemy and arcane ritual.",
+        "zh_hans": "作为《大胆尝试》的非正式续作，赛博放克风格的《危在旦夕》是Sam Marshall通过炼金术和神秘仪式复活的迷幻怪胎。",
+        "zh_hant": "《Clutch》是《Bodacious》非正式的續作，Sam Marshall 透過煉金術和神秘儀式為這惡夢般的電馭放克怪曲賦予了生命。"
+      },
+      "image_inventory": "econ/music_kits/sammarshall_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_sammarshall_02.vmdl"
+    },
+    "84": {
+      "music_kit_id": 84,
+      "schema_name": "timhuling_02",
+      "name": {
+        "token": "#MusicKit_timhuling_02",
+        "en": "Tim Huling, Devil's Paintbrush",
+        "zh_hans": "Tim Huling，恶魔油漆刷",
+        "zh_hant": "Tim Huling - Devil's Paintbrush"
+      },
+      "description": {
+        "token": "#MusicKit_timhuling_02_desc",
+        "en": "Get your adrenaline up with \"Devil's Paintbrush\" from Tim Huling, a high-energy groove-metal experience.",
+        "zh_hans": "从Tim Huling的《恶魔油漆刷》中感受肾上腺素的冲击，一次充满能量的蛊戮金属体验。",
+        "zh_hant": "Tim Huling 的《Devil's Paintbrush》為大家帶來使腎上腺素飆升、充滿能量的蠱戮金屬體驗。"
+      },
+      "image_inventory": "econ/music_kits/timhuling_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_timhuling_02.vmdl"
+    },
+    "85": {
+      "music_kit_id": 85,
+      "schema_name": "treeadams_01",
+      "name": {
+        "token": "#MusicKit_treeadams_01",
+        "en": "Tree Adams, Seventh Moon",
+        "zh_hans": "Tree Adams，柒月",
+        "zh_hant": "Tree Adams - Seventh Moon"
+      },
+      "description": {
+        "token": "#MusicKit_treeadams_01_desc",
+        "en": "Here on \"Seventh Moon\", Tree Adams rolls up a greasy mix of intergalactic funk with a driving battle score.",
+        "zh_hans": "在《柒月》中，Tree Adams丝滑地将星际放克和激烈的战斗配乐融合在一起，打造出独特的音乐体验。",
+        "zh_hant": "在《Seventh Moon》中，Tree Adams 油滑地將星際放克與強烈的戰鬥配樂混和在一起。"
+      },
+      "image_inventory": "econ/music_kits/treeadams_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_treeadams_01.vmdl"
+    },
+    "86": {
+      "music_kit_id": 86,
+      "schema_name": "perfectworld_02",
+      "name": {
+        "token": "#MusicKit_perfectworld_02",
+        "en": "Perfect World, Ay Hey",
+        "zh_hans": "完美世界，诶嘿",
+        "zh_hant": "完美世界，唉嘿"
+      },
+      "description": {
+        "token": "#MusicKit_perfectworld_02_desc",
+        "en": "Merging traditional Chinese folk and electronic music, \"Ay Hey\" offers vivid storytelling and energetic beats to connect players of different ages and backgrounds. With its lively rhythm matching players' enthusiasm for the game, \"Ay Hey\" vividly captures various humorous and playful battle scenes.",
+        "zh_hans": "将壮族非遗民歌与电子乐进行融合创作，演绎出战斗中各种诙谐戏谑的场景氛围。民歌和电子乐的交融，使这首歌既有朴素的叙事性，又有充满活力的节奏感，触动和连接不同年龄和地域的玩家。",
+        "zh_hant": "融合傳統中國民謠與電子樂的《唉嘿》音樂包，帶來鮮活的敘事風格以及充滿動感的節奏，讓各種年齡與背景的玩家都能連結在一起。藉由活潑的節奏來配合玩家在遊戲內的熱情，《唉嘿》生動地捕捉了各種幽默逗趣的戰鬥場景。"
+      },
+      "image_inventory": "econ/music_kits/perfectworld_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_perfectworld_02.vmdl"
+    },
+    "87": {
+      "music_kit_id": 87,
+      "schema_name": "adambeyer_01",
+      "name": {
+        "token": "#MusicKit_adambeyer_01",
+        "en": "Adam Beyer, Red Room",
+        "zh_hans": "Adam Beyer，猩红密室",
+        "zh_hant": "Adam Beyer - Red Room"
+      },
+      "description": {
+        "token": "#MusicKit_adambeyer_01_desc",
+        "en": "Swedish techno legend Adam Beyer brings you this dreamy belter of a music kit to help paint your enemies red.",
+        "zh_hans": "瑞典电子传奇Adam Beyer带来这套迷幻而暴烈的音乐盒，助你血染敌阵。",
+        "zh_hant": "瑞典鐵克諾傳奇 Adam Beyer 帶來這款夢幻而有力的音樂包，助你將血染敵人。"
+      },
+      "image_inventory": "econ/music_kits/adambeyer_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_adambeyer_01.vmdl"
+    },
+    "88": {
+      "music_kit_id": 88,
+      "schema_name": "ghost_01",
+      "name": {
+        "token": "#MusicKit_ghost_01",
+        "en": "Ghost, Skeletá",
+        "zh_hans": "Ghost，骸骨圣典",
+        "zh_hant": "Ghost - Skeletá"
+      },
+      "description": {
+        "token": "#MusicKit_ghost_01_desc",
+        "en": "MESSAGE FROM THE CLERGY—Papa V Perpetua has descended on Counter-Strike in a glorious heavy metal spectacle. Escape the travails of daily life as you spray and pray to the Unholy See.",
+        "zh_hans": "【来自神职人员的讯息】“第五任永久教皇”已经在华丽重金属盛宴中降临CS。愿你能在扫射与向邪恶圣座的祈祷中，逃离世俗纷扰。",
+        "zh_hant": "來自神職人員的消息——Papa V Perpetua 已在一場輝煌的重金屬盛宴中降臨絕對武力。願你能透過掃射與向邪惡教廷祈禱逃離日常生活的煩擾。"
+      },
+      "image_inventory": "econ/music_kits/ghost_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_ghost_01.vmdl"
+    },
+    "89": {
+      "music_kit_id": 89,
+      "schema_name": "health_01",
+      "name": {
+        "token": "#MusicKit_health_01",
+        "en": "HEALTH, RAT WARS",
+        "zh_hans": "HEALTH，鼠役",
+        "zh_hant": "HEALTH - RAT WARS"
+      },
+      "description": {
+        "token": "#MusicKit_health_01_desc",
+        "en": "Experience HEALTH in Counter-Strike. Take up arms and enjoy the brutal and punishing industrial metal sound of RAT WARS.",
+        "zh_hans": "在CS中体验HEALTH的残酷工业金属之声。拿起武器，迎接《鼠役》的暴虐音浪。",
+        "zh_hant": "在絕對武力中體驗 HEALTH。拿起武器，享受 RAT WARS 殘酷嚴苛的工業金屬。"
+      },
+      "image_inventory": "econ/music_kits/health_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_health_01.vmdl"
+    },
+    "90": {
+      "music_kit_id": 90,
+      "schema_name": "jamesandthecoldgun_01",
+      "name": {
+        "token": "#MusicKit_jamesandthecoldgun_01",
+        "en": "James and the Cold Gun, Chewing Glass",
+        "zh_hans": "James and the Cold Gun，嚼玻璃",
+        "zh_hant": "James and the Cold Gun - Chewing Glass"
+      },
+      "description": {
+        "token": "#MusicKit_jamesandthecoldgun_01_desc",
+        "en": "Welsh rock duo James and the Cold Gun unleash pure, unfiltered energy, blending classic punk attitude with modern alt-rock fire to create a blistering music kit.",
+        "zh_hans": "威尔士摇滚双人组James and the Cold Gun释放纯粹能量，混合经典朋克态度与现代另类摇滚烈火，打造出这套爆裂音乐盒。",
+        "zh_hant": "威爾斯搖滾二人組 James and the Cold Gun 釋放天然純粹的能量，將經典龐克態度與現在另類搖滾之火融合在一起，打造熱力四射的音樂包。"
+      },
+      "image_inventory": "econ/music_kits/jamesandthecoldgun_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_jamesandthecoldgun_01.vmdl"
+    },
+    "91": {
+      "music_kit_id": 91,
+      "schema_name": "jonathanyoung_01",
+      "name": {
+        "token": "#MusicKit_jonathanyoung_01",
+        "en": "Jonathan Young, Starship Velociraptor",
+        "zh_hans": "Jonathan Young，星际战机速龙号",
+        "zh_hant": "Jonathan Young - Starship Velociraptor"
+      },
+      "description": {
+        "token": "#MusicKit_jonathanyoung_01_desc",
+        "en": "Space-Pirate Power Metal is what your game is missing. Take a ride on the Starship Velociraptor and let the sounds of Jonathan Young's anime and video game inspired album bring your matches to another level.",
+        "zh_hans": "你的游戏缺的正是\"太空海盗力量金属\"。登上星际战机速龙号，让Jonathan Young受动漫和游戏启发的专辑将比赛提升至新维度。",
+        "zh_hant": "你的戰役中缺少的，是宇宙海盜力量金屬。登上 Velociraptor 星艦，讓 Jonathan Young 由動漫和遊戲音樂啟發的專輯將比賽提升至另一個層次。"
+      },
+      "image_inventory": "econ/music_kits/jonathanyoung_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_jonathanyoung_01.vmdl"
+    },
+    "92": {
+      "music_kit_id": 92,
+      "schema_name": "juelz_02",
+      "name": {
+        "token": "#MusicKit_juelz_02",
+        "en": "Juelz, Floorspace",
+        "zh_hans": "Juelz，无拘空间",
+        "zh_hant": "Juelz - Floorspace"
+      },
+      "description": {
+        "token": "#MusicKit_juelz_02_desc",
+        "en": "Need Floorspace? This massive music kit from Juelz’s debut album contains neo-rave synths, gritty bass lines, and hard hitting trap drums. Floorspace has been reimagined for Counter-Strike 2, and the MVP anthem “Gossip” makes players want to set up—then drop—an LED wall.",
+        "zh_hans": "需要舞池？这款来自Juelz首张专辑的音乐合集包含新锐锐舞合成器、粗粝贝斯线和强劲陷阱鼓点。《无拘空间》专为CS重制，MVP战歌《流言》能让玩家在瞬间置身于LED幕墙前。",
+        "zh_hant": "需要舞池空間？這套來自 Juelz 首張專輯的大型音樂盒包含新銳舞合成器、粗獷的低音旋律和強勁的陷阱風鼓。Floorspace 已針對《絕對武力 2》重新設計，其中的 MVP 主題曲《Gossip》讓玩家彷如把 LED 牆帶上了戰場。"
+      },
+      "image_inventory": "econ/music_kits/juelz_02",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_juelz_02.vmdl"
+    },
+    "93": {
+      "music_kit_id": 93,
+      "schema_name": "killermike_01",
+      "name": {
+        "token": "#MusicKit_killermike_01",
+        "en": "Killer Mike, MICHAEL",
+        "zh_hans": "Killer Mike，迈克尔",
+        "zh_hant": "Killer Mike - MICHAEL"
+      },
+      "description": {
+        "token": "#MusicKit_killermike_01_desc",
+        "en": "Enjoy the 3x GRAMMY Award winning hip-hop album in the world of Counter-Strike. Killer Mike's voice will help keep you motivated as you rise through the ranks and improve your skills.",
+        "zh_hans": "在CS中畅享三座格莱美奖加冕的嘻哈专辑。Killer Mike的嗓音将激励你攀升段位，精进技巧。",
+        "zh_hant": "在絕對武力世界中享受這張獲得 3 次葛萊美獎的嘻哈專輯。Killer Mike 的聲線將激勵你提升排名並精進技巧。"
+      },
+      "image_inventory": "econ/music_kits/killermike_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_killermike_01.vmdl"
+    },
+    "94": {
+      "music_kit_id": 94,
+      "schema_name": "pvris_01",
+      "name": {
+        "token": "#MusicKit_pvris_01",
+        "en": "PVRIS, Evergreen",
+        "zh_hans": "PVRIS，常青",
+        "zh_hant": "PVRIS - Evergreen"
+      },
+      "description": {
+        "token": "#MusicKit_pvris_01_desc",
+        "en": "The only thing we love more than a good enemy? A good soundtrack. Let the new PVRIS music kit hype up your team and keep your victory streak Evergreen.",
+        "zh_hans": "比击败劲敌更爽的？是完美的战歌。让PVRIS的新音乐盒点燃团队斗志，助你连胜常青。",
+        "zh_hant": "有什麼比遇到勁敵更開心？就是遇到好歌。讓新的 PVRIS 音樂包為隊伍打氣，讓連勝如 Evergreen 般長青不衰。"
+      },
+      "image_inventory": "econ/music_kits/pvris_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_pvris_01.vmdl"
+    },
+    "95": {
+      "music_kit_id": 95,
+      "schema_name": "selectiveresponse_01",
+      "name": {
+        "token": "#MusicKit_selectiveresponse_01",
+        "en": "Selective Response, No Love Only Pleasure",
+        "zh_hans": "Selective Response，纵欲狂欢",
+        "zh_hant": "Selective Response - No Love Only Pleasure"
+      },
+      "description": {
+        "token": "#MusicKit_selectiveresponse_01_desc",
+        "en": "Drive your desires with this dynamic, high-energy music kit from American techno icon Selective Response. Charged up and ready for action.",
+        "zh_hans": "美国电子音乐标志人物Selective Response带来的高能动感音乐盒，为你的欲望注入动力，随时准备行动。",
+        "zh_hant": "美國鐵克諾標誌人物 Selective Response 的這款充滿活力的高能量音樂包，為種種渴望注入動力，力量滿載隨時都準備好迎戰。"
+      },
+      "image_inventory": "econ/music_kits/selectiveresponse_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_selectiveresponse_01.vmdl"
+    },
+    "96": {
+      "music_kit_id": 96,
+      "schema_name": "tigercub_01",
+      "name": {
+        "token": "#MusicKit_tigercub_01",
+        "en": "Tigercub, The Perfume of Decay",
+        "zh_hans": "Tigercub，腐朽香氛",
+        "zh_hant": "Tigercub - The Perfume of Decay"
+      },
+      "description": {
+        "token": "#MusicKit_tigercub_01_desc",
+        "en": "UK rock outfit Tigercub delivers a gritty melodic punch, fusing raw alt-rock intensity with a brooding modern edge to create a crushing music kit.",
+        "zh_hans": "英国摇滚乐队 Tigercub 带来了这套风格粗犷又不失旋律感的强劲音乐，融合了原始的另类摇滚张力与阴郁的现代气息，打造出这套碾压级的音乐盒。",
+        "zh_hant": "英國搖滾樂隊 Tigercub 帶來粗獷而旋律強勁的音樂，將原始的另類搖滾張力與鬱悶的現代風氣融合在一起，打造震撼人心的音樂包。"
+      },
+      "image_inventory": "econ/music_kits/tigercub_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_tigercub_01.vmdl"
+    },
+    "98": {
+      "music_kit_id": 98,
+      "schema_name": "alrt_01",
+      "name": {
+        "token": "#MusicKit_alrt_01",
+        "en": "ALRT, DOPAMINE HIT",
+        "zh_hans": "ALRT, 多巴胺冲击",
+        "zh_hant": "ALRT - DOPAMINE HIT"
+      },
+      "description": {
+        "token": "#MusicKit_alrt_01_desc",
+        "en": "ALRT's bouncy bass house record delivers the ultimate \"DOPAMINE HIT\", keeping you locked in and ready to rise to the occasion when it matters most.",
+        "zh_hans": "ALRT这首富有弹跳感的贝斯浩室单曲带来了极致“多巴胺冲击”，让你全神贯注，在关键时刻准备好挺身而出。",
+        "zh_hant": "ALRT 這首動感十足的低音浩室舞曲帶來了極致的「多巴胺衝擊」，讓您全神貫注，隨時準備好在最關鍵的時刻挺身而出。"
+      },
+      "image_inventory": "econ/music_kits/alrt_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_alrt_01.vmdl"
+    },
+    "99": {
+      "music_kit_id": 99,
+      "schema_name": "altare_01",
+      "name": {
+        "token": "#MusicKit_altare_01",
+        "en": "Altare, Change My Mind",
+        "zh_hans": "Altare, 吾心不移",
+        "zh_hant": "Altare - Change My Mind"
+      },
+      "description": {
+        "token": "#MusicKit_altare_01_desc",
+        "en": "Altare's euphoric wave anthem \"Change My Mind\" is perfect for the highest of highs when it feels like nobody can stand in your way.",
+        "zh_hans": "Altare这首令人心潮澎湃的浪潮之曲《吾心不移》，最适合在那种感觉无人能阻拦你立于众山之巅的时刻聆听。",
+        "zh_hant": "Altare 這首亢奮浪潮樂曲「Change My Mind」特別適合自覺無人能擋的超級巔峰時刻。"
+      },
+      "image_inventory": "econ/music_kits/altare_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_altare_01.vmdl"
+    },
+    "100": {
+      "music_kit_id": 100,
+      "schema_name": "borne_01",
+      "name": {
+        "token": "#MusicKit_borne_01",
+        "en": "borne, Give It To Me",
+        "zh_hans": "borne, 给我",
+        "zh_hant": "borne - Give It To Me"
+      },
+      "description": {
+        "token": "#MusicKit_borne_01_desc",
+        "en": "borne's gritty bass banger \"Give It To Me\" will have players ready to give it to their opponents in Counter-Strike, and beyond.",
+        "zh_hans": "borne这首粗粝质感的贝斯劲曲《给我》，让玩家无论在《反恐精英》游戏内外，都能狠狠的痛扁他们的对手。",
+        "zh_hant": "borne 這首粗獷低音節奏樂曲「Give It To Me」讓玩家隨時準備好向絕對武力遊戲內外的對手發動攻勢。"
+      },
+      "image_inventory": "econ/music_kits/borne_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_borne_01.vmdl"
+    },
+    "101": {
+      "music_kit_id": 101,
+      "schema_name": "pirapus_01",
+      "name": {
+        "token": "#MusicKit_pirapus_01",
+        "en": "Pirapus, EVERYNITE",
+        "zh_hans": "Pirapus, 每夜",
+        "zh_hant": "Pirapus - EVERYNITE"
+      },
+      "description": {
+        "token": "#MusicKit_pirapus_01_desc",
+        "en": "Pirapus' high octane drum and bass anthem \"EVERYNITE\" evokes the feeling of being on the edge of greatness. True to its name, this one ensures you're locked in every night.",
+        "zh_hans": "Pirapus这首高能量的鼓打贝斯金曲《每夜》令人彷佛感到伟大触手可及。正如其名，这首歌定会让你每个夜晚都能沉浸其中。",
+        "zh_hant": "Pirapus 這首高能量、充滿節奏與低音的歌曲「EVERYNITE」喚起邁向輝煌的感覺。正如其名，這首歌確保您每晚都沉醉其中。"
+      },
+      "image_inventory": "econ/music_kits/pirapus_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_pirapus_01.vmdl"
+    },
+    "102": {
+      "music_kit_id": 102,
+      "schema_name": "repiet_01",
+      "name": {
+        "token": "#MusicKit_repiet_01",
+        "en": "Repiet & Julia Kleijn, On And On",
+        "zh_hans": "Repiet & Julia Kleijn, 循环不息",
+        "zh_hant": "Repiet & Julia Kleijn - On And On"
+      },
+      "description": {
+        "token": "#MusicKit_repiet_01_desc",
+        "en": "Be prepared for any challenge with Repiet and Julia Kleijn's infectious track \"On And On.\" Through the highs and the lows, it's a tune that sets the tone to attack any obstacle.",
+        "zh_hans": "跟随Repiet与Julia Kleijn这首极具感染力的单曲《循环不息》准备好迎接任何挑战吧，无论在高峰或是低谷，这首歌都能定下基调助你攻克一切障碍。",
+        "zh_hant": "聽著 Repiet 與 Julia Kleijn 這首極具感染力的歌曲「On And On」來準備迎接任何挑戰。無論處於高峰或低谷，這首歌都能定下迎擊任何障礙的基調。"
+      },
+      "image_inventory": "econ/music_kits/repiet_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_repiet_01.vmdl"
+    },
+    "103": {
+      "music_kit_id": 103,
+      "schema_name": "shockone_01",
+      "name": {
+        "token": "#MusicKit_shockone_01",
+        "en": "ShockOne, Voices",
+        "zh_hans": "ShockOne, 声流",
+        "zh_hant": "ShockOne - Voices"
+      },
+      "description": {
+        "token": "#MusicKit_shockone_01_desc",
+        "en": "Break free with ShockOne's high energy drum and bass record \"Voices.\" Primed for delivering in the clutch, this music kit features punchy bass lines that will carry you to many MVPs.",
+        "zh_hans": "借助ShockOne的高能鼓打贝斯单曲《声流》挣脱束缚吧。这款音乐盒的特色贝斯线极具冲击力，将助你斩获无数MVP。",
+        "zh_hant": "聽著 ShockOne 高能量、充滿節奏與低音的歌曲「Voices」來突破極限。這音樂包極具感染力的低音旋律讓您隨時準備好於殘局取勝，將助您拿下無數 MVP。"
+      },
+      "image_inventory": "econ/music_kits/shockone_01",
+      "pedestal_display_model": "models/inventory_items/music_kits/music_kit_shockone_01.vmdl"
+    }
+  }
+}

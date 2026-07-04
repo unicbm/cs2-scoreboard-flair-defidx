@@ -1,0 +1,89 @@
+{
+  "name": "cs2-econ-id-index",
+  "description": "Unofficial split index of CS2 econ-related IDs. ID spaces are intentionally separate.",
+  "snapshot_date": "2026-07-04",
+  "source": {
+    "game": "Counter-Strike 2",
+    "snapshot_date": "2026-07-04",
+    "vpk_dir": "game/csgo/pak01_dir.vpk",
+    "schema_entry": "scripts/items/items_game.txt",
+    "localization_entries": [
+      "resource/csgo_english.txt",
+      "resource/csgo_schinese.txt",
+      "resource/csgo_tchinese.txt"
+    ],
+    "steam_inf": {
+      "ClientVersion": "2000860",
+      "ServerVersion": "2000860",
+      "PatchVersion": "1.41.6.7",
+      "ProductName": "cs2",
+      "appID": "730",
+      "ServerAppID": "2347773",
+      "SourceRevision": "10797849",
+      "VersionDate": "Jul 03 2026",
+      "VersionTime": "11:45:52"
+    },
+    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted.",
+    "entries": {
+      "scripts/items/items_game.txt": {
+        "archive": 258,
+        "offset": 68307360,
+        "length": 8015011,
+        "preload_length": 0,
+        "crc32": 883215614
+      },
+      "resource/csgo_english.txt": {
+        "archive": 258,
+        "offset": 82482864,
+        "length": 4763528,
+        "preload_length": 0,
+        "crc32": 2820405481
+      },
+      "resource/csgo_schinese.txt": {
+        "archive": 448,
+        "offset": 66414160,
+        "length": 4781942,
+        "preload_length": 0,
+        "crc32": 3920561458
+      },
+      "resource/csgo_tchinese.txt": {
+        "archive": 449,
+        "offset": 58195248,
+        "length": 4490664,
+        "preload_length": 0,
+        "crc32": 3873298885
+      }
+    }
+  },
+  "counts": {
+    "item_definitions": 2011,
+    "paint_kits": 1447,
+    "sticker_kits": 11155,
+    "music_definitions": 101,
+    "keychains": 143,
+    "graffiti_tints": 19,
+    "pro_players": 646,
+    "pro_teams": 144,
+    "item_sets": 95
+  },
+  "item_definition_categories": {
+    "agent": 141,
+    "container": 1092,
+    "equipment": 6,
+    "gloves": 10,
+    "map_token": 96,
+    "other": 6,
+    "scoreboard_flair": 525,
+    "tool": 69,
+    "weapon_or_knife": 66
+  },
+  "sticker_kit_categories": {
+    "graffiti_spray": 147,
+    "patch": 62,
+    "sticker_other": 911,
+    "tournament_other": 30,
+    "tournament_player_signature": 7495,
+    "tournament_team": 2510
+  },
+  "warning": "Do not mix ID spaces: item defidx, paint kit, sticker kit, music kit, keychain, team id, and player id are different domains."
+}

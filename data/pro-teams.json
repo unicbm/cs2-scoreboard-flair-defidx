@@ -1,0 +1,730 @@
+{
+  "name": "cs2-econ-id-index/pro-teams",
+  "description": "CS2 tournament team IDs used by stickers and event items.",
+  "snapshot_date": "2026-07-04",
+  "id_space": "pro_team_id",
+  "source": {
+    "game": "Counter-Strike 2",
+    "snapshot_date": "2026-07-04",
+    "vpk_dir": "game/csgo/pak01_dir.vpk",
+    "schema_entry": "scripts/items/items_game.txt",
+    "localization_entries": [
+      "resource/csgo_english.txt",
+      "resource/csgo_schinese.txt",
+      "resource/csgo_tchinese.txt"
+    ],
+    "steam_inf": {
+      "ClientVersion": "2000860",
+      "ServerVersion": "2000860",
+      "PatchVersion": "1.41.6.7",
+      "ProductName": "cs2",
+      "appID": "730",
+      "ServerAppID": "2347773",
+      "SourceRevision": "10797849",
+      "VersionDate": "Jul 03 2026",
+      "VersionTime": "11:45:52"
+    },
+    "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
+  },
+  "count": 144,
+  "id_ranges": [
+    [
+      1,
+      144
+    ]
+  ],
+  "items": {
+    "1": {
+      "team_id": 1,
+      "tag": "NiP",
+      "geo": "SE"
+    },
+    "2": {
+      "team_id": 2,
+      "tag": "AD",
+      "geo": "KZ"
+    },
+    "3": {
+      "team_id": 3,
+      "tag": "CoL",
+      "geo": "US"
+    },
+    "4": {
+      "team_id": 4,
+      "tag": "VG",
+      "geo": "FR"
+    },
+    "5": {
+      "team_id": 5,
+      "tag": "iBP",
+      "geo": "US"
+    },
+    "6": {
+      "team_id": 6,
+      "tag": "Fntc",
+      "geo": "SE"
+    },
+    "7": {
+      "team_id": 7,
+      "tag": "CM",
+      "geo": "FR"
+    },
+    "8": {
+      "team_id": 8,
+      "tag": "WGG",
+      "geo": "FR"
+    },
+    "9": {
+      "team_id": 9,
+      "tag": "LGB",
+      "geo": "NO"
+    },
+    "10": {
+      "team_id": 10,
+      "tag": "CW",
+      "geo": "DK"
+    },
+    "11": {
+      "team_id": 11,
+      "tag": "US",
+      "geo": "PL"
+    },
+    "12": {
+      "team_id": 12,
+      "tag": "NAVI",
+      "geo": "CC"
+    },
+    "13": {
+      "team_id": 13,
+      "tag": "nf",
+      "geo": "DK"
+    },
+    "14": {
+      "team_id": 14,
+      "tag": "SK",
+      "geo": "BR"
+    },
+    "15": {
+      "team_id": 15,
+      "tag": "XAPSO",
+      "geo": "EU"
+    },
+    "16": {
+      "team_id": 16,
+      "tag": "R",
+      "geo": "DK"
+    },
+    "17": {
+      "team_id": 17,
+      "tag": "V",
+      "geo": "US"
+    },
+    "18": {
+      "team_id": 18,
+      "tag": "V2",
+      "geo": "MK"
+    },
+    "19": {
+      "team_id": 19,
+      "tag": "DRUIDZ",
+      "geo": "SE"
+    },
+    "20": {
+      "team_id": 20,
+      "tag": "NiPtA",
+      "geo": "SE"
+    },
+    "21": {
+      "team_id": 21,
+      "tag": "NiPtB",
+      "geo": "SE"
+    },
+    "22": {
+      "team_id": 22,
+      "tag": "DH13AA",
+      "geo": "EU"
+    },
+    "23": {
+      "team_id": 23,
+      "tag": "DH13AB",
+      "geo": "EU"
+    },
+    "24": {
+      "team_id": 24,
+      "tag": "DIG",
+      "geo": "DK"
+    },
+    "25": {
+      "team_id": 25,
+      "tag": "HLR",
+      "geo": "EU"
+    },
+    "26": {
+      "team_id": 26,
+      "tag": "LDLC",
+      "geo": "FR"
+    },
+    "27": {
+      "team_id": 27,
+      "tag": "TIT",
+      "geo": "FR"
+    },
+    "28": {
+      "team_id": 28,
+      "tag": "3DM",
+      "geo": "FI"
+    },
+    "29": {
+      "team_id": 29,
+      "tag": "mss",
+      "geo": "EU"
+    },
+    "30": {
+      "team_id": 30,
+      "tag": "RGG",
+      "geo": "DK"
+    },
+    "31": {
+      "team_id": 31,
+      "tag": "VP",
+      "geo": "PL"
+    },
+    "32": {
+      "team_id": 32,
+      "tag": "VE",
+      "geo": "AU"
+    },
+    "33": {
+      "team_id": 33,
+      "tag": "C9",
+      "geo": "US"
+    },
+    "34": {
+      "team_id": 34,
+      "tag": "dAT",
+      "geo": "CC"
+    },
+    "35": {
+      "team_id": 35,
+      "tag": "Eps",
+      "geo": "FR"
+    },
+    "36": {
+      "team_id": 36,
+      "tag": "LC",
+      "geo": "NO"
+    },
+    "37": {
+      "team_id": 37,
+      "tag": "INDW",
+      "geo": "IN"
+    },
+    "38": {
+      "team_id": 38,
+      "tag": "myXMG",
+      "geo": "DK"
+    },
+    "39": {
+      "team_id": 39,
+      "tag": "PENTA",
+      "geo": "DE"
+    },
+    "40": {
+      "team_id": 40,
+      "tag": "BRAVG",
+      "geo": "ZA"
+    },
+    "41": {
+      "team_id": 41,
+      "tag": "PKD",
+      "geo": "DE"
+    },
+    "42": {
+      "team_id": 42,
+      "tag": "ESC",
+      "geo": "PL"
+    },
+    "43": {
+      "team_id": 43,
+      "tag": "FLIP",
+      "geo": "CC"
+    },
+    "44": {
+      "team_id": 44,
+      "tag": "x6ten",
+      "geo": "ES"
+    },
+    "45": {
+      "team_id": 45,
+      "tag": "Orbit",
+      "geo": "SE"
+    },
+    "46": {
+      "team_id": 46,
+      "tag": "NV",
+      "geo": "FR"
+    },
+    "47": {
+      "team_id": 47,
+      "tag": "VEX",
+      "geo": "PL"
+    },
+    "48": {
+      "team_id": 48,
+      "tag": "LIQ",
+      "geo": "US"
+    },
+    "49": {
+      "team_id": 49,
+      "tag": "CLG",
+      "geo": "US"
+    },
+    "50": {
+      "team_id": 50,
+      "tag": "KEYD",
+      "geo": "BR"
+    },
+    "51": {
+      "team_id": 51,
+      "tag": "TSM",
+      "geo": "DK"
+    },
+    "52": {
+      "team_id": 52,
+      "tag": "C9G",
+      "geo": "US"
+    },
+    "53": {
+      "team_id": 53,
+      "tag": "REN",
+      "geo": "AU"
+    },
+    "54": {
+      "team_id": 54,
+      "tag": "IM",
+      "geo": "AU"
+    },
+    "55": {
+      "team_id": 55,
+      "tag": "KING",
+      "geo": "EU"
+    },
+    "56": {
+      "team_id": 56,
+      "tag": "EBET",
+      "geo": "PL"
+    },
+    "57": {
+      "team_id": 57,
+      "tag": "LUMI",
+      "geo": "BR"
+    },
+    "58": {
+      "team_id": 58,
+      "tag": "TSOLO",
+      "geo": "DK"
+    },
+    "59": {
+      "team_id": 59,
+      "tag": "G2",
+      "geo": "EU"
+    },
+    "60": {
+      "team_id": 60,
+      "tag": "ASTR",
+      "geo": "DK"
+    },
+    "61": {
+      "team_id": 61,
+      "tag": "FAZE",
+      "geo": "EU"
+    },
+    "62": {
+      "team_id": 62,
+      "tag": "SPLC",
+      "geo": "US"
+    },
+    "63": {
+      "team_id": 63,
+      "tag": "GAMB",
+      "geo": "CC"
+    },
+    "64": {
+      "team_id": 64,
+      "tag": "STUS",
+      "geo": "US"
+    },
+    "65": {
+      "team_id": 65,
+      "tag": "STEU",
+      "geo": "EU"
+    },
+    "66": {
+      "team_id": 66,
+      "tag": "OPTC",
+      "geo": "US"
+    },
+    "67": {
+      "team_id": 67,
+      "tag": "GOD",
+      "geo": "SE"
+    },
+    "68": {
+      "team_id": 68,
+      "tag": "NOR",
+      "geo": "DK"
+    },
+    "69": {
+      "team_id": 69,
+      "tag": "BIG",
+      "geo": "DE"
+    },
+    "70": {
+      "team_id": 70,
+      "tag": "VEGA",
+      "geo": "RU"
+    },
+    "71": {
+      "team_id": 71,
+      "tag": "IMT",
+      "geo": "BR"
+    },
+    "72": {
+      "team_id": 72,
+      "tag": "SPR",
+      "geo": "EU"
+    },
+    "73": {
+      "team_id": 73,
+      "tag": "SPC",
+      "geo": "TR"
+    },
+    "74": {
+      "team_id": 74,
+      "tag": "TYL",
+      "geo": "CN"
+    },
+    "75": {
+      "team_id": 75,
+      "tag": "AVG",
+      "geo": "KZ"
+    },
+    "76": {
+      "team_id": 76,
+      "tag": "QB",
+      "geo": "RU"
+    },
+    "77": {
+      "team_id": 77,
+      "tag": "MFG",
+      "geo": "US"
+    },
+    "78": {
+      "team_id": 78,
+      "tag": "THV",
+      "geo": "BR"
+    },
+    "79": {
+      "team_id": 79,
+      "tag": "FLG",
+      "geo": "CN"
+    },
+    "80": {
+      "team_id": 80,
+      "tag": "MIBR",
+      "geo": "BR"
+    },
+    "81": {
+      "team_id": 81,
+      "tag": "SPIR",
+      "geo": "RU"
+    },
+    "82": {
+      "team_id": 82,
+      "tag": "ROG",
+      "geo": "US"
+    },
+    "83": {
+      "team_id": 83,
+      "tag": "WINS",
+      "geo": "RU"
+    },
+    "84": {
+      "team_id": 84,
+      "tag": "ENCE",
+      "geo": "FI"
+    },
+    "85": {
+      "team_id": 85,
+      "tag": "FURI",
+      "geo": "US"
+    },
+    "86": {
+      "team_id": 86,
+      "tag": "GRAY",
+      "geo": "AU"
+    },
+    "87": {
+      "team_id": 87,
+      "tag": "NRG",
+      "geo": "US"
+    },
+    "88": {
+      "team_id": 88,
+      "tag": "VICI",
+      "geo": "CN"
+    },
+    "89": {
+      "team_id": 89,
+      "tag": "VITA",
+      "geo": "FR"
+    },
+    "90": {
+      "team_id": 90,
+      "tag": "FORZ",
+      "geo": "RU"
+    },
+    "91": {
+      "team_id": 91,
+      "tag": "CR4Z",
+      "geo": "RS"
+    },
+    "92": {
+      "team_id": 92,
+      "tag": "SYMA",
+      "geo": "KZ"
+    },
+    "93": {
+      "team_id": 93,
+      "tag": "DREA",
+      "geo": "RU"
+    },
+    "94": {
+      "team_id": 94,
+      "tag": "INTZ",
+      "geo": "BR"
+    },
+    "95": {
+      "team_id": 95,
+      "tag": "HERO",
+      "geo": "SE"
+    },
+    "96": {
+      "team_id": 96,
+      "tag": "OG",
+      "geo": "US"
+    },
+    "97": {
+      "team_id": 97,
+      "tag": "ESP",
+      "geo": "ES"
+    },
+    "98": {
+      "team_id": 98,
+      "tag": "EVL",
+      "geo": "US"
+    },
+    "99": {
+      "team_id": 99,
+      "tag": "GENG",
+      "geo": "US"
+    },
+    "100": {
+      "team_id": 100,
+      "tag": "BOOM",
+      "geo": "BR"
+    },
+    "101": {
+      "team_id": 101,
+      "tag": "COPE",
+      "geo": "DK"
+    },
+    "102": {
+      "team_id": 102,
+      "tag": "PAIN",
+      "geo": "BR"
+    },
+    "103": {
+      "team_id": 103,
+      "tag": "RIDE",
+      "geo": "ES"
+    },
+    "104": {
+      "team_id": 104,
+      "tag": "SHRK",
+      "geo": "PT"
+    },
+    "105": {
+      "team_id": 105,
+      "tag": "ENT",
+      "geo": "CZ"
+    },
+    "106": {
+      "team_id": 106,
+      "tag": "MOUZ",
+      "geo": "EU"
+    },
+    "107": {
+      "team_id": 107,
+      "tag": "NEMI",
+      "geo": "EU"
+    },
+    "108": {
+      "team_id": 108,
+      "tag": "IHC",
+      "geo": "MN"
+    },
+    "109": {
+      "team_id": 109,
+      "tag": "OUT",
+      "geo": "RU"
+    },
+    "110": {
+      "team_id": 110,
+      "tag": "ETER",
+      "geo": "TR"
+    },
+    "111": {
+      "team_id": 111,
+      "tag": "CPLX",
+      "geo": "US"
+    },
+    "112": {
+      "team_id": 112,
+      "tag": "NINE",
+      "geo": "AR"
+    },
+    "113": {
+      "team_id": 113,
+      "tag": "IMP",
+      "geo": "BR"
+    },
+    "114": {
+      "team_id": 114,
+      "tag": "BNE",
+      "geo": "XK"
+    },
+    "115": {
+      "team_id": 115,
+      "tag": "GL",
+      "geo": "DE"
+    },
+    "116": {
+      "team_id": 116,
+      "tag": "ZZN",
+      "geo": "BR"
+    },
+    "117": {
+      "team_id": 117,
+      "tag": "APEX"
+    },
+    "118": {
+      "team_id": 118,
+      "tag": "ITB"
+    },
+    "119": {
+      "team_id": 119,
+      "tag": "MONT"
+    },
+    "120": {
+      "team_id": 120,
+      "tag": "NEIN"
+    },
+    "121": {
+      "team_id": 121,
+      "tag": "FLUX"
+    },
+    "122": {
+      "team_id": 122,
+      "tag": "MNGZ"
+    },
+    "123": {
+      "team_id": 123,
+      "tag": "AMKA"
+    },
+    "124": {
+      "team_id": 124,
+      "tag": "ECST"
+    },
+    "125": {
+      "team_id": 125,
+      "tag": "KOI"
+    },
+    "126": {
+      "team_id": 126,
+      "tag": "LGCY"
+    },
+    "127": {
+      "team_id": 127,
+      "tag": "LYNN"
+    },
+    "128": {
+      "team_id": 128,
+      "tag": "PAND"
+    },
+    "129": {
+      "team_id": 129,
+      "tag": "SAW"
+    },
+    "130": {
+      "team_id": 130,
+      "tag": "WCRD"
+    },
+    "131": {
+      "team_id": 131,
+      "tag": "RATM"
+    },
+    "132": {
+      "team_id": 132,
+      "tag": "FQ"
+    },
+    "133": {
+      "team_id": 133,
+      "tag": "PSNU"
+    },
+    "134": {
+      "team_id": 134,
+      "tag": "AURA"
+    },
+    "135": {
+      "team_id": 135,
+      "tag": "B8"
+    },
+    "136": {
+      "team_id": 136,
+      "tag": "BES"
+    },
+    "137": {
+      "team_id": 137,
+      "tag": "BB"
+    },
+    "138": {
+      "team_id": 138,
+      "tag": "CHIN"
+    },
+    "139": {
+      "team_id": 139,
+      "tag": "FAL"
+    },
+    "140": {
+      "team_id": 140,
+      "tag": "M80"
+    },
+    "141": {
+      "team_id": 141,
+      "tag": "METI"
+    },
+    "142": {
+      "team_id": 142,
+      "tag": "PARI"
+    },
+    "143": {
+      "team_id": 143,
+      "tag": "HUNS"
+    },
+    "144": {
+      "team_id": 144,
+      "tag": "REDC"
+    }
+  }
+}
