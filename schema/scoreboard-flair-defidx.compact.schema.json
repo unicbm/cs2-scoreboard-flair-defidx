@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/unicbm/cs2-scoreboard-flair-defidx/main/schema/scoreboard-flair-defidx.compact.schema.json",
+  "title": "CS2 scoreboard flair defidx compact map",
+  "type": "object",
+  "required": ["name", "description", "snapshot_date", "count", "note", "items"],
+  "properties": {
+    "name": { "const": "cs2-scoreboard-flair-defidx-compact" },
+    "description": { "type": "string" },
+    "snapshot_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "count": { "type": "integer", "minimum": 0 },
+    "note": { "type": "string" },
+    "items": {
+      "type": "object",
+      "patternProperties": {
+        "^[1-9][0-9]*$": {
+          "type": "object",
+          "required": ["name", "en", "zh_hans", "zh_hant"],
+          "properties": {
+            "name": { "type": ["string", "null"] },
+            "en": { "type": ["string", "null"] },
+            "zh_hans": { "type": ["string", "null"] },
+            "zh_hant": { "type": ["string", "null"] }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

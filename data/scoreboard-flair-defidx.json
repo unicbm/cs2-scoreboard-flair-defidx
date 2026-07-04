@@ -11,6 +11,17 @@
       "resource/csgo_schinese.txt",
       "resource/csgo_tchinese.txt"
     ],
+    "steam_inf": {
+      "ClientVersion": "2000860",
+      "ServerVersion": "2000860",
+      "PatchVersion": "1.41.6.7",
+      "ProductName": "cs2",
+      "appID": "730",
+      "ServerAppID": "2347773",
+      "SourceRevision": "10797849",
+      "VersionDate": "Jul 03 2026",
+      "VersionTime": "11:45:52"
+    },
     "entries": {
       "scripts/items/items_game.txt": {
         "archive": 258,
