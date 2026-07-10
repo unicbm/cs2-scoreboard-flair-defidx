@@ -1,11 +1,11 @@
 {
   "name": "cs2-econ-id-index/paint-kits",
   "description": "CS2 paint kit IDs used by weapon finishes.",
-  "snapshot_date": "2026-07-04",
+  "snapshot_date": "2026-07-11",
   "id_space": "paint_kit",
   "source": {
     "game": "Counter-Strike 2",
-    "snapshot_date": "2026-07-04",
+    "snapshot_date": "2026-07-11",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -14,19 +14,19 @@
       "resource/csgo_tchinese.txt"
     ],
     "steam_inf": {
-      "ClientVersion": "2000860",
-      "ServerVersion": "2000860",
-      "PatchVersion": "1.41.6.7",
+      "ClientVersion": "2000873",
+      "ServerVersion": "2000873",
+      "PatchVersion": "1.41.6.9",
       "ProductName": "cs2",
       "appID": "730",
       "ServerAppID": "2347773",
-      "SourceRevision": "10797849",
-      "VersionDate": "Jul 03 2026",
-      "VersionTime": "11:45:52"
+      "SourceRevision": "10812696",
+      "VersionDate": "Jul 09 2026",
+      "VersionTime": "13:32:20"
     },
     "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
   },
-  "count": 1447,
+  "count": 1481,
   "id_ranges": [
     [
       0,
@@ -199,6 +199,18 @@
     [
       1429,
       1440
+    ],
+    [
+      1442,
+      1443
+    ],
+    [
+      1445,
+      1455
+    ],
+    [
+      1457,
+      1477
     ],
     [
       9001,
@@ -988,8 +1000,8 @@
       "description": {
         "token": "#PaintKit_am_zebra",
         "en": "It has been painted in a zebra-stripe pattern with aluminum and chrome paints with various reflectivities, and has then been covered with a tomato red candy coat.nn<i>Valeria doesn't pay Javier to ask questions... she pays him to pry out answers</i>",
-        "zh_hans": "这把武器配上斑纹图案，使用铝和拥有不同反射率的铬涂料进行了涂装，然后覆上了番茄红色的糖衣。nn<i>瓦莱里娅不是雇哈维来提出问题的… 而是雇他来探出答案的<i>",
-        "zh_hant": "這武器用有著不同反射程度的鋁和鉻色塗上了斑馬紋的圖案，並用紅番茄糖果的顏色覆蓋上去。nn<i>維勒芮亞不是付錢來讓薩威問問題的......而是逼問出答案<i>"
+        "zh_hans": "这把武器配上斑纹图案，使用铝和拥有不同反射率的铬涂料进行了涂装，然后覆上了番茄红色的糖衣。nn<i>瓦莱里娅不是雇哈维来提出问题的… 而是雇他来探出答案的</i>",
+        "zh_hant": "這武器用有著不同反射程度的鋁和鉻色塗上了斑馬紋的圖案，並用紅番茄糖果的顏色覆蓋上去。nn<i>維勒芮亞不是付錢來讓薩威問問題的......而是逼問出答案</i>"
       },
       "style": 5,
       "wear_default": "0.050000",
@@ -1047,8 +1059,8 @@
       },
       "description": {
         "token": "#PaintKit_cu_spring_nova",
-        "en": "It has been airbrushed by hand with a cherry blossom motif, then given a high-gloss top coat.",
-        "zh_hans": "这把武器使用盛开樱花的图案进行了手工喷刷，然后附上了光彩夺目的外表。",
+        "en": "It has been airbrushed by hand with a cherry blossom motif, then given a high-gloss topcoat.",
+        "zh_hans": "它采用手工喷涂樱花图案，再覆以高光面漆。",
         "zh_hant": "其已被手工噴上櫻花紋理，並在表層漆上高光澤塗料。"
       },
       "style": 7,
@@ -17832,8 +17844,8 @@
       },
       "description": {
         "token": "#PaintKit_cu_p250_infect",
-        "en": "Its maroon top coat has been eaten away, leaving a decaying weapon with limited remaining uses.nn<i>It's only as bad as it looks</i>",
-        "zh_hans": "这把枪的栗色表层已经被侵蚀殆尽，沦为一件腐烂的玩意儿，没多大用处了。nn<i>看起来很糟，用起来更糟。</i>",
+        "en": "Its maroon topcoat has been eaten away, leaving a decaying weapon with limited remaining uses.nn<i>It's only as bad as it looks</i>",
+        "zh_hans": "其栗色面漆已被侵蚀殆尽，留下了一把腐朽的武器，仅剩有限的可用次数。nn<i>它就和看起来一样糟糕</i>",
         "zh_hant": "這把武器的栗色塗層已經被侵蝕殆盡，槍身也正在朽化而沒什麼用處了。nn<i>看起來很糟，用起來更糟</i>"
       },
       "style": 7,
@@ -23531,8 +23543,8 @@
       },
       "description": {
         "token": "#PaintKit_soch_marble_grips",
-        "en": "These Dual Berettas have been painted with striking green and silver colors. The grips are finished with a ceramic top coat.nn<i>They command respect, although I can't say the same for you... - Booth, Arms Dealer</i>",
-        "zh_hans": "这把双持贝瑞塔进行了翠绿镀银涂装，握把则是陶瓷镀层。nn<i>它们值得敬畏，至于你嘛……——军火商步兹</i>",
+        "en": "These Dual Berettas have been painted with striking green and silver colors. The grips are finished with a ceramic topcoat.nn<i>They command respect, although I can't say the same for you... - Booth, Arms Dealer</i>",
+        "zh_hans": "这对双持贝瑞塔采用了醒目的绿色与银色涂装，握把部分覆有陶瓷面漆。nn<i>他们值得尊重，不过对你我可不敢这么说……——布斯，军火商</i>",
         "zh_hant": "這雙 Dual Berettas 以大膽綠色和銀色塗裝。握把表層塗上陶瓷塗層。nn<i>它們值得尊敬，至於你呢…… - 布斯 軍火商</i>"
       },
       "style": 7,
@@ -26208,6 +26220,652 @@
         "zh_hans": null,
         "zh_hant": null
       }
+    },
+    "1442": {
+      "paint_kit": 1442,
+      "schema_name": "nova_smart",
+      "name": {
+        "token": "#PaintKit_nova_smart_Tag",
+        "en": "Smart Gun",
+        "zh_hans": "枪工智能",
+        "zh_hant": "智能槍"
+      },
+      "description": {
+        "token": "#PaintKit_nova_smart",
+        "en": "It has been custom painted with a brain near the rear sight, designed to appear embedded in the weapon, and finished with metallic silver paint.nn<i>The marriage of tech and organics</i>",
+        "zh_hans": "照门附近绘制了一个大脑图案，看起来像是嵌入到武器之中，并覆以金属银色漆面。nn<i>科技与有机物的结合</i>",
+        "zh_hant": "這把武器在後方瞄準鏡旁漆有大腦圖案，看起來像是鑲嵌在武器上，並飾有銀色的金屬漆。nn<i>科技與有機體的結合</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1443": {
+      "paint_kit": 1443,
+      "schema_name": "cz75_hydraulics",
+      "name": {
+        "token": "#PaintKit_cz75_hydraulics_Tag",
+        "en": "Hydraulics",
+        "zh_hans": "液压",
+        "zh_hant": "液壓"
+      },
+      "description": {
+        "token": "#PaintKit_cz75_hydraulics",
+        "en": "The magazine has been painted to resemble a polymer material. \"HYDRA\" has been painted above the trigger.nn<i>Are you Heracles?</i>",
+        "zh_hans": "弹匣被涂装成类似聚合物材质的质感。扳机上方喷涂有\"HYDRA\"字样。nn<i>你是赫拉克勒斯吗？</i>",
+        "zh_hant": "彈夾漆成類似塑膠材料的模樣。板機上方繪製了「HYDRA」。nn<i>你是神話中的大力士嗎？</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1445": {
+      "paint_kit": 1445,
+      "schema_name": "r8_monarch_extended",
+      "name": {
+        "token": "#PaintKit_r8_monarch_Tag",
+        "en": "Monarch",
+        "zh_hans": "帝王蝶",
+        "zh_hant": "帝王蝶"
+      },
+      "description": {
+        "token": "#PaintKit_r8_monarch",
+        "en": "It has been custom painted in orange and grey and features brass-finished controls.nn<i>A symbol of status and authority</i>",
+        "zh_hans": "它采用橙色和灰色进行定制涂装，并配有黄铜色饰面处理的控件。nn<i>地位与权势的象征</i>",
+        "zh_hant": "這把武器漆有橙色和灰色的客製化塗裝，並具有黃銅表面的控件。nn<i>地位和權威的象徵</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1446": {
+      "paint_kit": 1446,
+      "schema_name": "m4a4_black_side_matte",
+      "name": {
+        "token": "#PaintKit_m4a4_black_side_matte_Tag",
+        "en": "Dark Operative",
+        "zh_hans": "暗影特工",
+        "zh_hant": "暗黑特工"
+      },
+      "description": {
+        "token": "#PaintKit_m4a4_black_side_matte",
+        "en": "It has been custom painted in matte black and silver and finished with white graphic designs.nn<i>Function before style</i>",
+        "zh_hans": "它采用哑光黑和银色定制涂装，并配以白色图形设计。nn<i>功能优先于风格</i>",
+        "zh_hant": "這把武器漆有啞光黑色與銀色的客製化塗裝，並飾以白色圖案設計。nn<i>機能優於風格</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1447": {
+      "paint_kit": 1447,
+      "schema_name": "tec9_perimeter_urban",
+      "name": {
+        "token": "#PaintKit_tec9_perimeter_urban_Tag",
+        "en": "Perimeter",
+        "zh_hans": "边界",
+        "zh_hant": "邊界"
+      },
+      "description": {
+        "token": "#PaintKit_tec9_perimeter_urban",
+        "en": "A multicolored design of Xs, squares, and dots has been applied.nn<i>Drawing up the X's and O's</i>",
+        "zh_hans": "它采用了由 X 形、方形和圆点组成的多彩设计。nn<i>绘制着 X 与 O</i>",
+        "zh_hant": "採用多種顏色的 X、方塊和圓點組成的設計。nn<i>畫 X 和 O</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1448": {
+      "paint_kit": 1448,
+      "schema_name": "mac10_video_cam",
+      "name": {
+        "token": "#PaintKit_mac10_video_cam_Tag",
+        "en": "Video Cam",
+        "zh_hans": "射向头",
+        "zh_hant": "錄影機"
+      },
+      "description": {
+        "token": "#PaintKit_mac10_video_cam",
+        "en": "It has been custom painted to resemble a handheld camera.nn<i>REC...</i>",
+        "zh_hans": "它经定制涂装为手持摄像机的模样。nn<i>REC...</i>",
+        "zh_hant": "這把武器被客製化塗裝為類似手持攝影機的樣子。nn<i>錄製中…</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1449": {
+      "paint_kit": 1449,
+      "schema_name": "ak47_autoexec_camo",
+      "name": {
+        "token": "#PaintKit_ak47_autoexec_camo_Tag",
+        "en": "AUTOEXEC",
+        "zh_hans": "AUTOEXEC",
+        "zh_hant": "AUTOEXEC"
+      },
+      "description": {
+        "token": "#PaintKit_ak47_autoexec_camo",
+        "en": "It has been custom painted with a high gloss blue and pink gradient and a number of graphic designs.nn<i>\"Kill\" in console</i>",
+        "zh_hans": "它采用定制的高光泽蓝粉渐变涂装，并配以多种图形设计。nn<i>在控制台输入\"Kill\" </i>",
+        "zh_hant": "這把武器漆有高光澤的藍色和粉紅漸層，以及數個圖樣設計的客製化塗裝。nn<i>主控台中的「擊殺」</i>"
+      },
+      "style": 7,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1450": {
+      "paint_kit": 1450,
+      "schema_name": "glock_ghost_protocol_red",
+      "name": {
+        "token": "#PaintKit_glock_ghost_protocol_red_Tag",
+        "en": "Ghost Protocol",
+        "zh_hans": "幽灵协议",
+        "zh_hant": "幽靈協議"
+      },
+      "description": {
+        "token": "#PaintKit_glock_ghost_protocol_red",
+        "en": "It has been custom painted with red paint in varying sheens.nn<i>I don't care if you were followed, you're here now - Valeria Jenner, Revolutionary</i>",
+        "zh_hans": "它采用了多种光泽的红色油漆定制涂装。nn<i>我不在乎你是否被跟踪，你现在已经在这里了——瓦莱里娅·詹纳，革命者</i>",
+        "zh_hant": "這把武器漆有不同亮度的紅色客製化塗裝。nn<i>我不在乎你是不是被跟蹤，你現在在這裡了 - 維勒芮亞杰那 革命家</i>"
+      },
+      "style": 7,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "0.900000"
+    },
+    "1451": {
+      "paint_kit": 1451,
+      "schema_name": "usps_spiral_glitch_iridescent",
+      "name": {
+        "token": "#PaintKit_usps_spiral_glitch_iridescent_Tag",
+        "en": "Spiral Glitch",
+        "zh_hans": "眩流",
+        "zh_hant": "旋轉錯覺"
+      },
+      "description": {
+        "token": "#PaintKit_usps_spiral_glitch_iridescent",
+        "en": "Disruptive designs have been custom painted beneath a topcoat of pearlescent paint.nn<i>They won't know what hit 'em</i>",
+        "zh_hans": "定制涂装将颠覆性的设计覆于珠光漆面之下。nn<i>他们根本不知道是什么击中了他们</i>",
+        "zh_hant": "珠光塗料之下漆有顛覆性設計的客製化塗裝。nn<i>對方不會察覺被誰擊中</i>"
+      },
+      "style": 7,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1452": {
+      "paint_kit": 1452,
+      "schema_name": "aug_ghost_signal",
+      "name": {
+        "token": "#PaintKit_aug_ghost_signal_Tag",
+        "en": "Signal Scanner",
+        "zh_hans": "侦测仪",
+        "zh_hant": "訊號掃描器"
+      },
+      "description": {
+        "token": "#PaintKit_aug_ghost_signal",
+        "en": "This custom paint job features multicolored designs over a matte black base.nn<i>> Attempting to reconnect ... ... ...</i>",
+        "zh_hans": "这款定制涂装在哑光黑基底上采用了多色设计。nn<i>> 正在尝试重新连接... ... ...</i>",
+        "zh_hant": "這款客製化塗裝在啞光黑底上採用多彩的設計。nn<i>> 嘗試重新連線……</i>"
+      },
+      "style": 7,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1453": {
+      "paint_kit": 1453,
+      "schema_name": "scar_sirocco",
+      "name": {
+        "token": "#PaintKit_scar_sirocco_Tag",
+        "en": "Sirocco Script",
+        "zh_hans": "风蚀铭沙",
+        "zh_hant": "熱風沙畫"
+      },
+      "description": {
+        "token": "#PaintKit_scar_sirocco",
+        "en": "A decorative pattern of pseudo-calligraphy and arabesque geometry has been applied.nn<i>Shaped through heat, dust, and dry winds</i>",
+        "zh_hans": "装饰图案由伪书法和阿拉伯式几何花纹构成。nn<i>经高温、沙尘与干风塑就</i>",
+        "zh_hant": "這把武器採用偽書法和阿拉伯式幾何圖案的裝飾紋樣。 nn<i>經過高溫、塵土和乾風的塑造</i>"
+      },
+      "style": 3,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1454": {
+      "paint_kit": 1454,
+      "schema_name": "mac10_arabesque_gold",
+      "name": {
+        "token": "#PaintKit_mac10_arabesque_gold_Tag",
+        "en": "Arabesque Mosaic",
+        "zh_hans": "阿拉伯式马赛克",
+        "zh_hant": "阿拉伯式馬賽克"
+      },
+      "description": {
+        "token": "#PaintKit_mac10_arabesque_gold",
+        "en": "It has been custom painted with a moving pattern of Middle Eastern-inspired scenery.nn<i>Ever-shifting sands</i>",
+        "zh_hans": "它采用定制涂装，绘有变幻的中东风景图案。nn<i>流沙不止</i>",
+        "zh_hant": "這把武器以變化的中東風景圖案為客製化塗裝。nn<i>恆變的沙漠</i>"
+      },
+      "style": 3,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1455": {
+      "paint_kit": 1455,
+      "schema_name": "p250_lotus_imprint_glitter_purple",
+      "name": {
+        "token": "#PaintKit_p250_lotus_imprint_glitter_purple_Tag",
+        "en": "Lotus Imprint",
+        "zh_hans": "莲花印",
+        "zh_hant": "蓮花印"
+      },
+      "description": {
+        "token": "#PaintKit_p250_lotus_imprint_glitter_purple",
+        "en": "It has been custom painted with gold and blue metal flake paint.nn<i>A lotus in the hand is worth two in the kill feed</i>",
+        "zh_hans": "它采用金色与蓝色金属漆进行定制涂装。nn<i>掌中一莲胜过击杀并蒂</i>",
+        "zh_hant": "這把武器繪有金色和藍色金屬片的客製化塗裝。nn<i>落花為安</i>"
+      },
+      "style": 7,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1457": {
+      "paint_kit": 1457,
+      "schema_name": "fiveseven_desert_seal",
+      "name": {
+        "token": "#PaintKit_fiveseven_desert_seal_Tag",
+        "en": "Desert Seal",
+        "zh_hans": "沙漠封印",
+        "zh_hant": "沙漠魔印"
+      },
+      "description": {
+        "token": "#PaintKit_fiveseven_desert_seal",
+        "en": "It has been custom painted with a Desert Seal design in silver and purple.nn<i>Fate calls</i>",
+        "zh_hans": "它采用定制涂装，以银紫色呈现沙漠封印。nn<i>天命召唤</i>",
+        "zh_hant": "這把武器漆有銀色與紫色沙漠魔印設計的客製化塗裝。nn<i>命運之召</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1458": {
+      "paint_kit": 1458,
+      "schema_name": "deagle_eastern_enigma_blue",
+      "name": {
+        "token": "#PaintKit_deagle_eastern_enigma_blue_Tag",
+        "en": "Eastern Enigma",
+        "zh_hans": "东方之谜",
+        "zh_hant": "東方之謎"
+      },
+      "description": {
+        "token": "#PaintKit_deagle_eastern_enigma_blue",
+        "en": "It has been custom painted with a metallic silver, black, and blue design.nn<i>Don't lose the thread</i>",
+        "zh_hans": "它采用了金属银、黑、蓝三色设计进行定制涂装。nn<i>别丢了线头</i>",
+        "zh_hant": "這把武器漆有金屬銀、黑、藍色設計的客製化塗裝。nn<i>別斷了線索</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1459": {
+      "paint_kit": 1459,
+      "schema_name": "dualies_mystic_conjunction_v3",
+      "name": {
+        "token": "#PaintKit_dualies_mystic_conjunction_v3_Tag",
+        "en": "Mystic Conjunction",
+        "zh_hans": "流金契目",
+        "zh_hant": "金睛合一"
+      },
+      "description": {
+        "token": "#PaintKit_dualies_mystic_conjunction_v3",
+        "en": "It has been custom painted with gold, flowing lines which merge into a desert eye when overlaid.nn<i>A shared vision</i>",
+        "zh_hans": "它采用定制涂装，金色流动线条在双枪拼起时汇聚成沙漠之眼。nn<i>共享的视野</i>",
+        "zh_hant": "這把武器以流動的金色線條客製化塗裝，合在一起時成為沙漠之眼。nn<i>共享的視野</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1460": {
+      "paint_kit": 1460,
+      "schema_name": "glock_ifrit_lattice",
+      "name": {
+        "token": "#PaintKit_glock_ifrit_lattice_Tag",
+        "en": "Ifrit Lattice",
+        "zh_hans": "火灵纹阵",
+        "zh_hant": "妖靈格柵"
+      },
+      "description": {
+        "token": "#PaintKit_glock_ifrit_lattice",
+        "en": "It has been custom painted with a tan and black design.nn<i>Outdated intel is still intel, ya know...</i>",
+        "zh_hans": "它采用棕褐与黑色的设计进行定制涂装。nn<i>过时的情报也是情报，你懂的……</i>",
+        "zh_hant": "這把武器漆有褐色與黑色設計的客製化塗裝。nn<i>過時的情報仍是情報，你懂的……</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1461": {
+      "paint_kit": 1461,
+      "schema_name": "famas_snake_song",
+      "name": {
+        "token": "#PaintKit_famas_snake_song_Tag",
+        "en": "Snake Song",
+        "zh_hans": "蛇吟",
+        "zh_hant": "蛇韻"
+      },
+      "description": {
+        "token": "#PaintKit_famas_snake_song",
+        "en": "It has been custom painted with a green snake, highlighted by a bright gold outline over a matte gold base.nn<i>A flicker of hope</i>",
+        "zh_hans": "它采用哑光金色为底的定制涂装，绘有一条绿蛇，并以亮金色勾勒轮廓。nn<i>一丝希望</i>",
+        "zh_hant": "這把武器在啞光金底上漆有綠蛇的客製化塗裝，並以亮金色強調其輪廓。nn<i>一線希望</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1462": {
+      "paint_kit": 1462,
+      "schema_name": "tec9_sultan",
+      "name": {
+        "token": "#PaintKit_tec9_sultan_Tag",
+        "en": "Sultan",
+        "zh_hans": "苏丹",
+        "zh_hant": "蘇丹"
+      },
+      "description": {
+        "token": "#PaintKit_tec9_sultan",
+        "en": "It has been custom painted with arabesque-inspired mosaic designs.nn<i>Ceasefire through increased fire</i>",
+        "zh_hans": "它采用阿拉伯风格的镶嵌图案进行定制涂装。nn<i>以战止战</i>",
+        "zh_hant": "這把武器漆有阿拉伯風馬賽克的客製化塗裝。nn<i>以戰止戰</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1463": {
+      "paint_kit": 1463,
+      "schema_name": "m4a4_falak",
+      "name": {
+        "token": "#PaintKit_m4a4_falak_Tag",
+        "en": "Falak",
+        "zh_hans": "吞天巨蛇",
+        "zh_hant": "巨蛇法拉克"
+      },
+      "description": {
+        "token": "#PaintKit_m4a4_falak",
+        "en": "It has been custom painted with a red serpent over a tan-colored base.nn<i>The power you hold requires restraint</i>",
+        "zh_hans": "它采用沙色基底进行定制涂装，绘有一条红色的蛇。nn<i>你掌握的力量需加以克制</i>",
+        "zh_hant": "這把武器在褐色的底繪上紅色的蛇為客製化塗裝。nn<i>你擁有的力量需要約束</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1464": {
+      "paint_kit": 1464,
+      "schema_name": "aug_lapis_lazuli",
+      "name": {
+        "token": "#PaintKit_aug_lapis_lazuli_Tag",
+        "en": "Lapis Lazuli",
+        "zh_hans": "星点天青",
+        "zh_hant": "青金石"
+      },
+      "description": {
+        "token": "#PaintKit_aug_lapis_lazuli",
+        "en": "It has been custom painted with a white, blue, and gold design to resemble lapis lazuli.nn<i>An exquisite piece, both powerful and fragile</i>",
+        "zh_hans": "它采用白色、蓝色和金色图案进行了定制涂装，类似于青金石。nn<i>一件精美之作，既强大又脆弱</i>",
+        "zh_hant": "這把武器具有類似青金石的白、藍、金客製化塗裝。nn<i>絕世精品，既強大又脆弱</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1465": {
+      "paint_kit": 1465,
+      "schema_name": "awp_sovereign_flame",
+      "name": {
+        "token": "#PaintKit_awp_sovereign_flame_Tag",
+        "en": "Sovereign Flame",
+        "zh_hans": "无上之焰",
+        "zh_hant": "無上之焰"
+      },
+      "description": {
+        "token": "#PaintKit_awp_sovereign_flame",
+        "en": "It has been custom painted with a golden scope and flames running the length of the weapon.nn<i>The exalted won</i>",
+        "zh_hans": "它采用了定制涂装，火焰纹饰贯穿整把武器，并配有金色瞄准镜。nn<i>崇高者胜</i>",
+        "zh_hant": "這把武器以金色瞄準鏡和蔓延整個槍身的火焰紋飾客製化塗裝。nn<i>崇高者勝</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1466": {
+      "paint_kit": 1466,
+      "schema_name": "ak47_jinn_consequence",
+      "name": {
+        "token": "#PaintKit_ak47_jinn_consequence_Tag",
+        "en": "Consequence of the Jinn",
+        "zh_hans": "精灵之噬",
+        "zh_hant": "燈神之果"
+      },
+      "description": {
+        "token": "#PaintKit_ak47_jinn_consequence",
+        "en": "It has been custom painted with a bold orange base, high-sheen gold-colored flames and a Jinn painted on and above the magazine.nn<i>Wish wisely...</i>",
+        "zh_hans": "它采用醒目的橙色基底进行定制涂装，并绘有高光泽金色火焰，弹匣及其上方还画有精灵图案。nn<i>明智地许愿……</i>",
+        "zh_hant": "這把武器以大膽的橙色底漆，高光澤的金色火焰，和繪製於彈夾上方的神燈精靈為客製化塗裝。nn<i>謹慎許願…</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1467": {
+      "paint_kit": 1467,
+      "schema_name": "awp_black_box",
+      "name": {
+        "token": "#PaintKit_awp_black_box_Tag",
+        "en": "Black Box",
+        "zh_hans": "黑匣子",
+        "zh_hant": "黑盒子"
+      },
+      "description": {
+        "token": "#PaintKit_awp_black_box",
+        "en": "It has been custom painted using matte black paint and finished with an orange stripe.nn<i>\"Nothing fancy, you hear me?\"</i>",
+        "zh_hans": "它采用哑光黑漆定制涂装，并以橙色条纹点缀。nn<i>“没什么花哨的，听见没？”</i>",
+        "zh_hant": "這把武器漆有啞光黑色的客製化塗裝，並飾以橘色條紋。nn<i>不要太華麗，聽到了嗎？</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1468": {
+      "paint_kit": 1468,
+      "schema_name": "mp7_binary_green",
+      "name": {
+        "token": "#PaintKit_mp7_binary_green_Tag",
+        "en": "Base-2",
+        "zh_hans": "二进制",
+        "zh_hant": "二進制"
+      },
+      "description": {
+        "token": "#PaintKit_mp7_binary_green",
+        "en": "It has been custom painted with 1s and 0s using green and black.nn<i>01001101 01010000 00110111</i>",
+        "zh_hans": "它采用绿色和黑色并以 1 和 0 组成的图案进行了定制涂装。nn<i>01001101 01010000 00110111</i>",
+        "zh_hant": "這把武器以綠色與黑色的 1 和 0 進行了客製化塗裝。nn<i>01001101 01010000 00110111</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1469": {
+      "paint_kit": 1469,
+      "schema_name": "mp9_prototype_extended",
+      "name": {
+        "token": "#PaintKit_mp9_prototype_extended_Tag",
+        "en": "Spy Prototype",
+        "zh_hans": "特工原型",
+        "zh_hant": "間諜原型"
+      },
+      "description": {
+        "token": "#PaintKit_mp9_prototype_extended",
+        "en": "It has been custom painted using a white satin base and finished with blue designs.nn<i>Results may vary</i>",
+        "zh_hans": "它采用白色缎面基底进行定制涂装，并饰以蓝色图案。nn<i>结果可能会有所不同</i>",
+        "zh_hant": "這把武器採用白色緞面底漆的客製化塗裝，並飾有藍色設計。nn<i>成效各異</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1470": {
+      "paint_kit": 1470,
+      "schema_name": "scar_arctic_camo_panels",
+      "name": {
+        "token": "#PaintKit_scar_arctic_camo_panels_Tag",
+        "en": "Arctic Camo Panels",
+        "zh_hans": "冰原迷彩",
+        "zh_hant": "極地迷彩板"
+      },
+      "description": {
+        "token": "#PaintKit_scar_arctic_camo_panels",
+        "en": "A green and grey camo pattern has been applied.nn<i>Calling all Arctic Avengers!</i>",
+        "zh_hans": "涂装采用了绿色与灰色迷彩图案。nn<i>召集所有北极复仇者！</i>",
+        "zh_hant": "繪有綠灰色的迷彩花紋。nn<i>號召所有極地復仇者！</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1471": {
+      "paint_kit": 1471,
+      "schema_name": "xm1014_black_site",
+      "name": {
+        "token": "#PaintKit_xm1014_black_site_Tag",
+        "en": "Black Site",
+        "zh_hans": "暗域",
+        "zh_hant": "黑域"
+      },
+      "description": {
+        "token": "#PaintKit_xm1014_black_site",
+        "en": "It has been custom painted in matte black, grey, and bronze.nn<i>Make a scene</i>",
+        "zh_hans": "它采用哑光黑、灰色和青铜色进行定制涂装。nn<i>整点动静</i>",
+        "zh_hant": "這把武器漆有霧面黑、灰、銅色的客製化塗裝。nn<i>大鬧一場</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1472": {
+      "paint_kit": 1472,
+      "schema_name": "bizon_traitor",
+      "name": {
+        "token": "#PaintKit_bizon_traitor_Tag",
+        "en": "Traitor",
+        "zh_hans": "叛徒",
+        "zh_hant": "叛徒"
+      },
+      "description": {
+        "token": "#PaintKit_bizon_traitor",
+        "en": "It has been custom painted with a bronze and gold design.nn<i>Bronze and bullets</i>",
+        "zh_hans": "它采用青铜与金色的设计进行定制涂装。nn<i>青铜与子弹</i>",
+        "zh_hant": "這把武器漆有銅色和金色設計的客製化塗裝。nn<i>銅鐵與子彈</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1473": {
+      "paint_kit": 1473,
+      "schema_name": "mp9_dune_asp",
+      "name": {
+        "token": "#PaintKit_mp9_dune_asp_Tag",
+        "en": "Dune Asp",
+        "zh_hans": "沙蝰",
+        "zh_hant": "沙蝰"
+      },
+      "description": {
+        "token": "#PaintKit_mp9_dune_asp",
+        "en": "A snake has been custom painted with white calligraphy-style strokes over a tan-colored base.nn<i>An unusual artifact from a barren world</i>",
+        "zh_hans": "它以棕褐色为基底，用白色书法风格笔触绘制了一条蛇。nn<i>来自荒芜世界的奇异文物</i>",
+        "zh_hant": "這把武器以一條精心繪製在棕褐底色上的蛇為客製化塗裝，筆觸採用白色書法風格。 nn<i>來自荒蕪世界的奇特文物</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1474": {
+      "paint_kit": 1474,
+      "schema_name": "nova_morning_sun",
+      "name": {
+        "token": "#PaintKit_nova_morning_sun_Tag",
+        "en": "Morning Sun",
+        "zh_hans": "晨谕",
+        "zh_hant": "晨曦"
+      },
+      "description": {
+        "token": "#PaintKit_nova_morning_sun",
+        "en": "An intricate design has been applied using sand-colored paint.nn<i>Strength begins with light</i>",
+        "zh_hans": "它采用沙色涂装绘制出精美图案。nn<i>力量始于光明n</i>",
+        "zh_hant": "採用沙色塗料繪製而成的複雜設計。nn<i>力量從光開始</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1475": {
+      "paint_kit": 1475,
+      "schema_name": "sawedoff_lunar_wyrm",
+      "name": {
+        "token": "#PaintKit_sawedoff_lunar_wyrm_Tag",
+        "en": "Lunar Wyrm",
+        "zh_hans": "月虬",
+        "zh_hant": "月蟒"
+      },
+      "description": {
+        "token": "#PaintKit_sawedoff_lunar_wyrm",
+        "en": "A serpent has been custom painted over a crimson-colored base.nn<i>Coiled at the world's depths</i>",
+        "zh_hans": "它在深红色基底上定制绘出了一条巨蛇。nn<i>盘踞于世界深处</i>",
+        "zh_hant": "一條蛇客製化塗裝在紅色底漆上。nn<i>在世界深處蜷縮</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1476": {
+      "paint_kit": 1476,
+      "schema_name": "hye_spyglitch_green_m4a1s",
+      "name": {
+        "token": "#PaintKit_hye_spyglitch_Tag",
+        "en": "Fatal Glitch",
+        "zh_hans": "致命故障",
+        "zh_hant": "致命故障"
+      },
+      "description": {
+        "token": "#PaintKit_hye_spyglitch",
+        "en": "It has been custom painted using bright green pearlescent paint.nn<i>When keeping a low profile isn't an option</i>",
+        "zh_hans": "它采用亮绿色珠光漆进行了定制涂装。nn<i>当低调不再是一种选择</i>",
+        "zh_hant": "這把武器具有螢光綠珠光的客製化塗裝。nn<i>當無法保持低調的時候</i>"
+      },
+      "style": 2,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
+    },
+    "1477": {
+      "paint_kit": 1477,
+      "schema_name": "famas_corp_defense",
+      "name": {
+        "token": "#PaintKit_famas_corp_defense_Tag",
+        "en": "Corp Defense",
+        "zh_hans": "精英护卫",
+        "zh_hant": "菁英防禦"
+      },
+      "description": {
+        "token": "#PaintKit_famas_corp_defense",
+        "en": "It has been custom painted in black and red.nn<i>Suit and sunglasses sold separately</i>",
+        "zh_hans": "它采用黑色与红色进行定制涂装。nn<i>西装和墨镜单独出售</i>",
+        "zh_hant": "這把武器具有黑色與紅色的客製化塗裝。nn<i>西裝和太陽眼鏡另售</i>"
+      },
+      "style": 9,
+      "wear_remap_min": "0.000000",
+      "wear_remap_max": "1.000000"
     },
     "9001": {
       "paint_kit": 9001,

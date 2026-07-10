@@ -1,11 +1,11 @@
 {
   "name": "cs2-econ-id-index/weapon-skins",
   "description": "CS2 weapon skin combinations derived from item set and loot list tokens.",
-  "snapshot_date": "2026-07-04",
+  "snapshot_date": "2026-07-11",
   "id_space": "weapon_skin_combo",
   "source": {
     "game": "Counter-Strike 2",
-    "snapshot_date": "2026-07-04",
+    "snapshot_date": "2026-07-11",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -14,20 +14,47 @@
       "resource/csgo_tchinese.txt"
     ],
     "steam_inf": {
-      "ClientVersion": "2000860",
-      "ServerVersion": "2000860",
-      "PatchVersion": "1.41.6.7",
+      "ClientVersion": "2000873",
+      "ServerVersion": "2000873",
+      "PatchVersion": "1.41.6.9",
       "ProductName": "cs2",
       "appID": "730",
       "ServerAppID": "2347773",
-      "SourceRevision": "10797849",
-      "VersionDate": "Jul 03 2026",
-      "VersionTime": "11:45:52"
+      "SourceRevision": "10812696",
+      "VersionDate": "Jul 09 2026",
+      "VersionTime": "13:32:20"
     },
     "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
   },
-  "count": 1422,
+  "count": 1456,
   "items": {
+    "weapon_ak47|ak47_autoexec_camo": {
+      "key": "weapon_ak47|ak47_autoexec_camo",
+      "token": "[ak47_autoexec_camo]weapon_ak47",
+      "weapon_schema": "weapon_ak47",
+      "weapon_defidx": 7,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_AK47",
+        "en": "AK-47",
+        "zh_hans": "AK-47",
+        "zh_hant": "AK-47"
+      },
+      "paint_schema": "ak47_autoexec_camo",
+      "paint_kit": 1449,
+      "paint_name": {
+        "token": "#PaintKit_ak47_autoexec_camo_Tag",
+        "en": "AUTOEXEC",
+        "zh_hans": "AUTOEXEC",
+        "zh_hant": "AUTOEXEC"
+      },
+      "rarity": "legendary",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_ancient"
+      ]
+    },
     "weapon_ak47|ak47_crane_flight": {
       "key": "weapon_ak47|ak47_crane_flight",
       "token": "[ak47_crane_flight]weapon_ak47",
@@ -80,6 +107,33 @@
       ],
       "loot_lists": [
         "crate_community_35_legendary"
+      ]
+    },
+    "weapon_ak47|ak47_jinn_consequence": {
+      "key": "weapon_ak47|ak47_jinn_consequence",
+      "token": "[ak47_jinn_consequence]weapon_ak47",
+      "weapon_schema": "weapon_ak47",
+      "weapon_defidx": 7,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_AK47",
+        "en": "AK-47",
+        "zh_hans": "AK-47",
+        "zh_hant": "AK-47"
+      },
+      "paint_schema": "ak47_jinn_consequence",
+      "paint_kit": 1466,
+      "paint_name": {
+        "token": "#PaintKit_ak47_jinn_consequence_Tag",
+        "en": "Consequence of the Jinn",
+        "zh_hans": "精灵之噬",
+        "zh_hant": "燈神之果"
+      },
+      "rarity": "legendary",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_ancient"
       ]
     },
     "weapon_ak47|ak47_puffer_custom": {
@@ -1918,6 +1972,60 @@
         "set_train_2025_uncommon"
       ]
     },
+    "weapon_aug|aug_ghost_signal": {
+      "key": "weapon_aug|aug_ghost_signal",
+      "token": "[aug_ghost_signal]weapon_aug",
+      "weapon_schema": "weapon_aug",
+      "weapon_defidx": 8,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Aug",
+        "en": "AUG",
+        "zh_hans": "AUG",
+        "zh_hant": "AUG"
+      },
+      "paint_schema": "aug_ghost_signal",
+      "paint_kit": 1452,
+      "paint_name": {
+        "token": "#PaintKit_aug_ghost_signal_Tag",
+        "en": "Signal Scanner",
+        "zh_hans": "侦测仪",
+        "zh_hant": "訊號掃描器"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_rare"
+      ]
+    },
+    "weapon_aug|aug_lapis_lazuli": {
+      "key": "weapon_aug|aug_lapis_lazuli",
+      "token": "[aug_lapis_lazuli]weapon_aug",
+      "weapon_schema": "weapon_aug",
+      "weapon_defidx": 8,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Aug",
+        "en": "AUG",
+        "zh_hans": "AUG",
+        "zh_hant": "AUG"
+      },
+      "paint_schema": "aug_lapis_lazuli",
+      "paint_kit": 1464,
+      "paint_name": {
+        "token": "#PaintKit_aug_lapis_lazuli_Tag",
+        "en": "Lapis Lazuli",
+        "zh_hans": "星点天青",
+        "zh_hant": "青金石"
+      },
+      "rarity": "mythical",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_mythical"
+      ]
+    },
     "weapon_aug|aug_puffer": {
       "key": "weapon_aug|aug_puffer",
       "token": "[aug_puffer]weapon_aug",
@@ -2998,6 +3106,33 @@
         "crate_community_7_mythical"
       ]
     },
+    "weapon_awp|awp_black_box": {
+      "key": "weapon_awp|awp_black_box",
+      "token": "[awp_black_box]weapon_awp",
+      "weapon_schema": "weapon_awp",
+      "weapon_defidx": 9,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_AWP",
+        "en": "AWP",
+        "zh_hans": "AWP",
+        "zh_hant": "AWP"
+      },
+      "paint_schema": "awp_black_box",
+      "paint_kit": 1467,
+      "paint_name": {
+        "token": "#PaintKit_awp_black_box_Tag",
+        "en": "Black Box",
+        "zh_hans": "黑匣子",
+        "zh_hant": "黑盒子"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_mythical"
+      ]
+    },
     "weapon_awp|awp_ice_coaled": {
       "key": "weapon_awp|awp_ice_coaled",
       "token": "[awp_ice_coaled]weapon_awp",
@@ -3104,6 +3239,33 @@
       ],
       "loot_lists": [
         "set_community_37_ancient"
+      ]
+    },
+    "weapon_awp|awp_sovereign_flame": {
+      "key": "weapon_awp|awp_sovereign_flame",
+      "token": "[awp_sovereign_flame]weapon_awp",
+      "weapon_schema": "weapon_awp",
+      "weapon_defidx": 9,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_AWP",
+        "en": "AWP",
+        "zh_hans": "AWP",
+        "zh_hant": "AWP"
+      },
+      "paint_schema": "awp_sovereign_flame",
+      "paint_kit": 1465,
+      "paint_name": {
+        "token": "#PaintKit_awp_sovereign_flame_Tag",
+        "en": "Sovereign Flame",
+        "zh_hans": "无上之焰",
+        "zh_hant": "無上之焰"
+      },
+      "rarity": "legendary",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_ancient"
       ]
     },
     "weapon_awp|awp_tempered": {
@@ -4319,6 +4481,33 @@
       ],
       "loot_lists": [
         "set_community_37_rare"
+      ]
+    },
+    "weapon_bizon|bizon_traitor": {
+      "key": "weapon_bizon|bizon_traitor",
+      "token": "[bizon_traitor]weapon_bizon",
+      "weapon_schema": "weapon_bizon",
+      "weapon_defidx": 26,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Bizon",
+        "en": "PP-Bizon",
+        "zh_hans": "PP-野牛",
+        "zh_hant": "PP-Bizon"
+      },
+      "paint_schema": "bizon_traitor",
+      "paint_kit": 1472,
+      "paint_name": {
+        "token": "#PaintKit_bizon_traitor_Tag",
+        "en": "Traitor",
+        "zh_hans": "叛徒",
+        "zh_hant": "叛徒"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_uncommon"
       ]
     },
     "weapon_bizon|cu_bizon-osiris": {
@@ -5695,6 +5884,33 @@
         "crate_community_8_legendary"
       ]
     },
+    "weapon_cz75a|cz75_hydraulics": {
+      "key": "weapon_cz75a|cz75_hydraulics",
+      "token": "[cz75_hydraulics]weapon_cz75a",
+      "weapon_schema": "weapon_cz75a",
+      "weapon_defidx": 63,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_CZ75",
+        "en": "CZ75-Auto",
+        "zh_hans": "CZ75自动型",
+        "zh_hant": "CZ75-Auto"
+      },
+      "paint_schema": "cz75_hydraulics",
+      "paint_kit": 1443,
+      "paint_name": {
+        "token": "#PaintKit_cz75_hydraulics_Tag",
+        "en": "Hydraulics",
+        "zh_hans": "液压",
+        "zh_hant": "液壓"
+      },
+      "rarity": "mythical",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_mythical"
+      ]
+    },
     "weapon_cz75a|gs_cz75_tacticat": {
       "key": "weapon_cz75a|gs_cz75_tacticat",
       "token": "[gs_cz75_tacticat]weapon_cz75a",
@@ -6937,6 +7153,33 @@
         "crate_community_34_rare"
       ]
     },
+    "weapon_deagle|deagle_eastern_enigma_blue": {
+      "key": "weapon_deagle|deagle_eastern_enigma_blue",
+      "token": "[deagle_eastern_enigma_blue]weapon_deagle",
+      "weapon_schema": "weapon_deagle",
+      "weapon_defidx": 1,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_DesertEagle",
+        "en": "Desert Eagle",
+        "zh_hans": "沙漠之鹰",
+        "zh_hant": "Desert Eagle"
+      },
+      "paint_schema": "deagle_eastern_enigma_blue",
+      "paint_kit": 1458,
+      "paint_name": {
+        "token": "#PaintKit_deagle_eastern_enigma_blue_Tag",
+        "en": "Eastern Enigma",
+        "zh_hans": "东方之谜",
+        "zh_hant": "東方之謎"
+      },
+      "rarity": "mythical",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_legendary"
+      ]
+    },
     "weapon_deagle|deagle_firebreathing": {
       "key": "weapon_deagle|deagle_firebreathing",
       "token": "[deagle_firebreathing]weapon_deagle",
@@ -7823,6 +8066,33 @@
       ],
       "loot_lists": [
         "crate_community_34_mythical"
+      ]
+    },
+    "weapon_elite|dualies_mystic_conjunction_v3": {
+      "key": "weapon_elite|dualies_mystic_conjunction_v3",
+      "token": "[dualies_mystic_conjunction_v3]weapon_elite",
+      "weapon_schema": "weapon_elite",
+      "weapon_defidx": 2,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Elites",
+        "en": "Dual Berettas",
+        "zh_hans": "双持贝瑞塔",
+        "zh_hant": "Dual Berettas"
+      },
+      "paint_schema": "dualies_mystic_conjunction_v3",
+      "paint_kit": 1459,
+      "paint_name": {
+        "token": "#PaintKit_dualies_mystic_conjunction_v3_Tag",
+        "en": "Mystic Conjunction",
+        "zh_hans": "流金契目",
+        "zh_hant": "金睛合一"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_uncommon"
       ]
     },
     "weapon_elite|gs_dual_berettas_golden_venice": {
@@ -8930,6 +9200,60 @@
       ],
       "loot_lists": [
         "crate_community_35_ancient"
+      ]
+    },
+    "weapon_famas|famas_corp_defense": {
+      "key": "weapon_famas|famas_corp_defense",
+      "token": "[famas_corp_defense]weapon_famas",
+      "weapon_schema": "weapon_famas",
+      "weapon_defidx": 10,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Famas",
+        "en": "FAMAS",
+        "zh_hans": "法玛斯",
+        "zh_hant": "FAMAS"
+      },
+      "paint_schema": "famas_corp_defense",
+      "paint_kit": 1477,
+      "paint_name": {
+        "token": "#PaintKit_famas_corp_defense_Tag",
+        "en": "Corp Defense",
+        "zh_hans": "精英护卫",
+        "zh_hant": "菁英防禦"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_uncommon"
+      ]
+    },
+    "weapon_famas|famas_snake_song": {
+      "key": "weapon_famas|famas_snake_song",
+      "token": "[famas_snake_song]weapon_famas",
+      "weapon_schema": "weapon_famas",
+      "weapon_defidx": 10,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Famas",
+        "en": "FAMAS",
+        "zh_hans": "法玛斯",
+        "zh_hant": "FAMAS"
+      },
+      "paint_schema": "famas_snake_song",
+      "paint_kit": 1461,
+      "paint_name": {
+        "token": "#PaintKit_famas_snake_song_Tag",
+        "en": "Snake Song",
+        "zh_hans": "蛇吟",
+        "zh_hant": "蛇韻"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_rare"
       ]
     },
     "weapon_famas|gs_famas_corp_meow": {
@@ -10145,6 +10469,33 @@
       ],
       "loot_lists": [
         "set_vertigo_2021_legendary"
+      ]
+    },
+    "weapon_fiveseven|fiveseven_desert_seal": {
+      "key": "weapon_fiveseven|fiveseven_desert_seal",
+      "token": "[fiveseven_desert_seal]weapon_fiveseven",
+      "weapon_schema": "weapon_fiveseven",
+      "weapon_defidx": 3,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_FiveSeven",
+        "en": "Five-SeveN",
+        "zh_hans": "FN57",
+        "zh_hant": "Five-SeveN"
+      },
+      "paint_schema": "fiveseven_desert_seal",
+      "paint_kit": 1457,
+      "paint_name": {
+        "token": "#PaintKit_fiveseven_desert_seal_Tag",
+        "en": "Desert Seal",
+        "zh_hans": "沙漠封印",
+        "zh_hant": "沙漠魔印"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_uncommon"
       ]
     },
     "weapon_fiveseven|fiveseven_hybrid": {
@@ -13603,6 +13954,60 @@
         "crate_community_34_ancient"
       ]
     },
+    "weapon_glock|glock_ghost_protocol_red": {
+      "key": "weapon_glock|glock_ghost_protocol_red",
+      "token": "[glock_ghost_protocol_red]weapon_glock",
+      "weapon_schema": "weapon_glock",
+      "weapon_defidx": 4,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Glock18",
+        "en": "Glock-18",
+        "zh_hans": "格洛克18型",
+        "zh_hant": "Glock-18"
+      },
+      "paint_schema": "glock_ghost_protocol_red",
+      "paint_kit": 1450,
+      "paint_name": {
+        "token": "#PaintKit_glock_ghost_protocol_red_Tag",
+        "en": "Ghost Protocol",
+        "zh_hans": "幽灵协议",
+        "zh_hant": "幽靈協議"
+      },
+      "rarity": "legendary",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_ancient"
+      ]
+    },
+    "weapon_glock|glock_ifrit_lattice": {
+      "key": "weapon_glock|glock_ifrit_lattice",
+      "token": "[glock_ifrit_lattice]weapon_glock",
+      "weapon_schema": "weapon_glock",
+      "weapon_defidx": 4,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Glock18",
+        "en": "Glock-18",
+        "zh_hans": "格洛克18型",
+        "zh_hant": "Glock-18"
+      },
+      "paint_schema": "glock_ifrit_lattice",
+      "paint_kit": 1460,
+      "paint_name": {
+        "token": "#PaintKit_glock_ifrit_lattice_Tag",
+        "en": "Ifrit Lattice",
+        "zh_hans": "火灵纹阵",
+        "zh_hant": "妖靈格柵"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_mythical"
+      ]
+    },
     "weapon_glock|glock_jdpeek": {
       "key": "weapon_glock|glock_jdpeek",
       "token": "[glock_jdpeek]weapon_glock",
@@ -16951,6 +17356,33 @@
         "set_timed_drops_exuberant_legendary"
       ]
     },
+    "weapon_m4a1_silencer|hye_spyglitch_green_m4a1s": {
+      "key": "weapon_m4a1_silencer|hye_spyglitch_green_m4a1s",
+      "token": "[hye_spyglitch_green_m4a1s]weapon_m4a1_silencer",
+      "weapon_schema": "weapon_m4a1_silencer",
+      "weapon_defidx": 60,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_M4_SILENCER",
+        "en": "M4A1-S",
+        "zh_hans": "M4A1消音版",
+        "zh_hant": "M4A1-S"
+      },
+      "paint_schema": "hye_spyglitch_green_m4a1s",
+      "paint_kit": 1476,
+      "paint_name": {
+        "token": "#PaintKit_hye_spyglitch_Tag",
+        "en": "Fatal Glitch",
+        "zh_hans": "致命故障",
+        "zh_hant": "致命故障"
+      },
+      "rarity": "mythical",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_legendary"
+      ]
+    },
     "weapon_m4a1_silencer|m4a1s_black_lotus": {
       "key": "weapon_m4a1_silencer|m4a1s_black_lotus",
       "token": "[m4a1s_black_lotus]weapon_m4a1_silencer",
@@ -18161,6 +18593,60 @@
       ],
       "loot_lists": [
         "set_timed_drops_cool_uncommon"
+      ]
+    },
+    "weapon_m4a1|m4a4_black_side_matte": {
+      "key": "weapon_m4a1|m4a4_black_side_matte",
+      "token": "[m4a4_black_side_matte]weapon_m4a1",
+      "weapon_schema": "weapon_m4a1",
+      "weapon_defidx": 16,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_M4A1",
+        "en": "M4A4",
+        "zh_hans": "M4A4",
+        "zh_hant": "M4A4"
+      },
+      "paint_schema": "m4a4_black_side_matte",
+      "paint_kit": 1446,
+      "paint_name": {
+        "token": "#PaintKit_m4a4_black_side_matte_Tag",
+        "en": "Dark Operative",
+        "zh_hans": "暗影特工",
+        "zh_hant": "暗黑特工"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_rare"
+      ]
+    },
+    "weapon_m4a1|m4a4_falak": {
+      "key": "weapon_m4a1|m4a4_falak",
+      "token": "[m4a4_falak]weapon_m4a1",
+      "weapon_schema": "weapon_m4a1",
+      "weapon_defidx": 16,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_M4A1",
+        "en": "M4A4",
+        "zh_hans": "M4A4",
+        "zh_hant": "M4A4"
+      },
+      "paint_schema": "m4a4_falak",
+      "paint_kit": 1463,
+      "paint_name": {
+        "token": "#PaintKit_m4a4_falak_Tag",
+        "en": "Falak",
+        "zh_hans": "吞天巨蛇",
+        "zh_hant": "巨蛇法拉克"
+      },
+      "rarity": "mythical",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_legendary"
       ]
     },
     "weapon_m4a1|m4a4_fusion": {
@@ -19618,6 +20104,33 @@
         "set_timed_drops_neutral_rare"
       ]
     },
+    "weapon_mac10|mac10_arabesque_gold": {
+      "key": "weapon_mac10|mac10_arabesque_gold",
+      "token": "[mac10_arabesque_gold]weapon_mac10",
+      "weapon_schema": "weapon_mac10",
+      "weapon_defidx": 17,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_MAC10",
+        "en": "MAC-10",
+        "zh_hans": "MAC-10",
+        "zh_hant": "MAC-10"
+      },
+      "paint_schema": "mac10_arabesque_gold",
+      "paint_kit": 1454,
+      "paint_name": {
+        "token": "#PaintKit_mac10_arabesque_gold_Tag",
+        "en": "Arabesque Mosaic",
+        "zh_hans": "阿拉伯式马赛克",
+        "zh_hant": "阿拉伯式馬賽克"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_rare"
+      ]
+    },
     "weapon_mac10|mac10_illusion": {
       "key": "weapon_mac10|mac10_illusion",
       "token": "[mac10_illusion]weapon_mac10",
@@ -19724,6 +20237,33 @@
       ],
       "loot_lists": [
         "set_train_2025_mythical"
+      ]
+    },
+    "weapon_mac10|mac10_video_cam": {
+      "key": "weapon_mac10|mac10_video_cam",
+      "token": "[mac10_video_cam]weapon_mac10",
+      "weapon_schema": "weapon_mac10",
+      "weapon_defidx": 17,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_MAC10",
+        "en": "MAC-10",
+        "zh_hans": "MAC-10",
+        "zh_hant": "MAC-10"
+      },
+      "paint_schema": "mac10_video_cam",
+      "paint_kit": 1448,
+      "paint_name": {
+        "token": "#PaintKit_mac10_video_cam_Tag",
+        "en": "Video Cam",
+        "zh_hans": "射向头",
+        "zh_hant": "錄影機"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_uncommon"
       ]
     },
     "weapon_mac10|so_bronze_powder": {
@@ -22315,6 +22855,33 @@
         "set_community_37_mythical"
       ]
     },
+    "weapon_mp7|mp7_binary_green": {
+      "key": "weapon_mp7|mp7_binary_green",
+      "token": "[mp7_binary_green]weapon_mp7",
+      "weapon_schema": "weapon_mp7",
+      "weapon_defidx": 33,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_MP7",
+        "en": "MP7",
+        "zh_hans": "MP7",
+        "zh_hant": "MP7"
+      },
+      "paint_schema": "mp7_binary_green",
+      "paint_kit": 1468,
+      "paint_name": {
+        "token": "#PaintKit_mp7_binary_green_Tag",
+        "en": "Base-2",
+        "zh_hans": "二进制",
+        "zh_hant": "二進制"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_uncommon"
+      ]
+    },
     "weapon_mp7|mp7_just_smile": {
       "key": "weapon_mp7|mp7_just_smile",
       "token": "[mp7_just_smile]weapon_mp7",
@@ -23557,6 +24124,33 @@
         "set_timed_drops_warm_rare"
       ]
     },
+    "weapon_mp9|mp9_dune_asp": {
+      "key": "weapon_mp9|mp9_dune_asp",
+      "token": "[mp9_dune_asp]weapon_mp9",
+      "weapon_schema": "weapon_mp9",
+      "weapon_defidx": 34,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_MP9",
+        "en": "MP9",
+        "zh_hans": "MP9",
+        "zh_hant": "MP9"
+      },
+      "paint_schema": "mp9_dune_asp",
+      "paint_kit": 1473,
+      "paint_name": {
+        "token": "#PaintKit_mp9_dune_asp_Tag",
+        "en": "Dune Asp",
+        "zh_hans": "沙蝰",
+        "zh_hant": "沙蝰"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_uncommon"
+      ]
+    },
     "weapon_mp9|mp9_nexus": {
       "key": "weapon_mp9|mp9_nexus",
       "token": "[mp9_nexus]weapon_mp9",
@@ -23582,6 +24176,33 @@
       ],
       "loot_lists": [
         "crate_community_35_rare"
+      ]
+    },
+    "weapon_mp9|mp9_prototype_extended": {
+      "key": "weapon_mp9|mp9_prototype_extended",
+      "token": "[mp9_prototype_extended]weapon_mp9",
+      "weapon_schema": "weapon_mp9",
+      "weapon_defidx": 34,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_MP9",
+        "en": "MP9",
+        "zh_hans": "MP9",
+        "zh_hant": "MP9"
+      },
+      "paint_schema": "mp9_prototype_extended",
+      "paint_kit": 1469,
+      "paint_name": {
+        "token": "#PaintKit_mp9_prototype_extended_Tag",
+        "en": "Spy Prototype",
+        "zh_hans": "特工原型",
+        "zh_hant": "間諜原型"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_rare"
       ]
     },
     "weapon_mp9|mp9_urban_sovereign": {
@@ -25420,6 +26041,33 @@
         "crate_community_33_rare"
       ]
     },
+    "weapon_nova|nova_morning_sun": {
+      "key": "weapon_nova|nova_morning_sun",
+      "token": "[nova_morning_sun]weapon_nova",
+      "weapon_schema": "weapon_nova",
+      "weapon_defidx": 35,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Nova",
+        "en": "Nova",
+        "zh_hans": "新星",
+        "zh_hant": "Nova"
+      },
+      "paint_schema": "nova_morning_sun",
+      "paint_kit": 1474,
+      "paint_name": {
+        "token": "#PaintKit_nova_morning_sun_Tag",
+        "en": "Morning Sun",
+        "zh_hans": "晨谕",
+        "zh_hant": "晨曦"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_uncommon"
+      ]
+    },
     "weapon_nova|nova_ocular": {
       "key": "weapon_nova|nova_ocular",
       "token": "[nova_ocular]weapon_nova",
@@ -25472,6 +26120,33 @@
       ],
       "loot_lists": [
         "crate_community_35_mythical"
+      ]
+    },
+    "weapon_nova|nova_smart": {
+      "key": "weapon_nova|nova_smart",
+      "token": "[nova_smart]weapon_nova",
+      "weapon_schema": "weapon_nova",
+      "weapon_defidx": 35,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Nova",
+        "en": "Nova",
+        "zh_hans": "新星",
+        "zh_hant": "Nova"
+      },
+      "paint_schema": "nova_smart",
+      "paint_kit": 1442,
+      "paint_name": {
+        "token": "#PaintKit_nova_smart_Tag",
+        "en": "Smart Gun",
+        "zh_hans": "枪工智能",
+        "zh_hant": "智能槍"
+      },
+      "rarity": "mythical",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_mythical"
       ]
     },
     "weapon_nova|so_green": {
@@ -27008,6 +27683,33 @@
       ],
       "loot_lists": [
         "set_community_37_legendary"
+      ]
+    },
+    "weapon_p250|p250_lotus_imprint_glitter_purple": {
+      "key": "weapon_p250|p250_lotus_imprint_glitter_purple",
+      "token": "[p250_lotus_imprint_glitter_purple]weapon_p250",
+      "weapon_schema": "weapon_p250",
+      "weapon_defidx": 36,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_P250",
+        "en": "P250",
+        "zh_hans": "P250",
+        "zh_hant": "P250"
+      },
+      "paint_schema": "p250_lotus_imprint_glitter_purple",
+      "paint_kit": 1455,
+      "paint_name": {
+        "token": "#PaintKit_p250_lotus_imprint_glitter_purple_Tag",
+        "en": "Lotus Imprint",
+        "zh_hans": "莲花印",
+        "zh_hant": "蓮花印"
+      },
+      "rarity": "mythical",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_mythical"
       ]
     },
     "weapon_p250|so_greyblue_p250": {
@@ -29194,6 +29896,33 @@
         "crate_community_10_rare"
       ]
     },
+    "weapon_revolver|r8_monarch_extended": {
+      "key": "weapon_revolver|r8_monarch_extended",
+      "token": "[r8_monarch_extended]weapon_revolver",
+      "weapon_schema": "weapon_revolver",
+      "weapon_defidx": 64,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_REVOLVER",
+        "en": "R8 Revolver",
+        "zh_hans": "R8左轮手枪",
+        "zh_hant": "R8 Revolver"
+      },
+      "paint_schema": "r8_monarch_extended",
+      "paint_kit": 1445,
+      "paint_name": {
+        "token": "#PaintKit_r8_monarch_Tag",
+        "en": "Monarch",
+        "zh_hans": "帝王蝶",
+        "zh_hant": "帝王蝶"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_rare"
+      ]
+    },
     "weapon_revolver|r8_roses_and_guns": {
       "key": "weapon_revolver|r8_roses_and_guns",
       "token": "[r8_roses_and_guns]weapon_revolver",
@@ -30247,6 +30976,33 @@
         "crate_community_33_mythical"
       ]
     },
+    "weapon_sawedoff|sawedoff_lunar_wyrm": {
+      "key": "weapon_sawedoff|sawedoff_lunar_wyrm",
+      "token": "[sawedoff_lunar_wyrm]weapon_sawedoff",
+      "weapon_schema": "weapon_sawedoff",
+      "weapon_defidx": 29,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Sawedoff",
+        "en": "Sawed-Off",
+        "zh_hans": "截短霰弹枪",
+        "zh_hant": "Sawed-Off"
+      },
+      "paint_schema": "sawedoff_lunar_wyrm",
+      "paint_kit": 1475,
+      "paint_name": {
+        "token": "#PaintKit_sawedoff_lunar_wyrm_Tag",
+        "en": "Lunar Wyrm",
+        "zh_hans": "月虬",
+        "zh_hant": "月蟒"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_rare"
+      ]
+    },
     "weapon_sawedoff|sp_nukestripe_brown": {
       "key": "weapon_sawedoff|sp_nukestripe_brown",
       "token": "[sp_nukestripe_brown]weapon_sawedoff",
@@ -30976,6 +31732,33 @@
         "crate_community_34_rare"
       ]
     },
+    "weapon_scar20|scar_arctic_camo_panels": {
+      "key": "weapon_scar20|scar_arctic_camo_panels",
+      "token": "[scar_arctic_camo_panels]weapon_scar20",
+      "weapon_schema": "weapon_scar20",
+      "weapon_defidx": 38,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_SCAR20",
+        "en": "SCAR-20",
+        "zh_hans": "SCAR-20",
+        "zh_hant": "SCAR-20"
+      },
+      "paint_schema": "scar_arctic_camo_panels",
+      "paint_kit": 1470,
+      "paint_name": {
+        "token": "#PaintKit_scar_arctic_camo_panels_Tag",
+        "en": "Arctic Camo Panels",
+        "zh_hans": "冰原迷彩",
+        "zh_hant": "極地迷彩板"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_uncommon"
+      ]
+    },
     "weapon_scar20|scar_refraction_v4": {
       "key": "weapon_scar20|scar_refraction_v4",
       "token": "[scar_refraction_v4]weapon_scar20",
@@ -31001,6 +31784,33 @@
       ],
       "loot_lists": [
         "set_community_36_rare"
+      ]
+    },
+    "weapon_scar20|scar_sirocco": {
+      "key": "weapon_scar20|scar_sirocco",
+      "token": "[scar_sirocco]weapon_scar20",
+      "weapon_schema": "weapon_scar20",
+      "weapon_defidx": 38,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_SCAR20",
+        "en": "SCAR-20",
+        "zh_hans": "SCAR-20",
+        "zh_hant": "SCAR-20"
+      },
+      "paint_schema": "scar_sirocco",
+      "paint_kit": 1453,
+      "paint_name": {
+        "token": "#PaintKit_scar_sirocco_Tag",
+        "en": "Sirocco Script",
+        "zh_hans": "风蚀铭沙",
+        "zh_hant": "熱風沙畫"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_uncommon"
       ]
     },
     "weapon_scar20|so_mustard_scar20": {
@@ -34810,6 +35620,60 @@
         "crate_community_33_rare"
       ]
     },
+    "weapon_tec9|tec9_perimeter_urban": {
+      "key": "weapon_tec9|tec9_perimeter_urban",
+      "token": "[tec9_perimeter_urban]weapon_tec9",
+      "weapon_schema": "weapon_tec9",
+      "weapon_defidx": 30,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Tec9",
+        "en": "Tec-9",
+        "zh_hans": "Tec-9",
+        "zh_hant": "Tec-9"
+      },
+      "paint_schema": "tec9_perimeter_urban",
+      "paint_kit": 1447,
+      "paint_name": {
+        "token": "#PaintKit_tec9_perimeter_urban_Tag",
+        "en": "Perimeter",
+        "zh_hans": "边界",
+        "zh_hant": "邊界"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_uncommon"
+      ]
+    },
+    "weapon_tec9|tec9_sultan": {
+      "key": "weapon_tec9|tec9_sultan",
+      "token": "[tec9_sultan]weapon_tec9",
+      "weapon_schema": "weapon_tec9",
+      "weapon_defidx": 30,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_Tec9",
+        "en": "Tec-9",
+        "zh_hans": "Tec-9",
+        "zh_hant": "Tec-9"
+      },
+      "paint_schema": "tec9_sultan",
+      "paint_kit": 1462,
+      "paint_name": {
+        "token": "#PaintKit_tec9_sultan_Tag",
+        "en": "Sultan",
+        "zh_hans": "苏丹",
+        "zh_hant": "蘇丹"
+      },
+      "rarity": "rare",
+      "collections": [
+        "set_arabesque"
+      ],
+      "loot_lists": [
+        "set_arabesque_rare"
+      ]
+    },
     "weapon_ump45|aa_engine_performance": {
       "key": "weapon_ump45|aa_engine_performance",
       "token": "[aa_engine_performance]weapon_ump45",
@@ -37210,6 +38074,33 @@
         "set_community_37_rare"
       ]
     },
+    "weapon_usp_silencer|usps_spiral_glitch_iridescent": {
+      "key": "weapon_usp_silencer|usps_spiral_glitch_iridescent",
+      "token": "[usps_spiral_glitch_iridescent]weapon_usp_silencer",
+      "weapon_schema": "weapon_usp_silencer",
+      "weapon_defidx": 61,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_USP_SILENCER",
+        "en": "USP-S",
+        "zh_hans": "USP消音版",
+        "zh_hant": "USP-S"
+      },
+      "paint_schema": "usps_spiral_glitch_iridescent",
+      "paint_kit": 1451,
+      "paint_name": {
+        "token": "#PaintKit_usps_spiral_glitch_iridescent_Tag",
+        "en": "Spiral Glitch",
+        "zh_hans": "眩流",
+        "zh_hant": "旋轉錯覺"
+      },
+      "rarity": "mythical",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_legendary"
+      ]
+    },
     "weapon_xm1014|am_ancient_warm": {
       "key": "weapon_xm1014|am_ancient_warm",
       "token": "[am_ancient_warm]weapon_xm1014",
@@ -38315,6 +39206,33 @@
       ],
       "loot_lists": [
         "set_vertigo_2021_common"
+      ]
+    },
+    "weapon_xm1014|xm1014_black_site": {
+      "key": "weapon_xm1014|xm1014_black_site",
+      "token": "[xm1014_black_site]weapon_xm1014",
+      "weapon_schema": "weapon_xm1014",
+      "weapon_defidx": 25,
+      "weapon_name": {
+        "token": "#SFUI_WPNHUD_xm1014",
+        "en": "XM1014",
+        "zh_hans": "XM1014",
+        "zh_hant": "XM1014"
+      },
+      "paint_schema": "xm1014_black_site",
+      "paint_kit": 1471,
+      "paint_name": {
+        "token": "#PaintKit_xm1014_black_site_Tag",
+        "en": "Black Site",
+        "zh_hans": "暗域",
+        "zh_hant": "黑域"
+      },
+      "rarity": "uncommon",
+      "collections": [
+        "set_spy_tech"
+      ],
+      "loot_lists": [
+        "set_spy_tech_uncommon"
       ]
     },
     "weapon_xm1014|xm1014_freight": {

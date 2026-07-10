@@ -1,11 +1,11 @@
 {
   "name": "cs2-econ-id-index/music-definitions",
   "description": "CS2 music kit IDs.",
-  "snapshot_date": "2026-07-04",
+  "snapshot_date": "2026-07-11",
   "id_space": "music_kit_id",
   "source": {
     "game": "Counter-Strike 2",
-    "snapshot_date": "2026-07-04",
+    "snapshot_date": "2026-07-11",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -14,15 +14,15 @@
       "resource/csgo_tchinese.txt"
     ],
     "steam_inf": {
-      "ClientVersion": "2000860",
-      "ServerVersion": "2000860",
-      "PatchVersion": "1.41.6.7",
+      "ClientVersion": "2000873",
+      "ServerVersion": "2000873",
+      "PatchVersion": "1.41.6.9",
       "ProductName": "cs2",
       "appID": "730",
       "ServerAppID": "2347773",
-      "SourceRevision": "10797849",
-      "VersionDate": "Jul 03 2026",
-      "VersionTime": "11:45:52"
+      "SourceRevision": "10812696",
+      "VersionDate": "Jul 09 2026",
+      "VersionTime": "13:32:20"
     },
     "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
   },

@@ -1,8 +1,8 @@
 {
   "name": "cs2-scoreboard-flair-defidx-compact",
   "description": "Compact Counter-Strike 2 scoreboard flair defidx name map.",
-  "snapshot_date": "2026-07-04",
-  "count": 621,
+  "snapshot_date": "2026-07-11",
+  "count": 662,
   "note": "Keys are item definition indices. Value 0 is reserved as a clear/no-flair sentinel and is not included.",
   "items": {
     "874": {
@@ -3017,6 +3017,36 @@
       "zh_hans": "圣堂地图币",
       "zh_hant": "Sanctum 地圖硬幣"
     },
+    "5281": {
+      "name": "Boulder Map Coin",
+      "en": "Boulder Map Coin",
+      "zh_hans": "岩岛修道院地图硬币",
+      "zh_hant": "Boulder 地圖硬幣"
+    },
+    "5282": {
+      "name": "Fachwerk Map Coin",
+      "en": "Fachwerk Map Coin",
+      "zh_hans": "木筋屋小镇地图硬币",
+      "zh_hant": "Fachwerk 地圖硬幣"
+    },
+    "5283": {
+      "name": "Shelter Map Coin",
+      "en": "Shelter Map Coin",
+      "zh_hans": "动物收容所地图硬币",
+      "zh_hant": "Shelter 地圖硬幣"
+    },
+    "5284": {
+      "name": "Debris Map Coin",
+      "en": "Debris Map Coin",
+      "zh_hans": "残翼小镇地图硬币",
+      "zh_hant": "Debris 地圖硬幣"
+    },
+    "5285": {
+      "name": "El Dorado Map Coin",
+      "en": "El Dorado Map Coin",
+      "zh_hans": "黄金之城地图硬币",
+      "zh_hant": "El Dorado 地圖硬幣"
+    },
     "5312": {
       "name": "Cologne 2026 Coin",
       "en": "Cologne 2026 Coin",
@@ -3064,6 +3094,222 @@
       "en": "Quarterfinalist at IEM Cologne 2026",
       "zh_hans": "2026年IEM科隆四分之一决赛选手",
       "zh_hant": "IEM Cologne 2026 八強選手"
+    },
+    "5330": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5331": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5332": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5333": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5334": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5335": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5336": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5337": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5338": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5339": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5340": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5341": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5342": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5343": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5344": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5345": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5346": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5347": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5348": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5349": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5350": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5351": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5352": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5353": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5354": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5355": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5356": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5357": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5358": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5359": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5360": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5361": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5362": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5363": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5364": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
+    },
+    "5365": {
+      "name": "Premier Season Five Medal",
+      "en": "Premier Season Five Medal",
+      "zh_hans": "优先模式第五赛季奖牌",
+      "zh_hant": "優先權第 5 賽季勳章"
     },
     "6001": {
       "name": "Dust II Pin",

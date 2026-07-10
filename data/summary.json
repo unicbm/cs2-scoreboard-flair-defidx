@@ -1,10 +1,10 @@
 {
   "name": "cs2-econ-id-index",
   "description": "Unofficial split index of CS2 econ-related IDs. ID spaces are intentionally separate.",
-  "snapshot_date": "2026-07-04",
+  "snapshot_date": "2026-07-11",
   "source": {
     "game": "Counter-Strike 2",
-    "snapshot_date": "2026-07-04",
+    "snapshot_date": "2026-07-11",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -13,60 +13,60 @@
       "resource/csgo_tchinese.txt"
     ],
     "steam_inf": {
-      "ClientVersion": "2000860",
-      "ServerVersion": "2000860",
-      "PatchVersion": "1.41.6.7",
+      "ClientVersion": "2000873",
+      "ServerVersion": "2000873",
+      "PatchVersion": "1.41.6.9",
       "ProductName": "cs2",
       "appID": "730",
       "ServerAppID": "2347773",
-      "SourceRevision": "10797849",
-      "VersionDate": "Jul 03 2026",
-      "VersionTime": "11:45:52"
+      "SourceRevision": "10812696",
+      "VersionDate": "Jul 09 2026",
+      "VersionTime": "13:32:20"
     },
     "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted.",
     "entries": {
       "scripts/items/items_game.txt": {
-        "archive": 258,
-        "offset": 68307360,
-        "length": 8015011,
+        "archive": 475,
+        "offset": 57143728,
+        "length": 8074110,
         "preload_length": 0,
-        "crc32": 883215614
+        "crc32": 1431000341
       },
       "resource/csgo_english.txt": {
-        "archive": 258,
-        "offset": 82482864,
-        "length": 4763528,
+        "archive": 477,
+        "offset": 14849760,
+        "length": 4785583,
         "preload_length": 0,
-        "crc32": 2820405481
+        "crc32": 4199658949
       },
       "resource/csgo_schinese.txt": {
-        "archive": 448,
-        "offset": 66414160,
-        "length": 4781942,
+        "archive": 478,
+        "offset": 35298896,
+        "length": 4829800,
         "preload_length": 0,
-        "crc32": 3920561458
+        "crc32": 2695028433
       },
       "resource/csgo_tchinese.txt": {
-        "archive": 449,
-        "offset": 58195248,
-        "length": 4490664,
+        "archive": 475,
+        "offset": 9976928,
+        "length": 4530497,
         "preload_length": 0,
-        "crc32": 3873298885
+        "crc32": 538236347
       }
     }
   },
   "counts": {
-    "item_definitions": 2011,
-    "weapon_skins": 1422,
-    "paint_kits": 1447,
-    "sticker_kits": 11155,
+    "item_definitions": 2052,
+    "weapon_skins": 1456,
+    "paint_kits": 1481,
+    "sticker_kits": 11210,
     "music_definitions": 101,
     "keychains": 143,
     "graffiti_tints": 19,
     "pro_players": 646,
     "pro_teams": 144,
-    "item_sets": 95,
-    "loot_lists": 2477,
+    "item_sets": 97,
+    "loot_lists": 2499,
     "revolving_loot_lists": 470,
     "econ_attributes": 279
   },
@@ -75,16 +75,16 @@
     "container": 1092,
     "equipment": 6,
     "gloves": 10,
-    "map_token": 96,
+    "map_token": 101,
     "other": 6,
-    "scoreboard_flair": 525,
+    "scoreboard_flair": 561,
     "tool": 69,
     "weapon_or_knife": 66
   },
   "sticker_kit_categories": {
     "graffiti_spray": 147,
     "patch": 62,
-    "sticker_other": 911,
+    "sticker_other": 966,
     "tournament_other": 30,
     "tournament_player_signature": 7495,
     "tournament_team": 2510

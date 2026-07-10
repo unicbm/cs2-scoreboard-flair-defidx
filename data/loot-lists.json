@@ -1,11 +1,11 @@
 {
   "name": "cs2-econ-id-index/loot-lists",
   "description": "CS2 client loot lists with parsed references where IDs can be resolved.",
-  "snapshot_date": "2026-07-04",
+  "snapshot_date": "2026-07-11",
   "id_space": "client_loot_list",
   "source": {
     "game": "Counter-Strike 2",
-    "snapshot_date": "2026-07-04",
+    "snapshot_date": "2026-07-11",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -14,19 +14,19 @@
       "resource/csgo_tchinese.txt"
     ],
     "steam_inf": {
-      "ClientVersion": "2000860",
-      "ServerVersion": "2000860",
-      "PatchVersion": "1.41.6.7",
+      "ClientVersion": "2000873",
+      "ServerVersion": "2000873",
+      "PatchVersion": "1.41.6.9",
       "ProductName": "cs2",
       "appID": "730",
       "ServerAppID": "2347773",
-      "SourceRevision": "10797849",
-      "VersionDate": "Jul 03 2026",
-      "VersionTime": "11:45:52"
+      "SourceRevision": "10812696",
+      "VersionDate": "Jul 09 2026",
+      "VersionTime": "13:32:20"
     },
     "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
   },
-  "count": 2477,
+  "count": 2499,
   "items": {
     "atlanta2017_graffiti_astr": {
       "name": "atlanta2017_graffiti_astr",
@@ -14418,8 +14418,8 @@
           "name": {
             "token": "#coupon_jackass_sticker_capsule",
             "en": "Jackass Sticker Capsule",
-            "zh_hans": null,
-            "zh_hant": null
+            "zh_hans": "蠢蛋搞怪秀印花胶囊",
+            "zh_hant": "蠢蛋貼紙轉蛋"
           }
         }
       ]
@@ -151272,6 +151272,260 @@
         }
       ]
     },
+    "set_arabesque": {
+      "name": "set_arabesque",
+      "entry_count": 5,
+      "entry_type_counts": {
+        "loot_list": 5
+      },
+      "entries": [
+        {
+          "token": "set_arabesque_uncommon",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_arabesque_uncommon"
+        },
+        {
+          "token": "set_arabesque_rare",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_arabesque_rare"
+        },
+        {
+          "token": "set_arabesque_mythical",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_arabesque_mythical"
+        },
+        {
+          "token": "set_arabesque_legendary",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_arabesque_legendary"
+        },
+        {
+          "token": "set_arabesque_ancient",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_arabesque_ancient"
+        }
+      ]
+    },
+    "set_arabesque_ancient": {
+      "name": "set_arabesque_ancient",
+      "entry_count": 2,
+      "entry_type_counts": {
+        "weapon_skin": 2
+      },
+      "entries": [
+        {
+          "token": "[awp_sovereign_flame]weapon_awp",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_awp",
+          "weapon_defidx": 9,
+          "paint_schema": "awp_sovereign_flame",
+          "paint_kit": 1465,
+          "combo_key": "weapon_awp|awp_sovereign_flame"
+        },
+        {
+          "token": "[ak47_jinn_consequence]weapon_ak47",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_ak47",
+          "weapon_defidx": 7,
+          "paint_schema": "ak47_jinn_consequence",
+          "paint_kit": 1466,
+          "combo_key": "weapon_ak47|ak47_jinn_consequence"
+        }
+      ]
+    },
+    "set_arabesque_legendary": {
+      "name": "set_arabesque_legendary",
+      "entry_count": 2,
+      "entry_type_counts": {
+        "weapon_skin": 2
+      },
+      "entries": [
+        {
+          "token": "[deagle_eastern_enigma_blue]weapon_deagle",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_deagle",
+          "weapon_defidx": 1,
+          "paint_schema": "deagle_eastern_enigma_blue",
+          "paint_kit": 1458,
+          "combo_key": "weapon_deagle|deagle_eastern_enigma_blue"
+        },
+        {
+          "token": "[m4a4_falak]weapon_m4a1",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_m4a1",
+          "weapon_defidx": 16,
+          "paint_schema": "m4a4_falak",
+          "paint_kit": 1463,
+          "combo_key": "weapon_m4a1|m4a4_falak"
+        }
+      ]
+    },
+    "set_arabesque_mythical": {
+      "name": "set_arabesque_mythical",
+      "entry_count": 3,
+      "entry_type_counts": {
+        "weapon_skin": 3
+      },
+      "entries": [
+        {
+          "token": "[aug_lapis_lazuli]weapon_aug",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_aug",
+          "weapon_defidx": 8,
+          "paint_schema": "aug_lapis_lazuli",
+          "paint_kit": 1464,
+          "combo_key": "weapon_aug|aug_lapis_lazuli"
+        },
+        {
+          "token": "[glock_ifrit_lattice]weapon_glock",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_glock",
+          "weapon_defidx": 4,
+          "paint_schema": "glock_ifrit_lattice",
+          "paint_kit": 1460,
+          "combo_key": "weapon_glock|glock_ifrit_lattice"
+        },
+        {
+          "token": "[p250_lotus_imprint_glitter_purple]weapon_p250",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_p250",
+          "weapon_defidx": 36,
+          "paint_schema": "p250_lotus_imprint_glitter_purple",
+          "paint_kit": 1455,
+          "combo_key": "weapon_p250|p250_lotus_imprint_glitter_purple"
+        }
+      ]
+    },
+    "set_arabesque_rare": {
+      "name": "set_arabesque_rare",
+      "entry_count": 4,
+      "entry_type_counts": {
+        "weapon_skin": 4
+      },
+      "entries": [
+        {
+          "token": "[sawedoff_lunar_wyrm]weapon_sawedoff",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_sawedoff",
+          "weapon_defidx": 29,
+          "paint_schema": "sawedoff_lunar_wyrm",
+          "paint_kit": 1475,
+          "combo_key": "weapon_sawedoff|sawedoff_lunar_wyrm"
+        },
+        {
+          "token": "[famas_snake_song]weapon_famas",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_famas",
+          "weapon_defidx": 10,
+          "paint_schema": "famas_snake_song",
+          "paint_kit": 1461,
+          "combo_key": "weapon_famas|famas_snake_song"
+        },
+        {
+          "token": "[tec9_sultan]weapon_tec9",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_tec9",
+          "weapon_defidx": 30,
+          "paint_schema": "tec9_sultan",
+          "paint_kit": 1462,
+          "combo_key": "weapon_tec9|tec9_sultan"
+        },
+        {
+          "token": "[mac10_arabesque_gold]weapon_mac10",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_mac10",
+          "weapon_defidx": 17,
+          "paint_schema": "mac10_arabesque_gold",
+          "paint_kit": 1454,
+          "combo_key": "weapon_mac10|mac10_arabesque_gold"
+        }
+      ]
+    },
+    "set_arabesque_uncommon": {
+      "name": "set_arabesque_uncommon",
+      "entry_count": 6,
+      "entry_type_counts": {
+        "weapon_skin": 6
+      },
+      "entries": [
+        {
+          "token": "[bizon_traitor]weapon_bizon",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_bizon",
+          "weapon_defidx": 26,
+          "paint_schema": "bizon_traitor",
+          "paint_kit": 1472,
+          "combo_key": "weapon_bizon|bizon_traitor"
+        },
+        {
+          "token": "[mp9_dune_asp]weapon_mp9",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_mp9",
+          "weapon_defidx": 34,
+          "paint_schema": "mp9_dune_asp",
+          "paint_kit": 1473,
+          "combo_key": "weapon_mp9|mp9_dune_asp"
+        },
+        {
+          "token": "[nova_morning_sun]weapon_nova",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_nova",
+          "weapon_defidx": 35,
+          "paint_schema": "nova_morning_sun",
+          "paint_kit": 1474,
+          "combo_key": "weapon_nova|nova_morning_sun"
+        },
+        {
+          "token": "[scar_sirocco]weapon_scar20",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_scar20",
+          "weapon_defidx": 38,
+          "paint_schema": "scar_sirocco",
+          "paint_kit": 1453,
+          "combo_key": "weapon_scar20|scar_sirocco"
+        },
+        {
+          "token": "[fiveseven_desert_seal]weapon_fiveseven",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_fiveseven",
+          "weapon_defidx": 3,
+          "paint_schema": "fiveseven_desert_seal",
+          "paint_kit": 1457,
+          "combo_key": "weapon_fiveseven|fiveseven_desert_seal"
+        },
+        {
+          "token": "[dualies_mystic_conjunction_v3]weapon_elite",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_elite",
+          "weapon_defidx": 2,
+          "paint_schema": "dualies_mystic_conjunction_v3",
+          "paint_kit": 1459,
+          "combo_key": "weapon_elite|dualies_mystic_conjunction_v3"
+        }
+      ]
+    },
     "set_assault": {
       "name": "set_assault",
       "entry_count": 4,
@@ -159402,6 +159656,260 @@
         }
       ]
     },
+    "set_spy_tech": {
+      "name": "set_spy_tech",
+      "entry_count": 5,
+      "entry_type_counts": {
+        "loot_list": 5
+      },
+      "entries": [
+        {
+          "token": "set_spy_tech_uncommon",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_spy_tech_uncommon"
+        },
+        {
+          "token": "set_spy_tech_rare",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_spy_tech_rare"
+        },
+        {
+          "token": "set_spy_tech_mythical",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_spy_tech_mythical"
+        },
+        {
+          "token": "set_spy_tech_legendary",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_spy_tech_legendary"
+        },
+        {
+          "token": "set_spy_tech_ancient",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "set_spy_tech_ancient"
+        }
+      ]
+    },
+    "set_spy_tech_ancient": {
+      "name": "set_spy_tech_ancient",
+      "entry_count": 2,
+      "entry_type_counts": {
+        "weapon_skin": 2
+      },
+      "entries": [
+        {
+          "token": "[ak47_autoexec_camo]weapon_ak47",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_ak47",
+          "weapon_defidx": 7,
+          "paint_schema": "ak47_autoexec_camo",
+          "paint_kit": 1449,
+          "combo_key": "weapon_ak47|ak47_autoexec_camo"
+        },
+        {
+          "token": "[glock_ghost_protocol_red]weapon_glock",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_glock",
+          "weapon_defidx": 4,
+          "paint_schema": "glock_ghost_protocol_red",
+          "paint_kit": 1450,
+          "combo_key": "weapon_glock|glock_ghost_protocol_red"
+        }
+      ]
+    },
+    "set_spy_tech_legendary": {
+      "name": "set_spy_tech_legendary",
+      "entry_count": 2,
+      "entry_type_counts": {
+        "weapon_skin": 2
+      },
+      "entries": [
+        {
+          "token": "[usps_spiral_glitch_iridescent]weapon_usp_silencer",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_usp_silencer",
+          "weapon_defidx": 61,
+          "paint_schema": "usps_spiral_glitch_iridescent",
+          "paint_kit": 1451,
+          "combo_key": "weapon_usp_silencer|usps_spiral_glitch_iridescent"
+        },
+        {
+          "token": "[hye_spyglitch_green_m4a1s]weapon_m4a1_silencer",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_m4a1_silencer",
+          "weapon_defidx": 60,
+          "paint_schema": "hye_spyglitch_green_m4a1s",
+          "paint_kit": 1476,
+          "combo_key": "weapon_m4a1_silencer|hye_spyglitch_green_m4a1s"
+        }
+      ]
+    },
+    "set_spy_tech_mythical": {
+      "name": "set_spy_tech_mythical",
+      "entry_count": 3,
+      "entry_type_counts": {
+        "weapon_skin": 3
+      },
+      "entries": [
+        {
+          "token": "[cz75_hydraulics]weapon_cz75a",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_cz75a",
+          "weapon_defidx": 63,
+          "paint_schema": "cz75_hydraulics",
+          "paint_kit": 1443,
+          "combo_key": "weapon_cz75a|cz75_hydraulics"
+        },
+        {
+          "token": "[nova_smart]weapon_nova",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_nova",
+          "weapon_defidx": 35,
+          "paint_schema": "nova_smart",
+          "paint_kit": 1442,
+          "combo_key": "weapon_nova|nova_smart"
+        },
+        {
+          "token": "[awp_black_box]weapon_awp",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_awp",
+          "weapon_defidx": 9,
+          "paint_schema": "awp_black_box",
+          "paint_kit": 1467,
+          "combo_key": "weapon_awp|awp_black_box"
+        }
+      ]
+    },
+    "set_spy_tech_rare": {
+      "name": "set_spy_tech_rare",
+      "entry_count": 4,
+      "entry_type_counts": {
+        "weapon_skin": 4
+      },
+      "entries": [
+        {
+          "token": "[r8_monarch_extended]weapon_revolver",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_revolver",
+          "weapon_defidx": 64,
+          "paint_schema": "r8_monarch_extended",
+          "paint_kit": 1445,
+          "combo_key": "weapon_revolver|r8_monarch_extended"
+        },
+        {
+          "token": "[aug_ghost_signal]weapon_aug",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_aug",
+          "weapon_defidx": 8,
+          "paint_schema": "aug_ghost_signal",
+          "paint_kit": 1452,
+          "combo_key": "weapon_aug|aug_ghost_signal"
+        },
+        {
+          "token": "[mp9_prototype_extended]weapon_mp9",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_mp9",
+          "weapon_defidx": 34,
+          "paint_schema": "mp9_prototype_extended",
+          "paint_kit": 1469,
+          "combo_key": "weapon_mp9|mp9_prototype_extended"
+        },
+        {
+          "token": "[m4a4_black_side_matte]weapon_m4a1",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_m4a1",
+          "weapon_defidx": 16,
+          "paint_schema": "m4a4_black_side_matte",
+          "paint_kit": 1446,
+          "combo_key": "weapon_m4a1|m4a4_black_side_matte"
+        }
+      ]
+    },
+    "set_spy_tech_uncommon": {
+      "name": "set_spy_tech_uncommon",
+      "entry_count": 6,
+      "entry_type_counts": {
+        "weapon_skin": 6
+      },
+      "entries": [
+        {
+          "token": "[mp7_binary_green]weapon_mp7",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_mp7",
+          "weapon_defidx": 33,
+          "paint_schema": "mp7_binary_green",
+          "paint_kit": 1468,
+          "combo_key": "weapon_mp7|mp7_binary_green"
+        },
+        {
+          "token": "[tec9_perimeter_urban]weapon_tec9",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_tec9",
+          "weapon_defidx": 30,
+          "paint_schema": "tec9_perimeter_urban",
+          "paint_kit": 1447,
+          "combo_key": "weapon_tec9|tec9_perimeter_urban"
+        },
+        {
+          "token": "[mac10_video_cam]weapon_mac10",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_mac10",
+          "weapon_defidx": 17,
+          "paint_schema": "mac10_video_cam",
+          "paint_kit": 1448,
+          "combo_key": "weapon_mac10|mac10_video_cam"
+        },
+        {
+          "token": "[scar_arctic_camo_panels]weapon_scar20",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_scar20",
+          "weapon_defidx": 38,
+          "paint_schema": "scar_arctic_camo_panels",
+          "paint_kit": 1470,
+          "combo_key": "weapon_scar20|scar_arctic_camo_panels"
+        },
+        {
+          "token": "[xm1014_black_site]weapon_xm1014",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_xm1014",
+          "weapon_defidx": 25,
+          "paint_schema": "xm1014_black_site",
+          "paint_kit": 1471,
+          "combo_key": "weapon_xm1014|xm1014_black_site"
+        },
+        {
+          "token": "[famas_corp_defense]weapon_famas",
+          "weight": 1,
+          "entry_type": "weapon_skin",
+          "weapon_schema": "weapon_famas",
+          "weapon_defidx": 10,
+          "paint_schema": "famas_corp_defense",
+          "paint_kit": 1477,
+          "combo_key": "weapon_famas|famas_corp_defense"
+        }
+      ]
+    },
     "set_stmarc": {
       "name": "set_stmarc",
       "entry_count": 6,
@@ -163998,6 +164506,299 @@
         }
       ]
     },
+    "sticker_pack_auto_racing_ancient": {
+      "name": "sticker_pack_auto_racing_ancient",
+      "entry_count": 4,
+      "entry_type_counts": {
+        "sticker_kit": 4
+      },
+      "entries": [
+        {
+          "token": "[lenticular_burnout]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "lenticular_burnout",
+          "sticker_id": 10365,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[lenticular_nitro]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "lenticular_nitro",
+          "sticker_id": 10368,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[lenticular_digital_dashboard]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "lenticular_digital_dashboard",
+          "sticker_id": 10366,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[lenticular_handheld]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "lenticular_handheld",
+          "sticker_id": 10367,
+          "item_schema": "sticker"
+        }
+      ]
+    },
+    "sticker_pack_auto_racing_legendary": {
+      "name": "sticker_pack_auto_racing_legendary",
+      "entry_count": 5,
+      "entry_type_counts": {
+        "sticker_kit": 5
+      },
+      "entries": [
+        {
+          "token": "[foil_eco_mode]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_eco_mode",
+          "sticker_id": 10360,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[foil_lucky_charms]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_lucky_charms",
+          "sticker_id": 10361,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[foil_born_to_peek]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_born_to_peek",
+          "sticker_id": 11195,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[foil_turbo_peek]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_turbo_peek",
+          "sticker_id": 10363,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[foil_watch_sniper]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_watch_sniper",
+          "sticker_id": 10364,
+          "item_schema": "sticker"
+        }
+      ]
+    },
+    "sticker_pack_auto_racing_lootlist": {
+      "name": "sticker_pack_auto_racing_lootlist",
+      "entry_count": 4,
+      "entry_type_counts": {
+        "loot_list": 4
+      },
+      "entries": [
+        {
+          "token": "sticker_pack_auto_racing_rare",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "sticker_pack_auto_racing_rare"
+        },
+        {
+          "token": "sticker_pack_auto_racing_mythical",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "sticker_pack_auto_racing_mythical"
+        },
+        {
+          "token": "sticker_pack_auto_racing_legendary",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "sticker_pack_auto_racing_legendary"
+        },
+        {
+          "token": "sticker_pack_auto_racing_ancient",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "sticker_pack_auto_racing_ancient"
+        }
+      ]
+    },
+    "sticker_pack_auto_racing_mythical": {
+      "name": "sticker_pack_auto_racing_mythical",
+      "entry_count": 6,
+      "entry_type_counts": {
+        "sticker_kit": 6
+      },
+      "entries": [
+        {
+          "token": "[holo_cone_zone]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_cone_zone",
+          "sticker_id": 10354,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_first_lap]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_first_lap",
+          "sticker_id": 10356,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_neo_hold]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_neo_hold",
+          "sticker_id": 10357,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_neo_rush]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_neo_rush",
+          "sticker_id": 10358,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_safety_first]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_safety_first",
+          "sticker_id": 10359,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_engine_start]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_engine_start",
+          "sticker_id": 10355,
+          "item_schema": "sticker"
+        }
+      ]
+    },
+    "sticker_pack_auto_racing_rare": {
+      "name": "sticker_pack_auto_racing_rare",
+      "entry_count": 13,
+      "entry_type_counts": {
+        "sticker_kit": 13
+      },
+      "entries": [
+        {
+          "token": "[paper_boreal_blast]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_boreal_blast",
+          "sticker_id": 10343,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_safari_shine]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_safari_shine",
+          "sticker_id": 10350,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_blaze_breeze]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_blaze_breeze",
+          "sticker_id": 10341,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_be_patient]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_be_patient",
+          "sticker_id": 11194,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_bhop_hydraulics]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_bhop_hydraulics",
+          "sticker_id": 10344,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_run_boost]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_run_boost",
+          "sticker_id": 10349,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_w_tires]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_w_tires",
+          "sticker_id": 10353,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_roentgen_raceclub]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_roentgen_raceclub",
+          "sticker_id": 10348,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_defusal_sprint]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_defusal_sprint",
+          "sticker_id": 10346,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_killometer]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_killometer",
+          "sticker_id": 10347,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_racing_flag]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_racing_flag",
+          "sticker_id": 10345,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_bomb_on_board]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_bomb_on_board",
+          "sticker_id": 10342,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_sand_dune_baja_tour]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_sand_dune_baja_tour",
+          "sticker_id": 10351,
+          "item_schema": "sticker"
+        }
+      ]
+    },
     "sticker_pack_community_2025_ancient": {
       "name": "sticker_pack_community_2025_ancient",
       "entry_count": 3,
@@ -164295,6 +165096,291 @@
           "entry_type": "sticker_kit",
           "sticker_schema": "paper_vice_cursor",
           "sticker_id": 9462,
+          "item_schema": "sticker"
+        }
+      ]
+    },
+    "sticker_pack_fruits_veggies_ancient": {
+      "name": "sticker_pack_fruits_veggies_ancient",
+      "entry_count": 2,
+      "entry_type_counts": {
+        "sticker_kit": 2
+      },
+      "entries": [
+        {
+          "token": "[lenticular_pineapple_pizza]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "lenticular_pineapple_pizza",
+          "sticker_id": 10339,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[lenticular_pepper_gauge]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "lenticular_pepper_gauge",
+          "sticker_id": 10340,
+          "item_schema": "sticker"
+        }
+      ]
+    },
+    "sticker_pack_fruits_veggies_legendary": {
+      "name": "sticker_pack_fruits_veggies_legendary",
+      "entry_count": 5,
+      "entry_type_counts": {
+        "sticker_kit": 5
+      },
+      "entries": [
+        {
+          "token": "[foil_banana_face]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_banana_face",
+          "sticker_id": 10334,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[foil_modern_art]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_modern_art",
+          "sticker_id": 10335,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[foil_dragon_fruit]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_dragon_fruit",
+          "sticker_id": 10336,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[foil_early_bird]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_early_bird",
+          "sticker_id": 10337,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[foil_fruit_fly]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "foil_fruit_fly",
+          "sticker_id": 10338,
+          "item_schema": "sticker"
+        }
+      ]
+    },
+    "sticker_pack_fruits_veggies_lootlist": {
+      "name": "sticker_pack_fruits_veggies_lootlist",
+      "entry_count": 4,
+      "entry_type_counts": {
+        "loot_list": 4
+      },
+      "entries": [
+        {
+          "token": "sticker_pack_fruits_veggies_rare",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "sticker_pack_fruits_veggies_rare"
+        },
+        {
+          "token": "sticker_pack_fruits_veggies_mythical",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "sticker_pack_fruits_veggies_mythical"
+        },
+        {
+          "token": "sticker_pack_fruits_veggies_legendary",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "sticker_pack_fruits_veggies_legendary"
+        },
+        {
+          "token": "sticker_pack_fruits_veggies_ancient",
+          "weight": 1,
+          "entry_type": "loot_list",
+          "loot_list": "sticker_pack_fruits_veggies_ancient"
+        }
+      ]
+    },
+    "sticker_pack_fruits_veggies_mythical": {
+      "name": "sticker_pack_fruits_veggies_mythical",
+      "entry_count": 8,
+      "entry_type_counts": {
+        "sticker_kit": 8
+      },
+      "entries": [
+        {
+          "token": "[glitter_aceberry]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "glitter_aceberry",
+          "sticker_id": 10326,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[glitter_apple_a_day]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "glitter_apple_a_day",
+          "sticker_id": 10327,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_juice_box]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_juice_box",
+          "sticker_id": 10328,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_knife_streak]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_knife_streak",
+          "sticker_id": 10329,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_from_the_vine]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_from_the_vine",
+          "sticker_id": 10330,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_hot_pepper]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_hot_pepper",
+          "sticker_id": 10331,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_quality_control]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_quality_control",
+          "sticker_id": 10332,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[holo_ultra_fruity]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "holo_ultra_fruity",
+          "sticker_id": 10333,
+          "item_schema": "sticker"
+        }
+      ]
+    },
+    "sticker_pack_fruits_veggies_rare": {
+      "name": "sticker_pack_fruits_veggies_rare",
+      "entry_count": 12,
+      "entry_type_counts": {
+        "sticker_kit": 12
+      },
+      "entries": [
+        {
+          "token": "[paper_nana_strike]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_nana_strike",
+          "sticker_id": 10314,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_from_the_source]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_from_the_source",
+          "sticker_id": 10319,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_agent_kucumber]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_agent_kucumber",
+          "sticker_id": 10315,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_box_logo]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_box_logo",
+          "sticker_id": 10316,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_dont_cry]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_dont_cry",
+          "sticker_id": 10317,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_fresh_cut]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_fresh_cut",
+          "sticker_id": 10318,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_heckler]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_heckler",
+          "sticker_id": 10320,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_lemin]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_lemin",
+          "sticker_id": 10321,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_peekle]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_peekle",
+          "sticker_id": 10322,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_pungent_comms]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_pungent_comms",
+          "sticker_id": 10323,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_radish_k]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_radish_k",
+          "sticker_id": 10324,
+          "item_schema": "sticker"
+        },
+        {
+          "token": "[paper_scratch_n_whiff]sticker",
+          "weight": 1,
+          "entry_type": "sticker_kit",
+          "sticker_schema": "paper_scratch_n_whiff",
+          "sticker_id": 10325,
           "item_schema": "sticker"
         }
       ]

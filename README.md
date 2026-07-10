@@ -23,26 +23,26 @@ This repository started as a scoreboard flair / medal `defidx` map. It now keeps
 - [`data/scoreboard-flair-defidx.json`](data/scoreboard-flair-defidx.json): compatibility table for scoreboard flair values.
 - [`data/scoreboard-flair-defidx.compact.json`](data/scoreboard-flair-defidx.compact.json): compact flair lookup table for UI/tools.
 
-Snapshot date: `2026-07-04`
+Snapshot date: `2026-07-11`
 
 Current counts:
 
 | File | Count |
 | --- | ---: |
-| `item-definitions.json` | 2011 |
-| `weapon-skins.json` | 1422 |
-| `paint-kits.json` | 1447 |
-| `sticker-kits.json` | 11155 |
+| `item-definitions.json` | 2052 |
+| `weapon-skins.json` | 1456 |
+| `paint-kits.json` | 1481 |
+| `sticker-kits.json` | 11210 |
 | `music-definitions.json` | 101 |
 | `keychains.json` | 143 |
 | `graffiti-tints.json` | 19 |
 | `pro-players.json` | 646 |
 | `pro-teams.json` | 144 |
-| `item-sets.json` | 95 |
-| `loot-lists.json` | 2477 |
+| `item-sets.json` | 97 |
+| `loot-lists.json` | 2499 |
 | `revolving-loot-lists.json` | 470 |
 | `econ-attributes.json` | 279 |
-| `scoreboard-flair-defidx.json` | 621 |
+| `scoreboard-flair-defidx.json` | 662 |
 
 ## ID Spaces
 
@@ -72,7 +72,7 @@ See [`docs/counterstrikesharp.md`](docs/counterstrikesharp.md) for a minimal Cou
 Use a local CS2 `game/csgo` directory that contains `pak01_dir.vpk`:
 
 ```powershell
-python scripts/generate.py --cs2-root "<path-to-cs2>/game/csgo" --snapshot-date 2026-07-04
+python scripts/generate.py --cs2-root "<path-to-cs2>/game/csgo" --snapshot-date 2026-07-11
 python scripts/validate.py
 ```
 

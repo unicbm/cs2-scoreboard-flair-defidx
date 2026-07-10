@@ -1,11 +1,11 @@
 {
   "name": "cs2-econ-id-index/item-definitions",
   "description": "CS2 item definition indices from items_game.txt.",
-  "snapshot_date": "2026-07-04",
+  "snapshot_date": "2026-07-11",
   "id_space": "item_defidx",
   "source": {
     "game": "Counter-Strike 2",
-    "snapshot_date": "2026-07-04",
+    "snapshot_date": "2026-07-11",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -14,19 +14,19 @@
       "resource/csgo_tchinese.txt"
     ],
     "steam_inf": {
-      "ClientVersion": "2000860",
-      "ServerVersion": "2000860",
-      "PatchVersion": "1.41.6.7",
+      "ClientVersion": "2000873",
+      "ServerVersion": "2000873",
+      "PatchVersion": "1.41.6.9",
       "ProductName": "cs2",
       "appID": "730",
       "ServerAppID": "2347773",
-      "SourceRevision": "10797849",
-      "VersionDate": "Jul 03 2026",
-      "VersionTime": "11:45:52"
+      "SourceRevision": "10812696",
+      "VersionDate": "Jul 09 2026",
+      "VersionTime": "13:32:20"
     },
     "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
   },
-  "count": 2011,
+  "count": 2052,
   "id_ranges": [
     [
       1,
@@ -174,11 +174,11 @@
     ],
     [
       5200,
-      5280
+      5285
     ],
     [
       5300,
-      5329
+      5365
     ],
     [
       5400,
@@ -55025,6 +55025,216 @@
         "flexible_loadout_category"
       ]
     },
+    "5281": {
+      "defidx": 5281,
+      "category": "map_token",
+      "schema_name": "Map Token Boulder",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_MapTokenBoulder",
+        "en": "Boulder Map Coin",
+        "zh_hans": "岩岛修道院地图硬币",
+        "zh_hant": "Boulder 地圖硬幣"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_MapTokenBoulder_Desc",
+        "en": "Commemorates authorship of the CS2 Map 'Boulder'",
+        "zh_hans": "纪念CS地图“岩岛修道院”的创作者",
+        "zh_hant": "紀念 CS2 地圖「Boulder」的創作"
+      },
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/status_icons/maptoken_boulder",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5282": {
+      "defidx": 5282,
+      "category": "map_token",
+      "schema_name": "Map Token Fachwerk",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_MapTokenFachwerk",
+        "en": "Fachwerk Map Coin",
+        "zh_hans": "木筋屋小镇地图硬币",
+        "zh_hant": "Fachwerk 地圖硬幣"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_MapTokenFachwerk_Desc",
+        "en": "Commemorates authorship of the CS2 Map 'Fachwerk'",
+        "zh_hans": "纪念CS地图“木筋屋小镇”的创作者",
+        "zh_hant": "紀念 CS2 地圖「Fachwerk」的創作"
+      },
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/status_icons/maptoken_fachwerk",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5283": {
+      "defidx": 5283,
+      "category": "map_token",
+      "schema_name": "Map Token Shelter",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_MapTokenShelter",
+        "en": "Shelter Map Coin",
+        "zh_hans": "动物收容所地图硬币",
+        "zh_hant": "Shelter 地圖硬幣"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_MapTokenShelter_Desc",
+        "en": "Commemorates authorship of the CS2 Map 'Shelter'",
+        "zh_hans": "纪念CS地图“动物收容所”的创作者",
+        "zh_hant": "紀念 CS2 地圖「Shelter」的創作"
+      },
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/status_icons/maptoken_shelter",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5284": {
+      "defidx": 5284,
+      "category": "map_token",
+      "schema_name": "Map Token Debris",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_MapTokenDebris",
+        "en": "Debris Map Coin",
+        "zh_hans": "残翼小镇地图硬币",
+        "zh_hant": "Debris 地圖硬幣"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_MapTokenDebris_Desc",
+        "en": "Commemorates authorship of the CS2 Map 'Debris'",
+        "zh_hans": "纪念CS地图“残翼小镇”的创作者",
+        "zh_hant": "紀念 CS2 地圖「Debris」的創作"
+      },
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/status_icons/maptoken_debris",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5285": {
+      "defidx": 5285,
+      "category": "map_token",
+      "schema_name": "Map Token El Dorado",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_MapTokenElDorado",
+        "en": "El Dorado Map Coin",
+        "zh_hans": "黄金之城地图硬币",
+        "zh_hant": "El Dorado 地圖硬幣"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_MapTokenElDorado_Desc",
+        "en": "Commemorates authorship of the CS2 Map 'El Dorado'",
+        "zh_hans": "纪念CS地图“黄金之城”的创作者",
+        "zh_hant": "紀念 CS2 地圖「El Dorado」的創作"
+      },
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/status_icons/maptoken_eldorado",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
     "5300": {
       "defidx": 5300,
       "category": "agent",
@@ -56067,6 +56277,1590 @@
       "item_quality": "unique",
       "item_rarity": "common",
       "image_inventory": "econ/tournaments/cologne2026/cologne2026_credits"
+    },
+    "5330": {
+      "defidx": 5330,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_eg",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5331": {
+      "defidx": 5331,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=1 b=1",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_11",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5332": {
+      "defidx": 5332,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=1 b=2",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_12",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5333": {
+      "defidx": 5333,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=1 b=3",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_13",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5334": {
+      "defidx": 5334,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=1 b=4",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_14",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5335": {
+      "defidx": 5335,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=1 b=5",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_15",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5336": {
+      "defidx": 5336,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=2 b=1",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_21",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5337": {
+      "defidx": 5337,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=2 b=2",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_22",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5338": {
+      "defidx": 5338,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=2 b=3",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_23",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5339": {
+      "defidx": 5339,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=2 b=4",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_24",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5340": {
+      "defidx": 5340,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=2 b=5",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_25",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5341": {
+      "defidx": 5341,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=3 b=1",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_31",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5342": {
+      "defidx": 5342,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=3 b=2",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_32",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5343": {
+      "defidx": 5343,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=3 b=3",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_33",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5344": {
+      "defidx": 5344,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=3 b=4",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_34",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5345": {
+      "defidx": 5345,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=3 b=5",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_35",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5346": {
+      "defidx": 5346,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=4 b=1",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_41",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5347": {
+      "defidx": 5347,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=4 b=2",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_42",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5348": {
+      "defidx": 5348,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=4 b=3",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_43",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5349": {
+      "defidx": 5349,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=4 b=4",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_44",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5350": {
+      "defidx": 5350,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=4 b=5",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_45",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5351": {
+      "defidx": 5351,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=5 b=1",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_51",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5352": {
+      "defidx": 5352,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=5 b=2",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_52",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5353": {
+      "defidx": 5353,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=5 b=3",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_53",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5354": {
+      "defidx": 5354,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=5 b=4",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_54",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5355": {
+      "defidx": 5355,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=5 b=5",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_55",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5356": {
+      "defidx": 5356,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=6 b=1",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_61",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5357": {
+      "defidx": 5357,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=6 b=2",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_62",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5358": {
+      "defidx": 5358,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=6 b=3",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_63",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5359": {
+      "defidx": 5359,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=6 b=4",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_64",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5360": {
+      "defidx": 5360,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=6 b=5",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_65",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5361": {
+      "defidx": 5361,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=7 b=1",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_71",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5362": {
+      "defidx": 5362,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=7 b=2",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_72",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5363": {
+      "defidx": 5363,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=7 b=3",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_73",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5364": {
+      "defidx": 5364,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=7 b=4",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_74",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
+    },
+    "5365": {
+      "defidx": 5365,
+      "category": "scoreboard_flair",
+      "schema_name": "premier season coin s=5 c=7 b=5",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin",
+        "en": "Premier Season Five Medal",
+        "zh_hans": "优先模式第五赛季奖牌",
+        "zh_hant": "優先權第 5 賽季勳章"
+      },
+      "description": {
+        "token": "#CSGO_Collectible_PremierSeason5Coin_Desc",
+        "en": "This is a commemorative Premier Medal awarded for your active participation in Premier Season Five.",
+        "zh_hans": "这是为表彰你积极参与优先模式第五赛季而颁发的纪念奖牌。",
+        "zh_hant": "此為因您積極參與優先權第 5 賽季而獲得的優先權賽季紀念勳章。"
+      },
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "item_quality": "unique",
+      "item_rarity": "ancient",
+      "image_inventory": "econ/premier_seasons/premier_season_5_coin_75",
+      "loadout": {
+        "inv_display_slot": "flair0",
+        "flexible_loadout_category": "flair0",
+        "flexible_loadout_group": "flair0",
+        "flexible_loadout_slot": "flair0"
+      },
+      "used_by_classes": {
+        "noteam": "1"
+      },
+      "scoreboard_flair": true,
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ]
     },
     "5400": {
       "defidx": 5400,
@@ -62220,14 +64014,14 @@
       "name": {
         "token": "CSGO_crate_sticker_pack_jackass_capsule",
         "en": "Jackass Sticker Capsule",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "蠢蛋搞怪秀印花胶囊",
+        "zh_hant": "蠢蛋貼紙轉蛋"
       },
       "description": {
         "token": "CSGO_crate_sticker_pack_jackass_capsule_desc",
         "en": "This capsule contains a variety of stickers celebrating <i>jackass: best and last</i> and was released in July 2026.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这款胶囊包含了多款庆祝 <i>蠢蛋搞怪秀：最佳与最终</i> 的印花，于2026年7月推出。",
+        "zh_hant": "此轉蛋內含慶祝《蠢蛋搞怪秀：終極最終章》上檔且在 2026 年 7 月推出的各式貼紙。"
       },
       "prefab": "sticker_capsule",
       "prefab_chain": [
@@ -62247,8 +64041,8 @@
       "name": {
         "token": "#coupon_jackass_sticker_capsule",
         "en": "Jackass Sticker Capsule",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "蠢蛋搞怪秀印花胶囊",
+        "zh_hant": "蠢蛋貼紙轉蛋"
       },
       "description": {
         "token": "#coupon_desc",

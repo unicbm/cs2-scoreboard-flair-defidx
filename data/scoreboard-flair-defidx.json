@@ -1,10 +1,10 @@
 {
   "name": "cs2-scoreboard-flair-defidx",
   "description": "Unofficial Counter-Strike 2 scoreboard flair item definition index map.",
-  "snapshot_date": "2026-07-04",
+  "snapshot_date": "2026-07-11",
   "source": {
     "game": "Counter-Strike 2",
-    "snapshot_date": "2026-07-04",
+    "snapshot_date": "2026-07-11",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -13,50 +13,50 @@
       "resource/csgo_tchinese.txt"
     ],
     "steam_inf": {
-      "ClientVersion": "2000860",
-      "ServerVersion": "2000860",
-      "PatchVersion": "1.41.6.7",
+      "ClientVersion": "2000873",
+      "ServerVersion": "2000873",
+      "PatchVersion": "1.41.6.9",
       "ProductName": "cs2",
       "appID": "730",
       "ServerAppID": "2347773",
-      "SourceRevision": "10797849",
-      "VersionDate": "Jul 03 2026",
-      "VersionTime": "11:45:52"
+      "SourceRevision": "10812696",
+      "VersionDate": "Jul 09 2026",
+      "VersionTime": "13:32:20"
     },
     "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted.",
     "entries": {
       "scripts/items/items_game.txt": {
-        "archive": 258,
-        "offset": 68307360,
-        "length": 8015011,
+        "archive": 475,
+        "offset": 57143728,
+        "length": 8074110,
         "preload_length": 0,
-        "crc32": 883215614
+        "crc32": 1431000341
       },
       "resource/csgo_english.txt": {
-        "archive": 258,
-        "offset": 82482864,
-        "length": 4763528,
+        "archive": 477,
+        "offset": 14849760,
+        "length": 4785583,
         "preload_length": 0,
-        "crc32": 2820405481
+        "crc32": 4199658949
       },
       "resource/csgo_schinese.txt": {
-        "archive": 448,
-        "offset": 66414160,
-        "length": 4781942,
+        "archive": 478,
+        "offset": 35298896,
+        "length": 4829800,
         "preload_length": 0,
-        "crc32": 3920561458
+        "crc32": 2695028433
       },
       "resource/csgo_tchinese.txt": {
-        "archive": 449,
-        "offset": 58195248,
-        "length": 4490664,
+        "archive": 475,
+        "offset": 9976928,
+        "length": 4530497,
         "preload_length": 0,
-        "crc32": 3873298885
+        "crc32": 538236347
       }
     },
     "rule": "Include item definitions whose resolved inv_display_slot, flexible_loadout_slot, or flexible_loadout_category is flair0. Value 0 is reserved as a clear/no-flair sentinel and is not included as an item."
   },
-  "count": 621,
+  "count": 662,
   "id_ranges": [
     [
       874,
@@ -228,7 +228,7 @@
     ],
     [
       5234,
-      5280
+      5285
     ],
     [
       5312,
@@ -237,6 +237,10 @@
     [
       5319,
       5322
+    ],
+    [
+      5330,
+      5365
     ],
     [
       6001,
@@ -11336,6 +11340,111 @@
       ],
       "hidden": null
     },
+    "5281": {
+      "defidx": 5281,
+      "schema_name": "Map Token Boulder",
+      "item_name_token": "#CSGO_Collectible_MapTokenBoulder",
+      "english": "Boulder Map Coin",
+      "schinese": "岩岛修道院地图硬币",
+      "tchinese": "Boulder 地圖硬幣",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5282": {
+      "defidx": 5282,
+      "schema_name": "Map Token Fachwerk",
+      "item_name_token": "#CSGO_Collectible_MapTokenFachwerk",
+      "english": "Fachwerk Map Coin",
+      "schinese": "木筋屋小镇地图硬币",
+      "tchinese": "Fachwerk 地圖硬幣",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5283": {
+      "defidx": 5283,
+      "schema_name": "Map Token Shelter",
+      "item_name_token": "#CSGO_Collectible_MapTokenShelter",
+      "english": "Shelter Map Coin",
+      "schinese": "动物收容所地图硬币",
+      "tchinese": "Shelter 地圖硬幣",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5284": {
+      "defidx": 5284,
+      "schema_name": "Map Token Debris",
+      "item_name_token": "#CSGO_Collectible_MapTokenDebris",
+      "english": "Debris Map Coin",
+      "schinese": "残翼小镇地图硬币",
+      "tchinese": "Debris 地圖硬幣",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5285": {
+      "defidx": 5285,
+      "schema_name": "Map Token El Dorado",
+      "item_name_token": "#CSGO_Collectible_MapTokenElDorado",
+      "english": "El Dorado Map Coin",
+      "schinese": "黄金之城地图硬币",
+      "tchinese": "El Dorado 地圖硬幣",
+      "item_class": "map_token",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "map_token",
+      "prefab_chain": [
+        "map_token",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
     "5312": {
       "defidx": 5312,
       "schema_name": "tournament_journal_cologne2026",
@@ -11502,6 +11611,834 @@
       "prefab": "majors_trophy",
       "prefab_chain": [
         "majors_trophy",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5330": {
+      "defidx": 5330,
+      "schema_name": "premier season coin s=5",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5331": {
+      "defidx": 5331,
+      "schema_name": "premier season coin s=5 c=1 b=1",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5332": {
+      "defidx": 5332,
+      "schema_name": "premier season coin s=5 c=1 b=2",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5333": {
+      "defidx": 5333,
+      "schema_name": "premier season coin s=5 c=1 b=3",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5334": {
+      "defidx": 5334,
+      "schema_name": "premier season coin s=5 c=1 b=4",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5335": {
+      "defidx": 5335,
+      "schema_name": "premier season coin s=5 c=1 b=5",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5336": {
+      "defidx": 5336,
+      "schema_name": "premier season coin s=5 c=2 b=1",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5337": {
+      "defidx": 5337,
+      "schema_name": "premier season coin s=5 c=2 b=2",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5338": {
+      "defidx": 5338,
+      "schema_name": "premier season coin s=5 c=2 b=3",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5339": {
+      "defidx": 5339,
+      "schema_name": "premier season coin s=5 c=2 b=4",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5340": {
+      "defidx": 5340,
+      "schema_name": "premier season coin s=5 c=2 b=5",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5341": {
+      "defidx": 5341,
+      "schema_name": "premier season coin s=5 c=3 b=1",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5342": {
+      "defidx": 5342,
+      "schema_name": "premier season coin s=5 c=3 b=2",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5343": {
+      "defidx": 5343,
+      "schema_name": "premier season coin s=5 c=3 b=3",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5344": {
+      "defidx": 5344,
+      "schema_name": "premier season coin s=5 c=3 b=4",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5345": {
+      "defidx": 5345,
+      "schema_name": "premier season coin s=5 c=3 b=5",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5346": {
+      "defidx": 5346,
+      "schema_name": "premier season coin s=5 c=4 b=1",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5347": {
+      "defidx": 5347,
+      "schema_name": "premier season coin s=5 c=4 b=2",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5348": {
+      "defidx": 5348,
+      "schema_name": "premier season coin s=5 c=4 b=3",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5349": {
+      "defidx": 5349,
+      "schema_name": "premier season coin s=5 c=4 b=4",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5350": {
+      "defidx": 5350,
+      "schema_name": "premier season coin s=5 c=4 b=5",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5351": {
+      "defidx": 5351,
+      "schema_name": "premier season coin s=5 c=5 b=1",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5352": {
+      "defidx": 5352,
+      "schema_name": "premier season coin s=5 c=5 b=2",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5353": {
+      "defidx": 5353,
+      "schema_name": "premier season coin s=5 c=5 b=3",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5354": {
+      "defidx": 5354,
+      "schema_name": "premier season coin s=5 c=5 b=4",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5355": {
+      "defidx": 5355,
+      "schema_name": "premier season coin s=5 c=5 b=5",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5356": {
+      "defidx": 5356,
+      "schema_name": "premier season coin s=5 c=6 b=1",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5357": {
+      "defidx": 5357,
+      "schema_name": "premier season coin s=5 c=6 b=2",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5358": {
+      "defidx": 5358,
+      "schema_name": "premier season coin s=5 c=6 b=3",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5359": {
+      "defidx": 5359,
+      "schema_name": "premier season coin s=5 c=6 b=4",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5360": {
+      "defidx": 5360,
+      "schema_name": "premier season coin s=5 c=6 b=5",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5361": {
+      "defidx": 5361,
+      "schema_name": "premier season coin s=5 c=7 b=1",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5362": {
+      "defidx": 5362,
+      "schema_name": "premier season coin s=5 c=7 b=2",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5363": {
+      "defidx": 5363,
+      "schema_name": "premier season coin s=5 c=7 b=3",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5364": {
+      "defidx": 5364,
+      "schema_name": "premier season coin s=5 c=7 b=4",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
+        "collectible_untradable",
+        "collectible"
+      ],
+      "slot_sources": [
+        "inv_display_slot",
+        "flexible_loadout_slot",
+        "flexible_loadout_category"
+      ],
+      "hidden": null
+    },
+    "5365": {
+      "defidx": 5365,
+      "schema_name": "premier season coin s=5 c=7 b=5",
+      "item_name_token": "#CSGO_Collectible_PremierSeason5Coin",
+      "english": "Premier Season Five Medal",
+      "schinese": "优先模式第五赛季奖牌",
+      "tchinese": "優先權第 5 賽季勳章",
+      "item_class": "collectible_item",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "prefab": "premier_season_coin",
+      "prefab_chain": [
+        "premier_season_coin",
+        "prestige_coin",
         "collectible_untradable",
         "collectible"
       ],

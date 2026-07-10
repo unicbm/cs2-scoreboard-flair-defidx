@@ -1,11 +1,11 @@
 {
   "name": "cs2-econ-id-index/sticker-kits",
   "description": "CS2 sticker, patch, graffiti spray, and tournament signature kit IDs.",
-  "snapshot_date": "2026-07-04",
+  "snapshot_date": "2026-07-11",
   "id_space": "sticker_kit",
   "source": {
     "game": "Counter-Strike 2",
-    "snapshot_date": "2026-07-04",
+    "snapshot_date": "2026-07-11",
     "vpk_dir": "game/csgo/pak01_dir.vpk",
     "schema_entry": "scripts/items/items_game.txt",
     "localization_entries": [
@@ -14,19 +14,19 @@
       "resource/csgo_tchinese.txt"
     ],
     "steam_inf": {
-      "ClientVersion": "2000860",
-      "ServerVersion": "2000860",
-      "PatchVersion": "1.41.6.7",
+      "ClientVersion": "2000873",
+      "ServerVersion": "2000873",
+      "PatchVersion": "1.41.6.9",
       "ProductName": "cs2",
       "appID": "730",
       "ServerAppID": "2347773",
-      "SourceRevision": "10797849",
-      "VersionDate": "Jul 03 2026",
-      "VersionTime": "11:45:52"
+      "SourceRevision": "10812696",
+      "VersionDate": "Jul 09 2026",
+      "VersionTime": "13:32:20"
     },
     "note": "Generated from a local CS2 VPK snapshot; local filesystem paths are intentionally omitted."
   },
-  "count": 11155,
+  "count": 11210,
   "id_ranges": [
     [
       0,
@@ -90,14 +90,14 @@
     ],
     [
       7921,
-      10313
+      10351
     ],
     [
-      10369,
-      11193
+      10353,
+      10361
     ],
     [
-      11196,
+      10363,
       11234
     ]
   ],
@@ -210552,6 +210552,960 @@
       "tournament_team_id": 89,
       "tournament_player_id": 153400465
     },
+    "10314": {
+      "sticker_id": 10314,
+      "category": "sticker_other",
+      "schema_name": "paper_nana_strike",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_nana_strike",
+        "en": "B'nana Strike",
+        "zh_hans": "蕉蕉打击",
+        "zh_hant": "蕉蕉武力"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_nana_strike",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10315": {
+      "sticker_id": 10315,
+      "category": "sticker_other",
+      "schema_name": "paper_agent_kucumber",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_agent_kucumber",
+        "en": "Agent Kucumber",
+        "zh_hans": "狂瓜先生",
+        "zh_hant": "狂瓜幹員"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_agent_kucumber",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10316": {
+      "sticker_id": 10316,
+      "category": "sticker_other",
+      "schema_name": "paper_box_logo",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_box_logo",
+        "en": "Box Logo",
+        "zh_hans": "果盒标志",
+        "zh_hant": "果盒標誌"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_box_logo",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10317": {
+      "sticker_id": 10317,
+      "category": "sticker_other",
+      "schema_name": "paper_dont_cry",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_dont_cry",
+        "en": "Cry Baby",
+        "zh_hans": "小哭包",
+        "zh_hant": "愛哭鬼"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_dont_cry",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10318": {
+      "sticker_id": 10318,
+      "category": "sticker_other",
+      "schema_name": "paper_fresh_cut",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_fresh_cut",
+        "en": "Fresh Cut",
+        "zh_hans": "鲜切",
+        "zh_hant": "新鮮切割"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_fresh_cut",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10319": {
+      "sticker_id": 10319,
+      "category": "sticker_other",
+      "schema_name": "paper_from_the_source",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_from_the_source",
+        "en": "From The Source",
+        "zh_hans": "来自起源",
+        "zh_hant": "產地直送"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_from_the_source",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10320": {
+      "sticker_id": 10320,
+      "category": "sticker_other",
+      "schema_name": "paper_heckler",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_heckler",
+        "en": "Heckler",
+        "zh_hans": "爆了再说",
+        "zh_hant": "起哄一蕃"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_heckler",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10321": {
+      "sticker_id": 10321,
+      "category": "sticker_other",
+      "schema_name": "paper_lemin",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_lemin",
+        "en": "Lemin",
+        "zh_hans": "柠莔",
+        "zh_hant": "檸懵"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_lemin",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10322": {
+      "sticker_id": 10322,
+      "category": "sticker_other",
+      "schema_name": "paper_peekle",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_peekle",
+        "en": "Peekle",
+        "zh_hans": "小拉",
+        "zh_hant": "腌腌一視"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_peekle",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10323": {
+      "sticker_id": 10323,
+      "category": "sticker_other",
+      "schema_name": "paper_pungent_comms",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_pungent_comms",
+        "en": "Pungent Comms",
+        "zh_hans": "毒舌频道",
+        "zh_hant": "尖刻通訊"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_pungent_comms",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10324": {
+      "sticker_id": 10324,
+      "category": "sticker_other",
+      "schema_name": "paper_radish_k",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_radish_k",
+        "en": "Radish K",
+        "zh_hans": "萝卜 K",
+        "zh_hant": "蘿蔔 K"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_radish_k",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10325": {
+      "sticker_id": 10325,
+      "category": "sticker_other",
+      "schema_name": "paper_scratch_n_whiff",
+      "name": {
+        "token": "StickerKit_fruits_veggies_paper_scratch_n_whiff",
+        "en": "Scratch N' Whiff",
+        "zh_hans": "擦即是空",
+        "zh_hant": "磨擦生香"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_paper_scratch_n_whiff",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10326": {
+      "sticker_id": 10326,
+      "category": "sticker_other",
+      "schema_name": "glitter_aceberry",
+      "name": {
+        "token": "StickerKit_fruits_veggies_glitter_aceberry",
+        "en": "Aceberry (Glitter)",
+        "zh_hans": "莓有对手（闪耀）",
+        "zh_hant": "王牌莓（炫光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_glitter_aceberry",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10327": {
+      "sticker_id": 10327,
+      "category": "sticker_other",
+      "schema_name": "glitter_apple_a_day",
+      "name": {
+        "token": "StickerKit_fruits_veggies_glitter_apple_a_day",
+        "en": "Apple A Day (Glitter)",
+        "zh_hans": "苹果啃一天（闪耀）",
+        "zh_hant": "一天一蘋果（炫光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_glitter_apple_a_day",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10328": {
+      "sticker_id": 10328,
+      "category": "sticker_other",
+      "schema_name": "holo_juice_box",
+      "name": {
+        "token": "StickerKit_fruits_veggies_holo_juice_box",
+        "en": "Juice Box (Holo)",
+        "zh_hans": "果汁盒（全息）",
+        "zh_hant": "果汁盒（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_holo_juice_box",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10329": {
+      "sticker_id": 10329,
+      "category": "sticker_other",
+      "schema_name": "holo_knife_streak",
+      "name": {
+        "token": "StickerKit_fruits_veggies_holo_knife_streak",
+        "en": "Knife Streak (Holo)",
+        "zh_hans": "果迎斩（全息）",
+        "zh_hant": "刀連斬（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_holo_knife_streak",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10330": {
+      "sticker_id": 10330,
+      "category": "sticker_other",
+      "schema_name": "holo_from_the_vine",
+      "name": {
+        "token": "StickerKit_fruits_veggies_holo_from_the_vine",
+        "en": "From The Vine (Holo)",
+        "zh_hans": "蔓生（全息）",
+        "zh_hant": "葡萄藤（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_holo_from_the_vine",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10331": {
+      "sticker_id": 10331,
+      "category": "sticker_other",
+      "schema_name": "holo_hot_pepper",
+      "name": {
+        "token": "StickerKit_fruits_veggies_holo_hot_pepper",
+        "en": "Hot Pepper (Holo)",
+        "zh_hans": "椒灼（全息）",
+        "zh_hant": "辣椒（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_holo_hot_pepper",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10332": {
+      "sticker_id": 10332,
+      "category": "sticker_other",
+      "schema_name": "holo_quality_control",
+      "name": {
+        "token": "StickerKit_fruits_veggies_holo_quality_control",
+        "en": "Quality Control (Holo)",
+        "zh_hans": "品质保怔（全息）",
+        "zh_hant": "品質控制（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_holo_quality_control",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10333": {
+      "sticker_id": 10333,
+      "category": "sticker_other",
+      "schema_name": "holo_ultra_fruity",
+      "name": {
+        "token": "StickerKit_fruits_veggies_holo_ultra_fruity",
+        "en": "Ultra Fruity (Holo)",
+        "zh_hans": "果力爆棚（全息）",
+        "zh_hant": "超級果香（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_holo_ultra_fruity",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10334": {
+      "sticker_id": 10334,
+      "category": "sticker_other",
+      "schema_name": "foil_banana_face",
+      "name": {
+        "token": "StickerKit_fruits_veggies_foil_banana_face",
+        "en": "B-A-N-A-N-A-S (Foil)",
+        "zh_hans": "禾-曰-艹-隹-灬（闪亮）",
+        "zh_hant": "香——蕉（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_foil_banana_face",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10335": {
+      "sticker_id": 10335,
+      "category": "sticker_other",
+      "schema_name": "foil_modern_art",
+      "name": {
+        "token": "StickerKit_fruits_veggies_foil_modern_art",
+        "en": "Bananart (Foil)",
+        "zh_hans": "香蕉艺术（闪亮）",
+        "zh_hant": "香蕉藝術（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_foil_modern_art",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10336": {
+      "sticker_id": 10336,
+      "category": "sticker_other",
+      "schema_name": "foil_dragon_fruit",
+      "name": {
+        "token": "StickerKit_fruits_veggies_foil_dragon_fruit",
+        "en": "Dragon Fruit (Foil)",
+        "zh_hans": "火龙果（闪亮）",
+        "zh_hant": "火龍果（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_foil_dragon_fruit",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10337": {
+      "sticker_id": 10337,
+      "category": "sticker_other",
+      "schema_name": "foil_early_bird",
+      "name": {
+        "token": "StickerKit_fruits_veggies_foil_early_bird",
+        "en": "Early Bird (Foil)",
+        "zh_hans": "早起的鸟儿（闪亮）",
+        "zh_hant": "早起的鳥兒（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_foil_early_bird",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10338": {
+      "sticker_id": 10338,
+      "category": "sticker_other",
+      "schema_name": "foil_fruit_fly",
+      "name": {
+        "token": "StickerKit_fruits_veggies_foil_fruit_fly",
+        "en": "Fruit Fly (Foil)",
+        "zh_hans": "果蝇（闪亮）",
+        "zh_hant": "果蠅（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_foil_fruit_fly",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10339": {
+      "sticker_id": 10339,
+      "category": "sticker_other",
+      "schema_name": "lenticular_pineapple_pizza",
+      "name": {
+        "token": "StickerKit_fruits_veggies_lenticular_pineapple_pizza",
+        "en": "Pineapple On Pizza (Lenticular)",
+        "zh_hans": "披萨有菠萝（透镜）",
+        "zh_hant": "鳳梨披薩（光柵）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_lenticular_pineapple_pizza",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient"
+    },
+    "10340": {
+      "sticker_id": 10340,
+      "category": "sticker_other",
+      "schema_name": "lenticular_pepper_gauge",
+      "name": {
+        "token": "StickerKit_fruits_veggies_lenticular_pepper_gauge",
+        "en": "Pepper Gauge (Lenticular)",
+        "zh_hans": "辣度仪（透镜）",
+        "zh_hant": "辣度儀（光柵）"
+      },
+      "description": {
+        "token": "StickerKit_desc_fruits_veggies_lenticular_pepper_gauge",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient"
+    },
+    "10341": {
+      "sticker_id": 10341,
+      "category": "sticker_other",
+      "schema_name": "paper_blaze_breeze",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_blaze_breeze",
+        "en": "Blaze Breeze",
+        "zh_hans": "烈焰微醺",
+        "zh_hant": "烈焰微風"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_blaze_breeze",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10342": {
+      "sticker_id": 10342,
+      "category": "sticker_other",
+      "schema_name": "paper_bomb_on_board",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_bomb_on_board",
+        "en": "Bomb On Board",
+        "zh_hans": "炸弹已安放",
+        "zh_hant": "內有炸彈"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_bomb_on_board",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10343": {
+      "sticker_id": 10343,
+      "category": "sticker_other",
+      "schema_name": "paper_boreal_blast",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_boreal_blast",
+        "en": "Boreal Blast",
+        "zh_hans": "寒林爆鸣",
+        "zh_hant": "北風"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_boreal_blast",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10344": {
+      "sticker_id": 10344,
+      "category": "sticker_other",
+      "schema_name": "paper_bhop_hydraulics",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_bhop_hydraulics",
+        "en": "Bunnyhop Hydraulics",
+        "zh_hans": "兔跳液压",
+        "zh_hant": "兔子跳液壓"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_bhop_hydraulics",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10345": {
+      "sticker_id": 10345,
+      "category": "sticker_other",
+      "schema_name": "paper_racing_flag",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_racing_flag",
+        "en": "Checkered Kukri",
+        "zh_hans": "棋盘格廓尔喀",
+        "zh_hant": "反曲方格旗"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_racing_flag",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10346": {
+      "sticker_id": 10346,
+      "category": "sticker_other",
+      "schema_name": "paper_defusal_sprint",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_defusal_sprint",
+        "en": "Defusal Sprint",
+        "zh_hans": "拆弹冲刺",
+        "zh_hant": "拆彈衝刺"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_defusal_sprint",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10347": {
+      "sticker_id": 10347,
+      "category": "sticker_other",
+      "schema_name": "paper_killometer",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_killometer",
+        "en": "Killometer",
+        "zh_hans": "杀手里程",
+        "zh_hant": "殺數儀表"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_killometer",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10348": {
+      "sticker_id": 10348,
+      "category": "sticker_other",
+      "schema_name": "paper_roentgen_raceclub",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_roentgen_raceclub",
+        "en": "Roentgen Raceclub",
+        "zh_hans": "伦琴赛车俱乐部",
+        "zh_hant": "倫琴賽車俱樂部"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_roentgen_raceclub",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10349": {
+      "sticker_id": 10349,
+      "category": "sticker_other",
+      "schema_name": "paper_run_boost",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_run_boost",
+        "en": "Run Boost Lift Kits",
+        "zh_hans": "弹射助推",
+        "zh_hant": "彈射助推"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_run_boost",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10350": {
+      "sticker_id": 10350,
+      "category": "sticker_other",
+      "schema_name": "paper_safari_shine",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_safari_shine",
+        "en": "Safari Shine",
+        "zh_hans": "荒野耀光",
+        "zh_hant": "獵光"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_safari_shine",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10351": {
+      "sticker_id": 10351,
+      "category": "sticker_other",
+      "schema_name": "paper_sand_dune_baja_tour",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_sand_dune_baja_tour",
+        "en": "Sand Dune Baja Tour",
+        "zh_hans": "巴哈沙丘巡回赛",
+        "zh_hant": "巴哈沙丘之旅"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_sand_dune_baja_tour",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10353": {
+      "sticker_id": 10353,
+      "category": "sticker_other",
+      "schema_name": "paper_w_tires",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_w_tires",
+        "en": "W Performance Tires",
+        "zh_hans": "W 竞速胎",
+        "zh_hant": "W 賽車輪胎"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_w_tires",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "10354": {
+      "sticker_id": 10354,
+      "category": "sticker_other",
+      "schema_name": "holo_cone_zone",
+      "name": {
+        "token": "StickerKit_auto_racing_holo_cone_zone",
+        "en": "Cone Zone (Holo)",
+        "zh_hans": "雪糕筒（全息）",
+        "zh_hant": "施工錐區（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_holo_cone_zone",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10355": {
+      "sticker_id": 10355,
+      "category": "sticker_other",
+      "schema_name": "holo_engine_start",
+      "name": {
+        "token": "StickerKit_auto_racing_holo_engine_start",
+        "en": "Engine Start (Holo)",
+        "zh_hans": "引擎启动（全息）",
+        "zh_hant": "引擎啟動（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_holo_engine_start",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10356": {
+      "sticker_id": 10356,
+      "category": "sticker_other",
+      "schema_name": "holo_first_lap",
+      "name": {
+        "token": "StickerKit_auto_racing_holo_first_lap",
+        "en": "First Lap (Holo)",
+        "zh_hans": "首圈（全息）",
+        "zh_hant": "第一圈（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_holo_first_lap",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10357": {
+      "sticker_id": 10357,
+      "category": "sticker_other",
+      "schema_name": "holo_neo_hold",
+      "name": {
+        "token": "StickerKit_auto_racing_holo_neo_hold",
+        "en": "Neo-Hold (Holo)",
+        "zh_hans": "新式侧滑（全息）",
+        "zh_hant": "新式防守（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_holo_neo_hold",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10358": {
+      "sticker_id": 10358,
+      "category": "sticker_other",
+      "schema_name": "holo_neo_rush",
+      "name": {
+        "token": "StickerKit_auto_racing_holo_neo_rush",
+        "en": "Neo-Rush (Holo)",
+        "zh_hans": "新式冲刺（全息）",
+        "zh_hant": "新式快攻（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_holo_neo_rush",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10359": {
+      "sticker_id": 10359,
+      "category": "sticker_other",
+      "schema_name": "holo_safety_first",
+      "name": {
+        "token": "StickerKit_auto_racing_holo_safety_first",
+        "en": "Safety First (Holo)",
+        "zh_hans": "安全第一（全息）",
+        "zh_hant": "安全第一（彩光）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_holo_safety_first",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "mythical"
+    },
+    "10360": {
+      "sticker_id": 10360,
+      "category": "sticker_other",
+      "schema_name": "foil_eco_mode",
+      "name": {
+        "token": "StickerKit_auto_racing_foil_eco_mode",
+        "en": "Eco Mode (Foil)",
+        "zh_hans": "经济模式（闪亮）",
+        "zh_hant": "經濟模式（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_foil_eco_mode",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10361": {
+      "sticker_id": 10361,
+      "category": "sticker_other",
+      "schema_name": "foil_lucky_charms",
+      "name": {
+        "token": "StickerKit_auto_racing_foil_lucky_charms",
+        "en": "Lucky Charms (Foil)",
+        "zh_hans": "幸运符（闪亮）",
+        "zh_hant": "幸福符（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_foil_lucky_charms",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10363": {
+      "sticker_id": 10363,
+      "category": "sticker_other",
+      "schema_name": "foil_turbo_peek",
+      "name": {
+        "token": "StickerKit_auto_racing_foil_turbo_peek",
+        "en": "Turbo Peek (Foil)",
+        "zh_hans": "疾速拉枪（闪亮）",
+        "zh_hant": "疾速探頭（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_foil_turbo_peek",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10364": {
+      "sticker_id": 10364,
+      "category": "sticker_other",
+      "schema_name": "foil_watch_sniper",
+      "name": {
+        "token": "StickerKit_auto_racing_foil_watch_sniper",
+        "en": "Sniper Ahead (Foil)",
+        "zh_hans": "前方有狙（闪亮）",
+        "zh_hant": "前方有狙（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_foil_watch_sniper",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
+    },
+    "10365": {
+      "sticker_id": 10365,
+      "category": "sticker_other",
+      "schema_name": "lenticular_burnout",
+      "name": {
+        "token": "StickerKit_auto_racing_lenticular_burnout",
+        "en": "Burnout (Lenticular)",
+        "zh_hans": "燃爆（透镜）",
+        "zh_hant": "燒胎（光柵）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_lenticular_burnout",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient"
+    },
+    "10366": {
+      "sticker_id": 10366,
+      "category": "sticker_other",
+      "schema_name": "lenticular_digital_dashboard",
+      "name": {
+        "token": "StickerKit_auto_racing_lenticular_digital_dashboard",
+        "en": "Digital Dashboard (Lenticular)",
+        "zh_hans": "数显仪表（透镜）",
+        "zh_hant": "數位儀錶（光柵）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_lenticular_digital_dashboard",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient"
+    },
+    "10367": {
+      "sticker_id": 10367,
+      "category": "sticker_other",
+      "schema_name": "lenticular_handheld",
+      "name": {
+        "token": "StickerKit_auto_racing_lenticular_handheld",
+        "en": "Handheld (Lenticular)",
+        "zh_hans": "掌机（透镜）",
+        "zh_hant": "手持裝置（光柵）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_lenticular_handheld",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient"
+    },
+    "10368": {
+      "sticker_id": 10368,
+      "category": "sticker_other",
+      "schema_name": "lenticular_nitro",
+      "name": {
+        "token": "StickerKit_auto_racing_lenticular_nitro",
+        "en": "NITRO! (Lenticular)",
+        "zh_hans": "氮气加速！（透镜）",
+        "zh_hant": "氮氧加速！（光柵）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_lenticular_nitro",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "ancient"
+    },
     "10369": {
       "sticker_id": 10369,
       "category": "tournament_team",
@@ -227299,14 +228253,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_niko_champion",
         "en": "NiKo (Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "NiKo（冠军）| 2026年科隆锦标赛",
+        "zh_hant": "NiKo（冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_niko_champion",
         "en": "This sticker was autographed by professional player Nikola Kovač playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张印花由来自 Falcons 战队的职业选手 Nikola Kovač 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此貼紙印有職業選手 Nikola Kovač 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "rare",
       "tournament_event_id": 26,
@@ -227320,14 +228274,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_niko_foil_champion",
         "en": "NiKo (Foil, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "NiKo (闪亮，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "NiKo（閃亮，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_niko_foil_champion",
         "en": "This foil sticker was autographed by professional player Nikola Kovač playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张闪亮印花由来自 Falcons 战队的职业选手 Nikola Kovač 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此閃亮貼紙印有職業選手 Nikola Kovač 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "mythical",
       "tournament_event_id": 26,
@@ -227341,14 +228295,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_niko_holo_champion",
         "en": "NiKo (Holo, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "NiKo (全息，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "NiKo（彩光，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_niko_holo_champion",
         "en": "This holographic sticker was autographed by professional player Nikola Kovač playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张全息印花由来自 Falcons 战队的职业选手 Nikola Kovač 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此彩光貼紙印有職業選手 Nikola Kovač 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "legendary",
       "tournament_event_id": 26,
@@ -227362,14 +228316,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_niko_gold_champion",
         "en": "NiKo (Gold, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "NiKo (金色，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "NiKo（黃金，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_niko_gold_champion",
         "en": "This gold sticker was autographed by professional player Nikola Kovač playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张金色印花由来自 Falcons 战队的职业选手 Nikola Kovač 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此黃金貼紙印有職業選手 Nikola Kovač 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "ancient",
       "tournament_event_id": 26,
@@ -227383,14 +228337,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_kyxsan_champion",
         "en": "kyxsan (Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "kyxsan (冠军) | 2026年科隆锦标赛",
+        "zh_hant": "kyxsan（冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_kyxsan_champion",
         "en": "This sticker was autographed by professional player Damjan Stoilkovski playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张印花由来自 Falcons 战队的职业选手 Damjan Stoilkovski 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此貼紙印有職業選手 Damjan Stoilkovski 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "rare",
       "tournament_event_id": 26,
@@ -227404,14 +228358,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_kyxsan_foil_champion",
         "en": "kyxsan (Foil, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "kyxsan (闪亮，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "kyxsan（閃亮，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_kyxsan_foil_champion",
         "en": "This foil sticker was autographed by professional player Damjan Stoilkovski playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张闪亮印花由来自 Falcons 战队的职业选手 Damjan Stoilkovski 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此閃亮貼紙印有職業選手 Damjan Stoilkovski 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "mythical",
       "tournament_event_id": 26,
@@ -227425,14 +228379,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_kyxsan_holo_champion",
         "en": "kyxsan (Holo, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "kyxsan (全息，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "kyxsan（彩光，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_kyxsan_holo_champion",
         "en": "This holographic sticker was autographed by professional player Damjan Stoilkovski playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张全息印花由来自 Falcons 战队的职业选手 Damjan Stoilkovski 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此彩光貼紙印有職業選手 Damjan Stoilkovski 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "legendary",
       "tournament_event_id": 26,
@@ -227446,14 +228400,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_kyxsan_gold_champion",
         "en": "kyxsan (Gold, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "kyxsan (金色，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "kyxsan（黃金，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_kyxsan_gold_champion",
         "en": "This gold sticker was autographed by professional player Damjan Stoilkovski playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张金色印花由来自 Falcons 战队的职业选手 Damjan Stoilkovski 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此黃金貼紙印有職業選手 Damjan Stoilkovski 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "ancient",
       "tournament_event_id": 26,
@@ -227467,14 +228421,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_m0nesy_champion",
         "en": "m0NESY (Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "m0NESY (冠军) | 2026年科隆锦标赛",
+        "zh_hant": "m0NESY（冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_m0nesy_champion",
         "en": "This sticker was autographed by professional player Ilia Osipov playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张印花由来自 Falcons 战队的职业选手 Ilia Osipov 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此貼紙印有職業選手 Ilia Osipov 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "rare",
       "tournament_event_id": 26,
@@ -227488,14 +228442,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_m0nesy_foil_champion",
         "en": "m0NESY (Foil, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "m0NESY (闪亮，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "m0NESY（閃亮，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_m0nesy_foil_champion",
         "en": "This foil sticker was autographed by professional player Ilia Osipov playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张闪亮印花由来自 Falcons 战队的职业选手 Ilia Osipov 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此閃亮貼紙印有職業選手 Ilia Osipov 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "mythical",
       "tournament_event_id": 26,
@@ -227509,14 +228463,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_m0nesy_holo_champion",
         "en": "m0NESY (Holo, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "m0NESY (全息，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "m0NESY（彩光，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_m0nesy_holo_champion",
         "en": "This holographic sticker was autographed by professional player Ilia Osipov playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张全息印花由来自 Falcons 战队的职业选手 Ilia Osipov 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此彩光貼紙印有職業選手 Ilia Osipov 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "legendary",
       "tournament_event_id": 26,
@@ -227530,14 +228484,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_m0nesy_gold_champion",
         "en": "m0NESY (Gold, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "m0NESY (金色，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "m0NESY（黃金，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_m0nesy_gold_champion",
         "en": "This gold sticker was autographed by professional player Ilia Osipov playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张金色印花由来自 Falcons 战队的职业选手 Ilia Osipov 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此黃金貼紙印有職業選手 Ilia Osipov 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "ancient",
       "tournament_event_id": 26,
@@ -227551,14 +228505,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_teses_champion",
         "en": "TeSeS (Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "TeSeS (冠军) | 2026年科隆锦标赛",
+        "zh_hant": "TeSeS（冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_teses_champion",
         "en": "This sticker was autographed by professional player René Stensig Madsen playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张印花由来自 Falcons 战队的职业选手 René Stensig Madsen 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此貼紙印有職業選手 René Stensig Madsen 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "rare",
       "tournament_event_id": 26,
@@ -227572,14 +228526,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_teses_foil_champion",
         "en": "TeSeS (Foil, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "TeSeS (闪亮，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "TeSeS（閃亮，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_teses_foil_champion",
         "en": "This foil sticker was autographed by professional player René Stensig Madsen playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张闪亮印花由来自 Falcons 战队的职业选手 René Stensig Madsen 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此閃亮貼紙印有職業選手 René Stensig Madsen 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "mythical",
       "tournament_event_id": 26,
@@ -227593,14 +228547,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_teses_holo_champion",
         "en": "TeSeS (Holo, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "TeSeS (全息，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "TeSeS（彩光，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_teses_holo_champion",
         "en": "This holographic sticker was autographed by professional player René Stensig Madsen playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张全息印花由来自 Falcons 战队的职业选手 René Stensig Madsen 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此彩光貼紙印有職業選手 René Stensig Madsen 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "legendary",
       "tournament_event_id": 26,
@@ -227614,14 +228568,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_teses_gold_champion",
         "en": "TeSeS (Gold, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "TeSeS (金色，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "TeSeS（黃金，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_teses_gold_champion",
         "en": "This gold sticker was autographed by professional player René Stensig Madsen playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张金色印花由来自 Falcons 战队的职业选手 René Stensig Madsen 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此黃金貼紙印有職業選手 René Stensig Madsen 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "ancient",
       "tournament_event_id": 26,
@@ -227635,14 +228589,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_kyousuke_champion",
         "en": "kyousuke (Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "kyousuke (冠军) | 2026年科隆锦标赛",
+        "zh_hant": "kyousuke（冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_kyousuke_champion",
         "en": "This sticker was autographed by professional player Maksim Lukin playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张印花由来自 Falcons 战队的职业选手 Maksim Lukin 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此貼紙印有職業選手 Maksim Lukin 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "rare",
       "tournament_event_id": 26,
@@ -227656,14 +228610,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_kyousuke_foil_champion",
         "en": "kyousuke (Foil, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "kyousuke (闪亮，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "kyousuke（閃亮，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_kyousuke_foil_champion",
         "en": "This foil sticker was autographed by professional player Maksim Lukin playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张闪亮印花由来自 Falcons 战队的职业选手 Maksim Lukin 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此閃亮貼紙印有職業選手 Maksim Lukin 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "mythical",
       "tournament_event_id": 26,
@@ -227677,14 +228631,14 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_kyousuke_holo_champion",
         "en": "kyousuke (Holo, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "kyousuke (全息，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "kyousuke（彩光，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_kyousuke_holo_champion",
         "en": "This holographic sticker was autographed by professional player Maksim Lukin playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张全息印花由来自 Falcons 战队的职业选手 Maksim Lukin 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此彩光貼紙印有職業選手 Maksim Lukin 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "legendary",
       "tournament_event_id": 26,
@@ -227698,19 +228652,55 @@
       "name": {
         "token": "#StickerKit_cologne2026_signature_kyousuke_gold_champion",
         "en": "kyousuke (Gold, Champion) | Cologne 2026",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "kyousuke (金色，冠军) | 2026年科隆锦标赛",
+        "zh_hant": "kyousuke（黃金，冠軍）| Cologne 2026"
       },
       "description": {
         "token": "#StickerKit_desc_cologne2026_signature_kyousuke_gold_champion",
         "en": "This gold sticker was autographed by professional player Maksim Lukin playing for Falcons, Champion at the IEM Cologne 2026 CS2 Major Championship.",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "这张金色印花由来自 Falcons 战队的职业选手 Maksim Lukin 亲笔签名，他是此次2026年 IEM 科隆锦标赛冠军选手。",
+        "zh_hant": "此黃金貼紙印有職業選手 Maksim Lukin 在 IEM Cologne 2026 CS2 特級錦標賽效力於冠軍隊伍 Falcons 時的簽名。"
       },
       "item_rarity": "ancient",
       "tournament_event_id": 26,
       "tournament_team_id": 139,
       "tournament_player_id": 1071740496
+    },
+    "11194": {
+      "sticker_id": 11194,
+      "category": "sticker_other",
+      "schema_name": "paper_be_patient",
+      "name": {
+        "token": "StickerKit_auto_racing_paper_be_patient",
+        "en": "Please Be Patient",
+        "zh_hans": "请耐心等待",
+        "zh_hant": "請有點耐心"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_paper_be_patient",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "rare"
+    },
+    "11195": {
+      "sticker_id": 11195,
+      "category": "sticker_other",
+      "schema_name": "foil_born_to_peek",
+      "name": {
+        "token": "StickerKit_auto_racing_foil_born_to_peek",
+        "en": "Born To Peek (Foil)",
+        "zh_hans": "生而匹敌（闪亮）",
+        "zh_hant": "生而探頭（閃亮）"
+      },
+      "description": {
+        "token": "StickerKit_desc_auto_racing_foil_born_to_peek",
+        "en": "",
+        "zh_hans": null,
+        "zh_hant": null
+      },
+      "item_rarity": "legendary"
     },
     "11196": {
       "sticker_id": 11196,
@@ -227719,8 +228709,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_airhorn",
         "en": "Airhorn",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "气喇叭",
+        "zh_hant": "空氣喇叭"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_airhorn",
@@ -227737,8 +228727,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_assterisk",
         "en": "Assterisk",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "笨*",
+        "zh_hant": "星號"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_assterisk",
@@ -227755,8 +228745,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_big_red_rocket",
         "en": "Big Red Rocket",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "宰人大火箭",
+        "zh_hant": "大紅火箭"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_big_red_rocket",
@@ -227773,8 +228763,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_boner_snap",
         "en": "Boner Snap",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "窜天鸟",
+        "zh_hant": "斷骨"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_boner_snap",
@@ -227791,8 +228781,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_censored",
         "en": "Censored",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "已屏毙",
+        "zh_hant": "審查"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_censored",
@@ -227809,8 +228799,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_explosives",
         "en": "Explosives",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "爆啸",
+        "zh_hant": "爆裂物"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_explosives",
@@ -227827,8 +228817,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_golf_cart",
         "en": "Golf Cart",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "高尔夫球破坏车",
+        "zh_hant": "高爾夫球車"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_golf_cart",
@@ -227845,8 +228835,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_leave_a_mark",
         "en": "Gonna Leave A Mark",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "板上钉钉",
+        "zh_hant": "要留疤了"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_leave_a_mark",
@@ -227863,8 +228853,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_head_in_hands",
         "en": "Head In Hands",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "大显身首",
+        "zh_hant": "雙手抱頭"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_head_in_hands",
@@ -227881,8 +228871,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_high_five",
         "en": "High Five!",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "击金刚掌！",
+        "zh_hant": "擊掌！"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_high_five",
@@ -227899,8 +228889,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_jackass",
         "en": "Jackass",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "蠢蛋",
+        "zh_hant": "蠢蛋"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_jackass",
@@ -227917,8 +228907,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_partyboy",
         "en": "Partyboy",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "派对狂人",
+        "zh_hant": "派對男孩"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_partyboy",
@@ -227935,8 +228925,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_radiograph",
         "en": "Radiograph",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "X光片儿",
+        "zh_hant": " X 光片"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_radiograph",
@@ -227953,8 +228943,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_rocket_skates",
         "en": "Rocket Skates",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "火箭溜冰鞋",
+        "zh_hant": "火箭輪鞋"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_rocket_skates",
@@ -227971,8 +228961,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_skull_bunny",
         "en": "Skull Bunny",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "暗黑公子兔",
+        "zh_hant": "骷髏兔"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_skull_bunny",
@@ -227989,8 +228979,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_bull",
         "en": "The Magic Trick",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "对牛变戏法",
+        "zh_hant": "魔術戲法"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_bull",
@@ -228007,8 +228997,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_warning",
         "en": "WARNING",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "警告",
+        "zh_hant": "警告"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_warning",
@@ -228025,8 +229015,8 @@
       "name": {
         "token": "StickerKit_jackass_paper_zzzap",
         "en": "ZZZAP!",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "滋——啊！",
+        "zh_hant": "電擊！"
       },
       "description": {
         "token": "StickerKit_desc_jackass_paper_zzzap",
@@ -228043,8 +229033,8 @@
       "name": {
         "token": "StickerKit_jackass_glitter_airhorn",
         "en": "Airhorn (Glitter)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "气喇叭（闪耀）",
+        "zh_hant": "空氣喇叭（炫光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_glitter_airhorn",
@@ -228061,8 +229051,8 @@
       "name": {
         "token": "StickerKit_jackass_glitter_assterisk",
         "en": "Assterisk (Glitter)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "笨*（闪耀）",
+        "zh_hant": "星號（炫光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_glitter_assterisk",
@@ -228079,8 +229069,8 @@
       "name": {
         "token": "StickerKit_jackass_glitter_big_red_rocket",
         "en": "Big Red Rocket (Glitter)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "宰人大火箭（闪耀）",
+        "zh_hant": "大紅火箭（炫光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_glitter_big_red_rocket",
@@ -228097,8 +229087,8 @@
       "name": {
         "token": "StickerKit_jackass_glitter_head_in_hands",
         "en": "Head In Hands (Glitter)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "大显身首（闪耀）",
+        "zh_hant": "雙手抱頭（炫光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_glitter_head_in_hands",
@@ -228115,8 +229105,8 @@
       "name": {
         "token": "StickerKit_jackass_glitter_high_five",
         "en": "High Five! (Glitter)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "击金刚掌！（闪耀）",
+        "zh_hant": "擊掌！（炫光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_glitter_high_five",
@@ -228133,8 +229123,8 @@
       "name": {
         "token": "StickerKit_jackass_glitter_skull_bunny",
         "en": "Skull Bunny (Glitter)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "暗黑公子兔（闪耀）",
+        "zh_hant": "骷髏兔（炫光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_glitter_skull_bunny",
@@ -228151,8 +229141,8 @@
       "name": {
         "token": "StickerKit_jackass_glitter_bull",
         "en": "The Magic Trick (Glitter)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "对牛变戏法（闪耀）",
+        "zh_hant": "魔術戲法（炫光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_glitter_bull",
@@ -228169,8 +229159,8 @@
       "name": {
         "token": "StickerKit_jackass_holo_boner_snap",
         "en": "Boner Snap (Holo)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "窜天鸟（全息）",
+        "zh_hant": "斷骨（彩光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_holo_boner_snap",
@@ -228187,8 +229177,8 @@
       "name": {
         "token": "StickerKit_jackass_holo_jackass",
         "en": "Jackass (Holo)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "蠢蛋（全息）",
+        "zh_hant": "蠢蛋（彩光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_holo_jackass",
@@ -228205,8 +229195,8 @@
       "name": {
         "token": "StickerKit_jackass_holo_leave_a_mark",
         "en": "Gonna Leave A Mark (Holo)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "板上钉钉（全息）",
+        "zh_hant": "要留疤了（彩光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_holo_leave_a_mark",
@@ -228223,8 +229213,8 @@
       "name": {
         "token": "StickerKit_jackass_lenticular_partyboy",
         "en": "Partyboy (Lenticular)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "派对狂人（透镜）",
+        "zh_hant": "派對男孩（光柵）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_lenticular_partyboy",
@@ -228241,8 +229231,8 @@
       "name": {
         "token": "StickerKit_jackass_holo_radiograph",
         "en": "Radiograph (Holo)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "X光片儿（全息）",
+        "zh_hant": " X 光片（彩光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_holo_radiograph",
@@ -228259,8 +229249,8 @@
       "name": {
         "token": "StickerKit_jackass_holo_rocket_skates",
         "en": "Rocket Skates (Holo)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "火箭溜冰鞋（全息）",
+        "zh_hant": "火箭輪鞋（彩光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_holo_rocket_skates",
@@ -228277,8 +229267,8 @@
       "name": {
         "token": "StickerKit_jackass_holo_zzzap",
         "en": "ZZZAP! (Holo)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "滋——啊！（全息）",
+        "zh_hant": "電擊！（彩光）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_holo_zzzap",
@@ -228295,11 +229285,11 @@
       "name": {
         "token": "StickerKit_jackass_foil_assterisk",
         "en": "Assterisk (Foil)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "笨*（闪亮）",
+        "zh_hant": "星號（閃亮）"
       },
       "description": {
-        "token": "StickerKit_desc_jackass_foil_radiograph",
+        "token": "StickerKit_desc_jackass_foil_assterisk",
         "en": "",
         "zh_hans": null,
         "zh_hant": null
@@ -228313,8 +229303,8 @@
       "name": {
         "token": "StickerKit_jackass_foil_censored",
         "en": "Censored (Foil)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "已屏毙（闪亮）",
+        "zh_hant": "審查（閃亮）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_foil_censored",
@@ -228331,8 +229321,8 @@
       "name": {
         "token": "StickerKit_jackass_foil_explosives",
         "en": "Explosives (Foil)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "爆啸（闪亮）",
+        "zh_hant": "爆裂物（閃亮）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_foil_explosives",
@@ -228349,8 +229339,8 @@
       "name": {
         "token": "StickerKit_jackass_foil_radiograph",
         "en": "Radiograph (Foil)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "X光片儿（闪亮）",
+        "zh_hant": " X 光片（閃亮）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_foil_radiograph",
@@ -228367,8 +229357,8 @@
       "name": {
         "token": "StickerKit_jackass_foil_warning",
         "en": "WARNING (Foil)",
-        "zh_hans": null,
-        "zh_hant": null
+        "zh_hans": "警告（闪亮）",
+        "zh_hant": "警告（閃亮）"
       },
       "description": {
         "token": "StickerKit_desc_jackass_foil_warning",
@@ -228385,7 +229375,7 @@
       "name": {
         "token": "StickerKit_jackass_lenticular_electric_avenue",
         "en": "Electric Avenue (Lenticular)",
-        "zh_hans": null,
+        "zh_hans": "电击大道（透镜）",
         "zh_hant": null
       },
       "description": {
@@ -228403,7 +229393,7 @@
       "name": {
         "token": "StickerKit_jackass_lenticular_poo_cocktail",
         "en": "Poo Cocktail Supreme (Lenticular)",
-        "zh_hans": null,
+        "zh_hans": "窒游飞翔鸡尾酒（透镜）",
         "zh_hant": null
       },
       "description": {
